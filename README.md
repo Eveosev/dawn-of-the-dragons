@@ -8,11 +8,32 @@
 
 试镜约 14 秒对应第二集[第 75 镜「看清」](outputs/巨龙的黎明·第二集/分镜审片.html#shot-75)的第 5577 帧。先对照[第 74 镜「传土」](outputs/巨龙的黎明·第二集/分镜审片.html#shot-74)与第 75 镜，检查萨尔的左掌能否托住土堆。两集工程各 5 分钟，均为每秒 24 帧、共 7200 帧，保留对白、音乐、音效和 SRT。
 
-## 换机后先打开什么
+## 在 GitHub 上查看和同步
+
+[私有仓库](https://github.com/Eveosev/dawn-of-the-dragons)　·　[七项返修记录](outputs/巨龙的黎明·第二集/制作资料/返修清单.md)　·　[提交新反馈](https://github.com/Eveosev/dawn-of-the-dragons/issues/new)　·　[查看修改记录](https://github.com/Eveosev/dawn-of-the-dragons/commits/main/)
+
+- **看返修记录**　网页上先看上面的 Markdown 清单。新反馈请注明集数、镜号、工程帧号和希望调整的地方。要看交互分镜、听对白或打开 Blender 工程，请在本机完成下载后打开 `项目总览.html`。
+- **换到另一台 Mac 继续制作**　若已有 `01-制作仓库.zip`，优先完整解压，用离线包旁的 `连接GitHub.command` 接入。已有的 Git LFS 对象可以复用。离线版 `ca70d1c` 与 GitHub 初始提交 [`5c1ce70`](https://github.com/Eveosev/dawn-of-the-dragons/commit/5c1ce70eef9b88a8b724ef84b0a7f9cd0ee8cbd2) 的文件树完全相同。为排除已撤影片，GitHub 从该快照独立开始。不要从旧目录强推或合并两条历史。
+- **只从 GitHub 下载**　准备好 Git、Git LFS 和有权访问本仓库的 GitHub 账号。首次使用 GitHub CLI 时可执行 `gh auth login`，选 GitHub.com 和 HTTPS，按提示允许 Git 使用该账号。然后在准备存放工程的父目录执行下列命令。初版含约 4.79 GB 去重后的 LFS 数据，请为工作文件和本地对象预留至少 12 GB。
+
+~~~sh
+GIT_LFS_SKIP_SMUDGE=1 git clone --single-branch --branch main https://github.com/Eveosev/dawn-of-the-dragons.git
+cd dawn-of-the-dragons
+git lfs install --local
+git lfs pull
+git lfs fsck --dry-run
+git status -sb
+~~~
+
+**GitHub 包含两集工程、人物资产、分镜、已有配音和返修记录。** 小说原文、配音模型与 Mac 的 Python 运行包仅随离线主包提供。只从 GitHub 下载时，用上面的 Git LFS 检查即可。下文的 `verify` 也会检查这 15 个本地文件。需要配套环境、完整验收或合成新配音时，请使用 01 包。
+
+**两台 Mac 轮流工作时**，开工前确认 `git status -sb` 没有未提交的修改，再执行 `git pull --ff-only`。完成后只暂存本次修改的文件，用 `git diff --cached --stat` 核对，提交后执行 `git push origin main`。同一个 Blender 文件请在一台机器提交并推送后，再到另一台拉取和修改。
+
+## 使用 01 离线包换机
 
 1. 完整解压 `01-制作仓库.zip`，保留隐藏的 `.git` 和所有子目录。直接双击 `项目总览.html` 即可查镜头、试听对白和找文件。看静帧和听对白无须先安装 Git 或 Blender。请在解压后的目录中打开，不要在压缩包预览窗口中操作。
 2. 用 Blender 5.3.1 打开下表的主工程。第 1 帧是片头。默认停留在便于检查表演的画面，按 Shift + ← 可回到片头。角色库可以作为资产库添加，也可以用「文件 → 追加」导入角色和动作。
-3. 准备继续提交时，在新电脑安装 Git 和 Git LFS。用终端进入**包含本文件的目录**，执行下面的命令。迁移包携带返修版本的提交、完整工作文件与本地 LFS 对象，未设置远程仓库。无需再次初始化。
+3. 准备继续提交时，在新电脑安装 Git 和 Git LFS。用终端进入**包含本文件的目录**，执行下面的命令。迁移包携带返修版本的提交、完整工作文件与本地 LFS 对象，初次解压时尚未连接远端。无需再次初始化。
 
 ~~~sh
 git lfs install --local
@@ -82,7 +103,7 @@ mkdir -p "本地测试"
 | `work/film/Qwen3-TTS` | 本机配音模型，含 12 个权重及配置文件，约 2.31 GB | 本地输入，已忽略 |
 | `本地环境/Apple芯片Python.zip` | Mac 制作与配音运行包，约 230 MB | 本地输入，已忽略 |
 
-主分支为 `main`，当前返修标签为 `ep01-02-revision-v3.1`。原机保留完整的 Git 历史。迁移包使用深度为 1 的浅仓库，提交号与原机一致，包含本次提交的所有 LFS 对象，可在新机继续提交。旧版正片及其 LFS 文件未装入迁移包。两集 4K 和 1080p 正片、第二集林间对戏与左掌试镜均已撤下。四条独立的造型和角色参考视频继续保留。
+主分支为 `main`，离线版标签为 `ep01-02-revision-v3.1`。该标签仅保存在本地。原机保留完整的 Git 历史。迁移包使用深度为 1 的浅仓库，提交号与原机一致，包含本次提交的所有 LFS 对象，可在新机继续提交。旧版正片及其 LFS 文件未装入迁移包。两集 4K 和 1080p 正片、第二集林间对戏与左掌试镜均已撤下。四条独立的造型和角色参考视频继续保留。
 
 **迁移时请带上完整的 01 包。** 本次 01 包携带已展开的工作文件、隐藏目录、Git LFS 本地对象、原文、配音模型与运行包。普通 Git 导出或单独的 Git bundle 会遗漏一部分材料。大文件用 LFS 管理时，工作文件和本地对象各占一份空间。新机第一次提交前，可按个人习惯配置提交者姓名与邮箱。建议先在新分支工作，保留迁移标签便于回看。
 
@@ -111,7 +132,7 @@ mkdir -p "本地测试"
 - 原制作流程由 Blender 导出动画与网格，用 Metal 渲染并由 FFmpeg 合成。Blender 的原生 F12 预览在材质、光效、景深与字卡上有差异。当前配套渲染器在 macOS 上验证，所需工具见各集的重渲染说明。换到 Windows 或 Linux 时，可优先使用静帧、分轨、字幕和可编辑工程，原有 Metal 脚本需要适配。
 - 已有对白可直接用。生成新对白用 Apple 芯片 Mac 的 MLX 环境，模型参数设为 `--model "work/film/Qwen3-TTS"`，相对仓库根目录运行。两个原机环境分别是 [Python 3.11 制作环境](管理/制作环境-Python3.11.txt) 和 [Python 3.12 配音环境](管理/配音环境-Python3.12.txt)。两份清单独立，包含早期实验依赖。系统应用、原机虚拟环境目录、下载缓存、编译产物、测试日志及重复的暂存目录未随包复制。
 - 日常编辑从 `outputs` 里的主工程、分轨和重渲染入口开始。`work` 保留试验和制作过程，脚本常按各自所在目录运行，部分会写出同名中间文件。旧导出脚本和检测报告中仍有历史片名、格式和路径，只供追溯。部分程序原本读取现已撤下的整片。正式入口以本页与项目总览为准。旧脚本建议在单独副本试用。浏览器测试脚本支持 `DAWN_PLAYWRIGHT` 与 `DAWN_BROWSER`。拆书脚本可用 `DAWN_EPUB` 指向原始合集，或先还原 04 包。
-- 非官方改编。底本、概念图、配音模型与制作文件均用于本地交接。外部参考保留链接，未收录暴雪游戏客户端资产。没有上传或配置远端。后续外发前，请检查所选材料与使用范围。
+- 非官方改编。工程保存在私有仓库，底本和配音模型留在本地。外部参考保留链接，未收录暴雪游戏客户端资产。后续外发前，请检查所选材料与使用范围。
 
 ~~~sh
 "/Applications/Blender.app/Contents/MacOS/Blender" --background --factory-startup --disable-autoexec --python-exit-code 1 --python "工具/检查场景.py"

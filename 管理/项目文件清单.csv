@@ -1,7 +1,7 @@
 ﻿相对路径,所属,类型,用途,管理方式,字节数,SHA256
 .gitattributes,仓库管理,其他,迁移与项目管理,Git,1778,6cda662bfc7bccc1dac46c451bfb14190fcd370e70ca46b5cd6cebba6f15c252
 .gitignore,仓库管理,其他,迁移与项目管理,Git,1060,324403894ff9b9c392f2dcf9845927c99694a069e392b67ef783457fa511952b
-README.md,仓库管理,文档,迁移与项目管理,Git,14695,78deb3c0c40b2f754f187a670450250e5743e271344d9ea3bf2abbe1d1341e5e
+README.md,仓库管理,文档,迁移与项目管理,Git,17106,56d47adf5e6ed7d7844a3cc54e3784b4d0ed1e7c59ea8485c2812596dc94b90b
 outputs/巨龙的黎明·第一集/01 独归者.blend,第一集,Blender,分集工程与制作资料,Git LFS,404649167,1dea1ac668f73ce0e8228cc220a10b92c878705ace58549c73e9216ce48562a7
 outputs/巨龙的黎明·第一集/分镜审片.html,第一集,网页,分集工程与制作资料,Git,899703,df641ec0bd84e0c8a363991c83aba8db20afa23b9de37190ee319dc3dfb10c3f
 outputs/巨龙的黎明·第一集/制作资料/01 独归者 · 剧本与分镜.md,第一集,文档,分集工程与制作资料,Git,12911,b145328b99753fa74b778a0c1bab5a6eef66dc382d7e710b0e2d89930fa2e09d
