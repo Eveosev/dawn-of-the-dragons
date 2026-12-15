@@ -1,0 +1,574 @@
+{
+  "01 独归者.blend": {
+    "bytes": 404649167,
+    "sha256": "1dea1ac668f73ce0e8228cc220a10b92c878705ace58549c73e9216ce48562a7"
+  },
+  "分镜审片.html": {
+    "bytes": 899703,
+    "sha256": "df641ec0bd84e0c8a363991c83aba8db20afa23b9de37190ee319dc3dfb10c3f"
+  },
+  "制作资料/01 独归者 · 剧本与分镜.md": {
+    "bytes": 12911,
+    "sha256": "b145328b99753fa74b778a0c1bab5a6eef66dc382d7e710b0e2d89930fa2e09d"
+  },
+  "制作资料/01 独归者.srt": {
+    "bytes": 2765,
+    "sha256": "11f390df8272a7a4821dc62ad46ed862b0f163f62db73493758dda11e0c51c89"
+  },
+  "制作资料/两版造型 · 动态对照.mp4": {
+    "bytes": 111256449,
+    "sha256": "37ae93b901be2241280f267518586c9b18edaed9ce866df9040200dc27bebab8"
+  },
+  "制作资料/分镜静帧/01 伤口里流出的金砂.jpg": {
+    "bytes": 57434,
+    "sha256": "0e2e5ffb78a0e1671fa73243383c71b2192cd032e04d351fd743a5c15decc781"
+  },
+  "制作资料/分镜静帧/02 濒死的目光.jpg": {
+    "bytes": 39656,
+    "sha256": "9f24a2d7980ae962f64dd96e9be081abfddc3b6e5421aaee31fb30c339afe1e9"
+  },
+  "制作资料/分镜静帧/03 片名 · 独归者.jpg": {
+    "bytes": 69265,
+    "sha256": "1f992de81f317b782171b33d11e3e64e7de2e9f21b97876beea88aa9ddcb9707"
+  },
+  "制作资料/分镜静帧/04 海加尔山 · 迟到.jpg": {
+    "bytes": 31736,
+    "sha256": "18a2fe67e937154b6adb531804455b0d1f722486645ffc7e1eccea9a1afd1d71"
+  },
+  "制作资料/分镜静帧/05 越过雪线.jpg": {
+    "bytes": 47261,
+    "sha256": "e2ff93e19b25c00c8ddb07d1321ff5fe8b2db5c84d6fad433924afb5274a1114"
+  },
+  "制作资料/分镜静帧/06 天际的裂痕.jpg": {
+    "bytes": 42888,
+    "sha256": "65a38e374419c7da64556ba17f1583bbdc2f01ae5ffd73dc586fae27331445f7"
+  },
+  "制作资料/分镜静帧/07 未来合拢.jpg": {
+    "bytes": 49523,
+    "sha256": "68fb1cb0a74f3ba7545a7a09d3710de6c3465df75eb0aad6a5fc3068648a976b"
+  },
+  "制作资料/分镜静帧/08 高峰在望.jpg": {
+    "bytes": 60098,
+    "sha256": "ec26bace621ff5ee429231af9b2143bb108045385440d0313b0493106cbcdd7d"
+  },
+  "制作资料/分镜静帧/09 爪落石面.jpg": {
+    "bytes": 48557,
+    "sha256": "491594f90b7f616c2c1e9525e011fb016570dcec1d83ec403955c270392c413f"
+  },
+  "制作资料/分镜静帧/10 提克呼喊.jpg": {
+    "bytes": 53263,
+    "sha256": "17aa6324153ad90e640850f0b4aa6f5e7ce4c572dc70453196043c0518aea784"
+  },
+  "制作资料/分镜静帧/11 相隔咫尺.jpg": {
+    "bytes": 69418,
+    "sha256": "48e886cf4a76e384586cc2a6d1e31bdc1d67bf11ad0c17ec73f007070723f422"
+  },
+  "制作资料/分镜静帧/12 认出兹里昂.jpg": {
+    "bytes": 56298,
+    "sha256": "d3c8cf65991b7f24f2fd0f87769dcb88f26d09b4b719748576516fe9478b6b57"
+  },
+  "制作资料/分镜静帧/13 日晷上的三头龙.jpg": {
+    "bytes": 69093,
+    "sha256": "0bab7e1fe03b498df3aedf0a49c07f7fa6e6ee4ecd5236f59c4c55b07f82183a"
+  },
+  "制作资料/分镜静帧/14 只回来一个.jpg": {
+    "bytes": 58678,
+    "sha256": "8c27f256426e75c25d5d5a997e1122ac025a3a2cc0b0291d935c1091da37d65d"
+  },
+  "制作资料/分镜静帧/15 龙王压下怒火.jpg": {
+    "bytes": 58382,
+    "sha256": "7d7e85e5620071a6b3e73c9409081238f5c48f6e1fb640962035a5bf50b76b93"
+  },
+  "制作资料/分镜静帧/16 十二个.jpg": {
+    "bytes": 50419,
+    "sha256": "ad7ae6fae81bc204c2d59196515117e2238be7f0b2fdbcca36927b5cb7eec30a"
+  },
+  "制作资料/分镜静帧/17 十二道影子.jpg": {
+    "bytes": 64008,
+    "sha256": "be7080ab0bc6e03131cbc1b0765bc3a0c8e8c82074a0f973c1bcd2e831a4ec59"
+  },
+  "制作资料/分镜静帧/18 出发之前.jpg": {
+    "bytes": 64971,
+    "sha256": "b66a2580962d233461075ca268dee724d023a3f1ac74dd9ec8b99662f28ad3c8"
+  },
+  "制作资料/分镜静帧/19 午饭的约定.jpg": {
+    "bytes": 59592,
+    "sha256": "36f770c48c76521ddbb2f692a83ce5f2b5627498a95986142caef43c0f8842c5"
+  },
+  "制作资料/分镜静帧/20 落在爪边的沙.jpg": {
+    "bytes": 65064,
+    "sha256": "5bf44724ea44c8fd1ab20edda1c9511e5d0d574c0433a9b8fecc14576d94bc74"
+  },
+  "制作资料/分镜静帧/21 低头问话.jpg": {
+    "bytes": 71385,
+    "sha256": "d96d3056a4ddee6c417977ffb2bf4dbaa7a04a7f2dd18e0070240e33b81118d5"
+  },
+  "制作资料/分镜静帧/22 说不出话.jpg": {
+    "bytes": 62557,
+    "sha256": "aedfdbd14464cb51718b52927dd85a26f0f217dae486acea4809bfb998d5241e"
+  },
+  "制作资料/分镜静帧/23 提克打断.jpg": {
+    "bytes": 59729,
+    "sha256": "cf059995d4120b9259c7ab50256c8ba66835ddf4dc6283171220a089b49d2637"
+  },
+  "制作资料/分镜静帧/24 让我来.jpg": {
+    "bytes": 58268,
+    "sha256": "d46edb06862292565f6a19804656c5962ab616b13b8641de58d268b33e3f06a8"
+  },
+  "制作资料/分镜静帧/25 沙泉.jpg": {
+    "bytes": 69311,
+    "sha256": "6ae1786f7a939697e51dd29c586e48b0e3f5f7b3b8644dd5ca1056f0abf4763b"
+  },
+  "制作资料/分镜静帧/26 一粒沙的一生.jpg": {
+    "bytes": 71972,
+    "sha256": "19ea0f8998eb28d7dcf37d4fb9acfff00fbe08e251c601fd2e9303a9aa3d34ce"
+  },
+  "制作资料/分镜静帧/27 法阵升起.jpg": {
+    "bytes": 75118,
+    "sha256": "230c69df0de0159d3328aefd3630a60398d3527eed764a1ec8324097bf66cbc3"
+  },
+  "制作资料/分镜静帧/28 第一次召回.jpg": {
+    "bytes": 60637,
+    "sha256": "0fb7cdfdb0047dcd2a017c5a05aae647c371a285283c653153ae8cf2197007f4"
+  },
+  "制作资料/分镜静帧/29 逆向的圆环.jpg": {
+    "bytes": 68332,
+    "sha256": "9742f53f1cdfb875609247e5e1547c1bc9208c6ae3364a81e79dc0919ca1fa91"
+  },
+  "制作资料/分镜静帧/30 第二次召回.jpg": {
+    "bytes": 45180,
+    "sha256": "ad791d7b5762f29c3da5fe6f2c104097af367c75d0019debbddf994192260f20"
+  },
+  "制作资料/分镜静帧/31 法术撞击.jpg": {
+    "bytes": 52754,
+    "sha256": "c5a3cfb84c37a94c82b2ce16d1bb13b17b9fb59bd518a06ab7b45d6cbda0815c"
+  },
+  "制作资料/分镜静帧/32 同一个法术.jpg": {
+    "bytes": 55266,
+    "sha256": "1d6f70ec7884b06176e9df8453c0d06a3399fe1bf8c08d22cf92ed2368ce3294"
+  },
+  "制作资料/分镜静帧/33 提克的证词.jpg": {
+    "bytes": 58200,
+    "sha256": "5a7e58bc8ac2b52108aaac86bacaf77230eeb74f5bc9d10825ac27d11bda1e10"
+  },
+  "制作资料/分镜静帧/34 逆时而飞.jpg": {
+    "bytes": 82032,
+    "sha256": "7d777dbb491e8adb704ce0dc6712b0cd365215abf386c4d41d1e26f1e22cb28d"
+  },
+  "制作资料/分镜静帧/35 回到同一天.jpg": {
+    "bytes": 84440,
+    "sha256": "588278d271d5820c5a58815c365e7d22b55c131cb0c330711cf884a9b801e5a7"
+  },
+  "制作资料/分镜静帧/36 尽头.jpg": {
+    "bytes": 83161,
+    "sha256": "e6f1f3d19a56d6803f8aa77665c6424d39937f87346180d0d2408adb393ab532"
+  },
+  "制作资料/分镜静帧/37 哪一天.jpg": {
+    "bytes": 60077,
+    "sha256": "c8fc7d9eee5536be48dfbcd773be76b194b5bbf6f689f0b0d47176993ce0b896"
+  },
+  "制作资料/分镜静帧/38 暮光审判.jpg": {
+    "bytes": 56451,
+    "sha256": "c75b1e34e1130775523bae30a6f30edb0a7d9f536bd586aa2576e2d34c60d370"
+  },
+  "制作资料/分镜静帧/39 灰烬之原.jpg": {
+    "bytes": 47140,
+    "sha256": "3369869622dc9996d74d59d7f5b1e7facef30926bb6987c0352ed4ed354ce289"
+  },
+  "制作资料/分镜静帧/40 天熄.jpg": {
+    "bytes": 41087,
+    "sha256": "6c9d168e1c6a9c5cd3aef2e82c95b0ff0f9727a8531b6690a5b7f087938095d8"
+  },
+  "制作资料/分镜静帧/41 终焉的剪影.jpg": {
+    "bytes": 46362,
+    "sha256": "ebf804ddf9c988d7181a927640af4e65cc74f1e22235479a574e168a98142ee1"
+  },
+  "制作资料/分镜静帧/42 伤者与凶手.jpg": {
+    "bytes": 54232,
+    "sha256": "3fd8e882311d105956105fba354feecb389ccac6d0e15be2fe58aa85b3a4b760"
+  },
+  "制作资料/分镜静帧/43 永恒龙军团.jpg": {
+    "bytes": 69569,
+    "sha256": "82a121dc14b32c76874c90e62638e12c3d90521d853d0c289f44cc3f1e296428"
+  },
+  "制作资料/分镜静帧/44 还有他们的首领.jpg": {
+    "bytes": 55874,
+    "sha256": "b3df3964e6c0520b5ca5edb55159a8b473dfbfad78b5d86e37188c1a89798cf3"
+  },
+  "制作资料/分镜静帧/45 看着我.jpg": {
+    "bytes": 51670,
+    "sha256": "c780075007789011733367dd0053d2d18f2a2c86bcd4a86cdba84ddb6959bc88"
+  },
+  "制作资料/分镜静帧/46 长什么样.jpg": {
+    "bytes": 62217,
+    "sha256": "ab3c0fee73a26bdeaaedde3a74c6f4aa0f26d13222e51adb87a3856e56648f8d"
+  },
+  "制作资料/分镜静帧/47 欲言又止.jpg": {
+    "bytes": 55142,
+    "sha256": "c0d96c543c30570f6f3ad5f3e54ee2fc4f088ef205a8073ead66b0369eb7ba26"
+  },
+  "制作资料/分镜静帧/48 认得那双眼睛.jpg": {
+    "bytes": 52997,
+    "sha256": "124cd0473ee895952236fad2342ea81190e8cda754f01f22ab33552f05c014a5"
+  },
+  "制作资料/分镜静帧/49 同一双眼.jpg": {
+    "bytes": 45523,
+    "sha256": "d840b58fb93ae16c24073f1673fc84d5b5e839ebfce932670f13c587aa9d2a4c"
+  },
+  "制作资料/分镜静帧/50 镜像.jpg": {
+    "bytes": 45143,
+    "sha256": "bd2be362ac5d9625ec6bf44643a4f112a3883f1788a96b3ba009cb4cda54d085"
+  },
+  "制作资料/分镜静帧/51 未来的我.jpg": {
+    "bytes": 45988,
+    "sha256": "c68683958b080ea9b38aa95d09bbb419d35bec363808718769a0c717259e2e36"
+  },
+  "制作资料/分镜静帧/52 守护者的恐惧.jpg": {
+    "bytes": 55945,
+    "sha256": "071c0412e3afb5fef32e8f56e1f2ce752dbc16694afa689e7189c61bb30c0c96"
+  },
+  "制作资料/分镜静帧/53 俯身.jpg": {
+    "bytes": 69182,
+    "sha256": "f00bde985c2a7a3266b1afda22774d82e08cbc14f708a5e1eef940b5c09d7800"
+  },
+  "制作资料/分镜静帧/54 第一次道歉.jpg": {
+    "bytes": 62689,
+    "sha256": "e28302133a1b4f8fd767fafc7bf55a5bd8ce94ee237f0695c07bdd2f85b5a5c9"
+  },
+  "制作资料/分镜静帧/55 第二次道歉.jpg": {
+    "bytes": 52740,
+    "sha256": "8019e18c41b19ae1e1ac768b0b00afeb8b23fbaeca3eae9db2a9c07d091870a7"
+  },
+  "制作资料/分镜静帧/56 认出他.jpg": {
+    "bytes": 43158,
+    "sha256": "5506af33a2a8b8403534017f18f11fc713bc4aff787423d83ba5b21ded1a3682"
+  },
+  "制作资料/分镜静帧/57 后退.jpg": {
+    "bytes": 67929,
+    "sha256": "eb148c91923d45f56f7f0dd12c255b23b15010cb803e7b35f6ad4b49ef3fd3b4"
+  },
+  "制作资料/分镜静帧/58 最后一点力气.jpg": {
+    "bytes": 67700,
+    "sha256": "8780e99cc50a6b09d45289f068add427110a191c89124ac1e3b19378f6430dc5"
+  },
+  "制作资料/分镜静帧/59 他想躲开我.jpg": {
+    "bytes": 53881,
+    "sha256": "961eef58e3b9f327fd29ceaccbb7d5d4427517f224e504e65af49c3083f23bff"
+  },
+  "制作资料/分镜静帧/60 片尾 · 时沙落尽.jpg": {
+    "bytes": 37341,
+    "sha256": "c49a91e888f519e1eb0d5a6a91736eeae6afa0d032e5d6438f6840af46143db3"
+  },
+  "制作资料/分集计划.md": {
+    "bytes": 4158,
+    "sha256": "e96b5780cb206f7c81606b1bf6fe7dc742804680fce8029fa1296bb7947ed94d"
+  },
+  "制作资料/单句对白/01.wav": {
+    "bytes": 371528,
+    "sha256": "36616f5d3a2fc2188853641b1d548898cafcd26dab18ef875028dd11da157af7"
+  },
+  "制作资料/单句对白/02.wav": {
+    "bytes": 452284,
+    "sha256": "c8886e35cfdf3a2948d82d2497398238e97dcb59d0a2fb98fe643090207473b0"
+  },
+  "制作资料/单句对白/03.wav": {
+    "bytes": 483680,
+    "sha256": "e70841256e7a48f1af882708faf1225b60b0ebbbaeeb44108e289f8eaeceb9e2"
+  },
+  "制作资料/单句对白/04.wav": {
+    "bytes": 258468,
+    "sha256": "643cf8fa3f8e6a3ceecc20495e2fe6358193f029327342897958ef5aac6a9d48"
+  },
+  "制作资料/单句对白/05.wav": {
+    "bytes": 541118,
+    "sha256": "383fdae13df650becd6949d94b292fed57cd2a0df9e3f927cc4624bff22c3b15"
+  },
+  "制作资料/单句对白/06.wav": {
+    "bytes": 266824,
+    "sha256": "4e848a886d9741a8fc26eaf7f8f98b705a0d349e1793b99c9b89d63bcad6b8a9"
+  },
+  "制作资料/单句对白/07.wav": {
+    "bytes": 160396,
+    "sha256": "8e6007324839bed9897793b7d9452386cfb695fe0347a50215eca7201bfe7686"
+  },
+  "制作资料/单句对白/08.wav": {
+    "bytes": 215916,
+    "sha256": "05c836fb44751f8cb94f66940d7a1a86badc0cc4cb924f83e59b5284fdd04ae8"
+  },
+  "制作资料/单句对白/09.wav": {
+    "bytes": 359240,
+    "sha256": "f90da2062a90ab3dca72e065ea5f4bdf4391ff724239db50cf1357049f4a512d"
+  },
+  "制作资料/单句对白/10.wav": {
+    "bytes": 290640,
+    "sha256": "299547f696976e4f6185a8ff4e5b02bf26086aeb3bf1a75ac426d653a3b60c96"
+  },
+  "制作资料/单句对白/11.wav": {
+    "bytes": 157796,
+    "sha256": "a10f04f6ceb862c5c77c4ce052a8bc5c30c9c13d89e6e3a7f60da2122521d743"
+  },
+  "制作资料/单句对白/12.wav": {
+    "bytes": 532056,
+    "sha256": "a41031055290e598c3a2ff99638fc939e29472d0990d137a8b4b53506f7b9779"
+  },
+  "制作资料/单句对白/13.wav": {
+    "bytes": 290770,
+    "sha256": "434c0e2a5b9a11d85a2369a155c4958d1660db6f0bff0956be6d43ae2e02fa98"
+  },
+  "制作资料/单句对白/14.wav": {
+    "bytes": 440088,
+    "sha256": "779a5533a23c92c9be5c653fb4caf8ba0fab6fb678852b64a3a90f5466401a86"
+  },
+  "制作资料/单句对白/15.wav": {
+    "bytes": 210234,
+    "sha256": "07895879dcca6819a7a94c9699741e9bcf4f0629ab12a852e499788b19c7fb9a"
+  },
+  "制作资料/单句对白/16.wav": {
+    "bytes": 289914,
+    "sha256": "a3c8f5195a38cd6ea8e89f0579350d3edf52da9f677e654cb77c35c1edf6cb02"
+  },
+  "制作资料/单句对白/17.wav": {
+    "bytes": 484278,
+    "sha256": "9a6410b21ef477a3846d3d34180c5cf6575c6cefe51f196cc8588f5451d07011"
+  },
+  "制作资料/单句对白/18.wav": {
+    "bytes": 435714,
+    "sha256": "c0184d0ffd20b950ca860bc8661a3fe64f1cbfac7c8ac18ff82dd3ace0894605"
+  },
+  "制作资料/单句对白/19.wav": {
+    "bytes": 83072,
+    "sha256": "185473c0a71f88e196070fc4dd84fd9c1aa49ec71b15f741bd77b1787c7f847b"
+  },
+  "制作资料/单句对白/20.wav": {
+    "bytes": 99678,
+    "sha256": "b2ab803d7cfe9a77d46d7ceeb6e732e72ac94c720eab8293659ae3e5e3075141"
+  },
+  "制作资料/单句对白/21.wav": {
+    "bytes": 503638,
+    "sha256": "cb4eb2efdd69d71291baf77218d9049c166a1489396df3af372558614b39f97b"
+  },
+  "制作资料/单句对白/22.wav": {
+    "bytes": 404256,
+    "sha256": "8c5e126520ff656a8b358bcf611e485cb0aac47f2aade3a967ca777888cf18d9"
+  },
+  "制作资料/单句对白/23.wav": {
+    "bytes": 407758,
+    "sha256": "cc9c04b15f0cfa75af335f7ff53e0af8a70d5d0044cf2b72dbd71808df2e8b90"
+  },
+  "制作资料/单句对白/24.wav": {
+    "bytes": 355750,
+    "sha256": "b14289841af40cbe6f69c248a52f6db02dd69107e2dfb0f2771d302fe9b5b3fa"
+  },
+  "制作资料/单句对白/25.wav": {
+    "bytes": 141190,
+    "sha256": "5d98f0a3cc44e17c3426600b83c663d825dab37f917f51df9328e2d51295eae4"
+  },
+  "制作资料/单句对白/26.wav": {
+    "bytes": 118198,
+    "sha256": "5693f54dc82d81d9468817d1f942fd1d44bf85ac67dc178f0b09b6cf361a8115"
+  },
+  "制作资料/单句对白/27.wav": {
+    "bytes": 493112,
+    "sha256": "9679787e791156ac0cdcc7a0b0ad1b42434647b0b79a0f8a44189ca36d521141"
+  },
+  "制作资料/单句对白/28.wav": {
+    "bytes": 516890,
+    "sha256": "212d7c9bcaf2cef3828cb1316ac8629ea34cd4f202a6511d5dfb968724559a9e"
+  },
+  "制作资料/单句对白/29.wav": {
+    "bytes": 232520,
+    "sha256": "9621a4ec6e3bfa2dd6ea7a9c63737715078eb6b627243ecb55d0ecfb685f994a"
+  },
+  "制作资料/单句对白/30.wav": {
+    "bytes": 185716,
+    "sha256": "b30a656c4fbe8e563ac125890bc20d510a5f796f9ebee05e68ead4945c39c519"
+  },
+  "制作资料/单句对白/31.wav": {
+    "bytes": 282992,
+    "sha256": "ed210e8d86533eeff9735e180c774e07dce4910962371aae95add0c2bc7118d0"
+  },
+  "制作资料/单句对白/32.wav": {
+    "bytes": 230444,
+    "sha256": "b42c94816ccc7e7bf3f04b1efaa088a867917b9035b3f4d66968e11b7b4d2840"
+  },
+  "制作资料/单句对白/33.wav": {
+    "bytes": 332154,
+    "sha256": "50e865bbc870f45af0a4150cdbd9738f0a7fbe63d1009daf8ff3736a6e836025"
+  },
+  "制作资料/单句对白/34.wav": {
+    "bytes": 396172,
+    "sha256": "198f7eeaa00e2c4f9c85758540d4a38bc99657faa15765cb061172d63582d310"
+  },
+  "制作资料/单句对白/35.wav": {
+    "bytes": 474332,
+    "sha256": "d7ba76b06b570eaf0e01e366bf0d6a2aa04983b147a26411ab580d2373780b65"
+  },
+  "制作资料/单句对白/36.wav": {
+    "bytes": 265188,
+    "sha256": "926009dc97a20ee98c48db9e3334c8e431047adf58714f7f383dce85f31be7b9"
+  },
+  "制作资料/单句对白/37.wav": {
+    "bytes": 482036,
+    "sha256": "22e6ce5cfbc1fed4640c5385a71798ab7b61139a681d774e4cb85c78c290a167"
+  },
+  "制作资料/单句对白/38.wav": {
+    "bytes": 250656,
+    "sha256": "8fb245b4ac26a60168314ff3de36e70e44bed392789759c9932e337ed942f612"
+  },
+  "制作资料/单句对白/39.wav": {
+    "bytes": 215916,
+    "sha256": "fba495f6033e7c6e07ca2fa6c90bdb755a00667a879429553c74a0b7c07278bc"
+  },
+  "制作资料/单句对白/40.wav": {
+    "bytes": 105010,
+    "sha256": "525f5997fe2d7cb351cc292f8f58a9a4bf4fc2543e3bf8ec9c426ed0abbe4446"
+  },
+  "制作资料/单句对白/41.wav": {
+    "bytes": 444210,
+    "sha256": "02fbe2b6f5eb4e22903eea05412ef901b6a68634f072987b02cfe1ef286eab16"
+  },
+  "制作资料/单句对白/42.wav": {
+    "bytes": 289156,
+    "sha256": "e21198cffd74e7f4b9630237462ac3d50f902438b9bec4b50a8f7fef29c59148"
+  },
+  "制作资料/提克 · 对白试演.blend": {
+    "bytes": 19088093,
+    "sha256": "2648d5a57959de2bd74a0a47a90dfba317d8f6704287b21b59a5f77fd1b2b5b7"
+  },
+  "制作资料/第12镜 · 造型前后.jpg": {
+    "bytes": 303725,
+    "sha256": "9d31b7c5e14f5999f4ff22eb0f5a59441925cb044309e1772e9bb3af2a501149"
+  },
+  "制作资料/重渲染/cards.bin.gz": {
+    "bytes": 440223,
+    "sha256": "ea6313569833ea12496d0dc09bdad250107a94b3c0762812f16b9a203a704f54"
+  },
+  "制作资料/重渲染/chapters.ffmeta": {
+    "bytes": 986,
+    "sha256": "be8f63db8bc26db90431062a38732731e57b33035fdd7681c2185ea7ae26e4ce"
+  },
+  "制作资料/重渲染/cine.metal": {
+    "bytes": 25201,
+    "sha256": "1ecab86d84bb339b805a65882417e637f9db0dfe0e9f08ccb35e9f2b9001c2b0"
+  },
+  "制作资料/重渲染/cues.json": {
+    "bytes": 3547,
+    "sha256": "ad061f7734f42a13746f7eb566bb200ae1526a32d8c88ecd2c9ec41abafc5761"
+  },
+  "制作资料/重渲染/episode.cuts": {
+    "bytes": 296,
+    "sha256": "776447dd46c40c9de7c8575124eeb77928204647fea5530d51e5a1ba24184c2d"
+  },
+  "制作资料/重渲染/export.py": {
+    "bytes": 5046,
+    "sha256": "6ed2dc9374f2944fdf636f33fa5147b192cd3e92cf7ca0f7a21c05dfb91c4c2f"
+  },
+  "制作资料/重渲染/film_render.py": {
+    "bytes": 2613,
+    "sha256": "88df25d40df05e223d7041d4171fad419213c6a28b075d3e35ba8524fc47eb71"
+  },
+  "制作资料/重渲染/rebuild.py": {
+    "bytes": 6973,
+    "sha256": "b82498d3f2000a9d5ad31586c8047635242e3fbabd4b8b634ab0e959302ebe57"
+  },
+  "制作资料/重渲染/renderer.mm": {
+    "bytes": 10779,
+    "sha256": "46f9715626c00ad1690055b04436206a304a57bf35884a851b2284d601c526f2"
+  },
+  "制作资料/重渲染/titles.bin.gz": {
+    "bytes": 5270814,
+    "sha256": "4fc71d3fbfb18b7835947e8223c43f7c12c1134a88450af2f4a48eaa8afe8c28"
+  },
+  "制作资料/重渲染/titles.py": {
+    "bytes": 6255,
+    "sha256": "2b3b9c9bf87ded2e325b663c6ac1717823d773d842dff85183c7cc8820f7d303"
+  },
+  "制作资料/重渲染/turn.cuts": {
+    "bytes": 18,
+    "sha256": "f5c3333c5b4bb46ad8bf3df39530cb6bce7f91c6bbdd56f019ce243fb58331df"
+  },
+  "制作资料/重渲染/用法.md": {
+    "bytes": 4375,
+    "sha256": "5f56f4cb9296aae5c6ac17e990923ecf1f2a6c719e7f66196c3f5f95a91e1da7"
+  },
+  "制作资料/重渲染/转台音乐.flac": {
+    "bytes": 5228472,
+    "sha256": "58113ee20d3950feefa4e74e621bd6f5458d4ced72fbdc5dd3d241eb9fbafbd7"
+  },
+  "制作资料/音轨/01 对白.flac": {
+    "bytes": 35880384,
+    "sha256": "57f88f445ba9ac3decc8682703b9b478cc06ddfb1d334f856a6f0e2cc4c21780"
+  },
+  "制作资料/音轨/02 配乐.flac": {
+    "bytes": 32126576,
+    "sha256": "f548584d0a5c53512e4706a2cd2d06d0359a832b0cc7e192ecef71756f9e6348"
+  },
+  "制作资料/音轨/03 音效.flac": {
+    "bytes": 39567823,
+    "sha256": "0a4897fa1abcd985b81621e1af2b61378e15bc6fe2b6048f36f52781b5546a4b"
+  },
+  "打开说明.md": {
+    "bytes": 3693,
+    "sha256": "27eea49396f5fabcdb681cef14d9b018a26b8c65de749a912d8e75b3a35bc35a"
+  },
+  "角色资产库/blender_assets.cats.txt": {
+    "bytes": 552,
+    "sha256": "a81a0a79afc4f3f0874e0f0bcd8cc2d40914ee863ad4a1a6ecf1e01ac3669e08"
+  },
+  "角色资产库/sync_cast.py": {
+    "bytes": 4868,
+    "sha256": "9bdbf15a33e64f6bf114bb722932ca0e495d328d1a255c0a5eb79e2ed77df90a"
+  },
+  "角色资产库/对白试演.py": {
+    "bytes": 8085,
+    "sha256": "9a7c5f249bc59a08771ea74e63b3a5199189c26bd0ce2d6b042f9313f4ef2218"
+  },
+  "角色资产库/生成对白.py": {
+    "bytes": 4128,
+    "sha256": "e79f8a0b4ad0207e56066880b5c991108e149afcac142513b0353ce141fae301"
+  },
+  "角色资产库/角色复用指南.md": {
+    "bytes": 7418,
+    "sha256": "6a06897400668e366708aa0e020dd2a44477e44d533b1436c4753f37f0dda088"
+  },
+  "角色资产库/角色设定/D 永恒之影.jpg": {
+    "bytes": 2514202,
+    "sha256": "181974cd5d01316366bcf6ba1147fc476c1bd4fd2b596fa2b34fb199e1fe3c0c"
+  },
+  "角色资产库/角色设定/N 诺兹多姆.jpg": {
+    "bytes": 2682870,
+    "sha256": "d05275193abc1620f3221040af490d53712e2217c44bfac6ea09c38f8b9096ab"
+  },
+  "角色资产库/角色设定/R 焰帆.jpg": {
+    "bytes": 2617407,
+    "sha256": "55e942e604f6dcabb75fa802afbceace48e99e406a437614358aee4b3dbddd8e"
+  },
+  "角色资产库/角色设定/T 提克.jpg": {
+    "bytes": 2614300,
+    "sha256": "c090a6cdfbf8a0cadad09cffdfca0dde52d27d3ef5129360040b88ac0f643f8c"
+  },
+  "角色资产库/角色设定/Z 兹里昂.jpg": {
+    "bytes": 2586983,
+    "sha256": "dc490ce7221f7df3becbc5b76af58f76622c0abb76397c0c1fecc06c3ddc704f"
+  },
+  "角色资产库/造型室 · 四龙.mp4": {
+    "bytes": 215781623,
+    "sha256": "ff9a3db8237a76523f0145579bf50429c67443cfe3f819fad0cc7182e864e13c"
+  },
+  "角色资产库/配音环境.txt": {
+    "bytes": 146,
+    "sha256": "be3c4bab2fae0f8d5cace3e3d69cbb554c9ca9e6d34b2909aac9794f7126505c"
+  },
+  "角色资产库/配音设置.json": {
+    "bytes": 22187,
+    "sha256": "447398dcbb203f66dad5a8c6f214b83ccc83725c2e23a860307ed92506c3a8a7"
+  },
+  "角色资产库/龙族角色.blend": {
+    "bytes": 110534489,
+    "sha256": "856d52f0cb5230dd64173e47f488f169644ac56a83424b0de19a0dc34972ddc0"
+  },
+  "龙族造型对照.jpg": {
+    "bytes": 2892841,
+    "sha256": "2d5202eef62a24a10b2a44acf55285b349e218ec34ec66a496d0b262fb6f2668"
+  }
+}

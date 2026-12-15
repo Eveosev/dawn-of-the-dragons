@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101519">
+<title>萨尔 · 360° 造型室　｜　巨龙的黎明</title>
+<style>
+:root{color-scheme:dark;--night:#101519;--text:#f4eddd;--sub:#c1c6c4;--line:#42474a;--sand:#e7c48c;--smoke:#1c2225;--tint:#9bd5cd;--book:'Songti SC','STSong','Source Han Serif SC','Noto Serif SC',serif;--sans:'PingFang SC','Microsoft YaHei',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--night);font:16px/1.6 var(--sans);letter-spacing:.02em}
+button,input,a{-webkit-tap-highlight-color:transparent;font:inherit;cursor:pointer;color:inherit}
+button{background:transparent;border:0;padding:8px 12px;min-height:44px;min-width:44px;border-radius:3px;transition:background-color .14s,color .14s,border-color .14s}
+button:active{transform:scale(.985)}
+a{text-decoration:none;border-bottom:1px solid #757061}
+button:disabled{opacity:.53;cursor:wait}
+a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--tint);outline-offset:3px}
+@media(hover:hover){button:hover{color:var(--text);background-color:#30373a}a:hover{color:var(--tint);border-color:currentColor}}
+[hidden]{display:none!important}
+h1,h2,p,figure{margin:0}
+.header,.app{width:min(calc(100% - 80px),1540px);margin-inline:auto}
+header{border-bottom:1px solid var(--line)}
+.header,.wordmark,.links,.heading,.row,.bar,.cluster,.sound,.kicker{display:flex;align-items:center}
+.header,.row,.bar,.sound{justify-content:space-between;gap:16px}
+.header{min-height:76px}
+.wordmark{font:700 25px/1.5 var(--book);letter-spacing:.12em;gap:24px}
+.wordmark span{font:15px var(--sans);color:var(--sand);letter-spacing:.08em;padding-left:24px;border-left:1px solid #60615b}
+.links{gap:28px;color:var(--sub);font-size:14px}
+.links a{display:flex;min-height:44px;align-items:center;border-bottom:0}
+.links a:last-child{color:var(--sand)}
+.app{padding:32px 0 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(338px,36%);align-items:center;gap:clamp(40px,5.5vw,96px);max-width:calc(min(100svh - 256px,912px) + 590px);min-height:calc(100svh - 78px)}
+.track{width:min(100%,max(520px,100svh - 256px),912px);justify-self:end}
+#stage{position:relative;isolation:isolate;aspect-ratio:1;background:#12191c;touch-action:pan-y;cursor:grab;overflow:hidden;user-select:none;-webkit-user-select:none}
+#stage.held{cursor:grabbing}
+#stage canvas,.loader{inset:0;position:absolute;width:100%;height:100%;display:block}
+#stage canvas{pointer-events:none}
+.loader{display:grid;align-items:end;justify-items:center;pointer-events:none}
+.loader div,.tag{font-size:14px;background-color:#11191dee;color:#fff1d6;letter-spacing:.12em;padding:8px 14px}
+.loader div{margin-bottom:16px}
+.tag{position:absolute;top:16px;pointer-events:none;border-top:2px solid var(--sand)}
+#leftTag{left:16px}#rightTag{right:16px}
+#split{position:absolute;left:50%;top:0;bottom:0;width:46px;transform:translateX(-50%);background:transparent;border:0;cursor:ew-resize;touch-action:none}
+#split::before{content:'';width:2px;background:#f8ddb1;position:absolute;top:0;bottom:0;left:22px;box-shadow:0 0 5px #11262e}
+#split::after{content:'‹  ›';font:bold 21px/41px Georgia,serif;vertical-align:middle;text-align:center;background:var(--night);color:var(--sand);letter-spacing:1px;position:absolute;border:1px solid #e2c694;border-radius:50%;top:50%;left:0;transform:translateY(-50%);width:42px;height:42px}
+.bar{padding:12px 0;gap:20px;border-bottom:1px solid var(--line)}
+#auto{border:1px solid #736751;color:var(--sand);min-width:106px;font-size:15px}
+#auto[aria-pressed=true]{color:var(--night);background:var(--sand)}
+#degrees{font:18px/1.3 system-ui,sans-serif;font-variant-numeric:tabular-nums;min-width:48px;text-align:right}
+#dial{display:block;flex:1;accent-color:var(--sand);height:44px;margin:0;min-width:60px;width:100%;padding:0}
+.hint{padding-top:11px;text-align:center;font-size:14px;color:#adb9b8}
+aside{max-width:488px;align-self:center;min-width:0}
+.kicker{font:15px/1.6 var(--sans);letter-spacing:.16em;color:var(--sand);gap:16px}
+.kicker::before{content:'';width:40px;height:1px;background:var(--sand)}
+.heading{align-items:baseline;gap:24px;margin:14px 0 8px}
+h1{font:700 clamp(54px,5.3vw,80px)/1.18 var(--book);letter-spacing:.14em}
+.heading span{color:var(--sand);font:18px/1.4 Georgia,serif;letter-spacing:.2em}
+.description{font:17px/1.8 var(--book);color:#d9d9d1;max-width:26em}
+.rule{margin:24px 0;border:0;border-top:1px solid var(--line)}
+h2{font:500 15px/1.6 var(--sans);color:var(--sub);letter-spacing:.08em;flex:none}
+.choices{display:grid;gap:18px}
+.cluster{background:var(--smoke);border:1px solid var(--line);border-radius:4px;flex:1;padding:3px;gap:4px}
+.cluster button{flex:1;font-size:15px;color:#d5dcd9;white-space:nowrap;padding:6px 4px}
+.cluster button[aria-pressed=true]{background:var(--sand);font-weight:600;color:#231f1b}
+.aspects{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0 0}
+.aspects button{padding:0 0 4px;color:var(--sub);font-size:14px;border-radius:0}
+.aspects img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block;margin-bottom:6px;border:2px solid transparent}
+.aspects button[aria-current=true]{color:var(--sand)}.aspects button[aria-current=true] img{border-color:var(--sand)}
+.aspects button:hover img{border-color:#bdac8a}
+#hear{color:var(--tint);border:1px solid #51726c;display:inline-flex;gap:8px;align-items:center;justify-content:center;font-size:15px;white-space:nowrap}
+#hear[aria-pressed=true]{background:var(--tint);color:#0e1d1e}
+.sound span{font:19px/1.7 var(--book)}
+.compact{display:none!important}.more{margin-top:18px;font-size:14px;color:var(--sub);display:flex;flex-wrap:wrap;gap:10px 20px}
+.more a{display:inline-flex;align-items:center;min-height:44px}
+#problem{margin-top:12px;color:#f5cea3}
+@media(min-width:1640px){.app{max-width:1520px}}
+@media(max-height:870px) and (min-width:881px){.app{padding:20px 0 24px;gap:4.4vw}.header{min-height:62px}.rule{margin:12px 0}.heading{margin:6px 0}h1{font-size:52px}.description{font-size:16px}.choices{gap:12px}.more{margin-top:10px}.track{width:min(100%,max(484px,100svh - 216px))}}
+@media(max-width:1120px){.header,.app{width:calc(100% - 48px)}.app{gap:32px}.links{gap:16px}.row{gap:12px}.cluster button{font-size:14px}}
+@media(max-width:880px){.header,.app{width:min(100% - 40px,640px)}.header{min-height:60px}.wordmark{font-size:22px;gap:14px}.wordmark span{padding-left:14px;font-size:14px}.links{display:none}.compact{display:inline-flex!important}.app{padding:20px 0 36px;display:flex;flex-direction:column;gap:20px;align-items:stretch;min-height:auto}.track{width:100%}aside{max-width:none;display:contents}.identity{order:-2}.track{order:-1}.kicker{font-size:14px;letter-spacing:.06em}.heading{margin:4px 0 0;gap:18px}.heading span{font-size:15px}.description{margin-top:10px;font-size:16px;display:none}h1{font-size:38px}.rule{display:none}.choices{gap:12px}.more{margin:0;gap:4px 18px}.bar{gap:12px;padding:6px 0}.bar #auto{min-width:94px}.hint{padding-top:7px}.sound{padding:12px 0;border-block:1px solid var(--line)}.aspects{margin:0}.links a:last-child{display:none}.tag{top:10px;padding:6px 11px}#leftTag{left:10px}#rightTag{right:10px}.identity{display:flex;justify-content:space-between;flex-direction:row-reverse;align-items:center}.kicker::before{display:none}}
+@media(max-width:520px){.app,.header{width:calc(100% - 32px)}.wordmark{font-size:19px;letter-spacing:.06em}.wordmark span{letter-spacing:0} .kicker{font-size:14px}.heading{gap:10px}.heading span{font-size:14px;letter-spacing:.12em}.cluster{gap:2px}.app{gap:14px;padding-top:12px}.bar{gap:8px}.hint{font-size:14px}.sound span{font-size:17px}.links{display:none}.header{min-height:52px}.cluster button{padding-inline:2px}.tag{font-size:13px}.identity .kicker{letter-spacing:0}.description{display:none}}
+@media(max-width:369px){.heading span,.kicker{display:none}.app{gap:12px}.row{gap:8px}.sound{gap:4px}.wordmark{gap:12px}.wordmark span{padding-left:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}button:active{transform:none}}
+</style></head>
+<body>
+<header><div class="header">
+<div class="wordmark">巨龙的黎明<span>第二集　世界之树下</span></div>
+<nav class="links" aria-label="相关文件"><a href="../制作资料/返修清单.html">返修清单</a><a href="萨尔·表情试镜.jpg">表情试镜</a><a href="萨尔%20·%20造型室.blend" download>转台工程 ↓</a></nav>
+</div></header>
+<main class="app">
+<section class="track" aria-label="角色转台">
+<figure id="stage" tabindex="0" aria-label="拖动或按左右键旋转萨尔" aria-describedby="tip">
+<canvas id="canvas" width="1344" height="1344" role="img" aria-label="萨尔的仪式兜帽造型"></canvas>
+<div id="leftTag" class="tag" hidden>仪式兜帽</div><div id="rightTag" class="tag" hidden>发辫</div>
+<div id="split" role="slider" tabindex="0" aria-label="分界线位置" aria-valuemin="6" aria-valuemax="94" aria-valuenow="50" hidden></div>
+<div class="loader" id="load"><div>正在载入造型</div></div>
+</figure>
+<div class="bar"><button id="auto" aria-pressed="false">自动旋转</button>
+<input id="dial" type="range" min="0" max="119" step="1" value="7" aria-label="旋转角度" aria-valuetext="21 度">
+<output id="degrees" for="dial">21°</output></div>
+<p id="tip" class="hint">拖动画面旋转，方向键每次微调 3°</p>
+</section>
+<aside aria-label="造型选择">
+<div class="identity"><div class="kicker">大地之环的萨满</div>
+<div class="heading"><h1>萨尔</h1><span lang="en">THRALL</span></div>
+<p class="description">他听得见整座海加尔山的动静，却没听见伊瑟拉就在身旁唤他。</p></div>
+<hr class="rule">
+<div class="choices">
+<div class="row"><h2 id="look">造型</h2><div class="cluster" role="group" aria-labelledby="look">
+<button data-variant="0" aria-pressed="true">仪式兜帽</button>
+<button data-variant="1" aria-pressed="false">发辫</button>
+<button data-variant="2" aria-pressed="false">对照</button></div></div>
+<div class="row"><h2 id="lens">镜头</h2><div class="cluster" role="group" aria-labelledby="lens"><button data-wide="0" aria-pressed="true">近景</button><button data-wide="1" aria-pressed="false">全身</button></div></div>
+</div>
+<div class="aspects" role="group" aria-label="常用机位">
+<button data-pos="0"><img alt="" width="104" height="104">正面</button><button data-pos="30"><img alt="" width="104" height="104">左侧</button><button data-pos="60"><img alt="" width="104" height="104">背面</button><button data-pos="90"><img alt="" width="104" height="104">右侧</button>
+</div>
+<hr class="rule">
+<div class="sound"><span>“原来，是一体的。”</span><button id="hear" aria-pressed="false">听这句台词</button></div>
+<div class="more"><a class="compact" href="../制作资料/返修清单.html">返修清单</a><a class="compact" href="萨尔·表情试镜.jpg">表情试镜</a><a class="compact" href="萨尔%20·%20造型室.blend" download>转台工程 ↓</a><a href="角色设定/S%20萨尔.jpg">兜帽设定图</a><a href="角色设定/S%20萨尔%20·%20发辫.jpg">发辫设定图</a><a href="跨游戏造型索引.md">造型依据</a></div>
+<p role="alert" id="problem" hidden></p>
+</aside>
+</main>
+<noscript>请用已启用 JavaScript 的浏览器打开此文件。静态图见同目录的角色设定。</noscript>
+<audio id="voice" preload="none" src="data:audio/wav;base64,__LINE__"></audio>
+<script id="poses" type="application/octet-stream">__SHOTS__</script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id),stage=$('stage'),cv=$('canvas'),ctx=cv.getContext('2d',{alpha:false})
+const data=$('poses').textContent.trim().split('|')
+$('poses').remove()
+const looks=[...document.querySelectorAll('[data-variant]')],lenses=[...document.querySelectorAll('[data-wide]')],points=[...document.querySelectorAll('[data-pos]')]
+const dial=$('dial'),split=$('split'),degrees=$('degrees'),play=$('auto'),hear=$('hear'),voice=$('voice'),scale=1344
+const cache=new Map(),names=['仪式兜帽','发辫','两套造型对照']
+let frame=7,variant=0,wide=0,frac=.5,auto=false,last=0,tick=0,swipe=null,seq=0,lastGood=-1
+let request=0
+const angle=a=>(a%120+120)%120,ptr=(k,n=variant)=>wide*240+(n===1?120:0)+angle(k),url=n=>'data:image/webp;base64,'+data[n]
+function message(text){$('problem').textContent=text;$('problem').hidden=!text}
+function load(i){
+ let item=cache.get(i)
+ if(item){cache.delete(i);cache.set(i,item);return item}
+ const im=new Image()
+ im.decoding='async';im.src=url(i)
+ item=im.decode().then(()=>im)
+ cache.set(i,item)
+ while(cache.size>18)cache.delete(cache.keys().next().value)
+ return item
+}
+function stop(){auto=false;play.setAttribute('aria-pressed','false');play.textContent='自动旋转';cancelAnimationFrame(tick)}
+function draw(a,b){
+ ctx.drawImage(a,0,0,scale,scale)
+ if(b){ctx.save();ctx.beginPath();ctx.rect(Math.floor(frac*scale),0,scale,scale);ctx.clip();ctx.drawImage(b,0,0,scale,scale);ctx.restore()}
+}
+function controls(){
+ for(const b of looks)b.setAttribute('aria-pressed',String(variant===Number(b.dataset.variant)))
+ for(const b of lenses)b.setAttribute('aria-pressed',String(wide===Number(b.dataset.wide)))
+ split.hidden=$('leftTag').hidden=$('rightTag').hidden=variant!==2
+ $('tip').textContent=variant===2?'拖动竖线对比造型，拖动两侧画面旋转':(matchMedia('(pointer: coarse)').matches?'左右滑动旋转，拖动滑块微调角度':'拖动画面旋转，方向键每次微调 3°')
+ for(const b of points)b.firstElementChild.src=url(ptr(+b.dataset.pos))
+}
+let committed=null
+async function paint(){
+ request=0
+ const n=++seq,k=frame,what=variant,f=wide
+ const i=ptr(k),ix=what===2?ptr(k,1):-1
+ try{
+  const pics=await Promise.all([load(i),ix>=0?load(ix):null])
+  if(n!==seq||k!==frame||what!==variant||f!==wide)return
+  committed=pics;draw(...pics)
+  cv.setAttribute('aria-label','萨尔 · '+names[what]+'，'+(f?'全身':'近景')+'，'+(k*3)+' 度')
+  lastGood=i;$('load').hidden=true
+  for(const u of [1,-1,2]){
+   load(ptr(k+u)).catch(()=>{})
+   if(variant===2)load(ptr(k+u,1)).catch(()=>{})
+  }
+ }catch(err){if(n===seq){stop();$('load').hidden=true;message('这个角度未能载入。请切换角度，或使用支持 WebP 的浏览器。')}}
+}
+function setFrame(k){
+ frame=angle(Math.round(k));dial.value=String(frame)
+ degrees.textContent=frame*3+'°';dial.setAttribute('aria-valuetext',frame*3+' 度')
+ for(const b of points)b.setAttribute('aria-current',String(frame===+b.dataset.pos))
+ if(!request)request=requestAnimationFrame(paint)
+}
+function splitAt(x){
+ frac=Math.max(.06,Math.min(.94,x));split.style.left=(frac*100)+'%'
+ split.setAttribute('aria-valuenow',Math.round(frac*100))
+ if(committed&&variant===2)draw(...committed)
+}
+function mode(v=variant,w=wide){
+ stop();message('');variant=v;wide=w;controls();setFrame(frame)
+}
+function spin(now){
+ if(!auto)return
+ if(now-last>=57){setFrame(frame+1);last=now}
+ tick=requestAnimationFrame(spin)
+}
+function flip(){
+ if(auto){stop();return}
+ auto=true;play.setAttribute('aria-pressed','true');play.textContent='暂停旋转'
+ last=0;tick=requestAnimationFrame(spin)
+}
+play.onclick=flip
+for(const b of looks)b.onclick=()=>mode(+b.dataset.variant)
+for(const b of lenses)b.onclick=()=>mode(variant,+b.dataset.wide)
+for(const b of points)b.onclick=()=>{stop();setFrame(+b.dataset.pos)}
+dial.oninput=()=>{stop();setFrame(+dial.value)}
+stage.addEventListener('pointerdown',e=>{
+ if(e.button!==0||!e.isPrimary)return
+ stop();const r=stage.getBoundingClientRect()
+ swipe={id:e.pointerId,x:e.clientX,k:frame,left:r.left,w:r.width,sep:e.target===split}
+ stage.setPointerCapture(e.pointerId);stage.classList.add('held')
+ if(e.pointerType==='mouse')(swipe.sep?split:stage).focus({preventScroll:true})
+})
+stage.addEventListener('pointermove',e=>{
+ if(!swipe||swipe.id!==e.pointerId)return
+ if(swipe.sep)splitAt((e.clientX-swipe.left)/swipe.w)
+ else setFrame(swipe.k-(e.clientX-swipe.x)*82/swipe.w)
+})
+function release(e){if(swipe&&e.pointerId===swipe.id){swipe=null;stage.classList.remove('held')}}
+for(const event of ['pointerup','pointercancel','lostpointercapture'])stage.addEventListener(event,release)
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||e.target===dial)return
+ const key=e.key,d=key==='ArrowLeft'?-1:key==='ArrowRight'?1:0
+ if(e.target===split&&(d||key==='Home'||key==='End')){
+  e.preventDefault();splitAt(d?frac+.02*d:key==='Home'?.06:.94);return
+ }
+ if(d){e.preventDefault();stop();setFrame(frame+d*(e.shiftKey?5:1))}
+ if(e.target===stage&&key===' '){e.preventDefault();flip()}
+ if(key==='Escape')stop()
+})
+function resetAudio(){hear.setAttribute('aria-pressed','false');hear.textContent='听这句台词'}
+hear.onclick=async()=>{
+ if(!voice.paused){voice.pause();return}
+ message('');voice.currentTime=0
+ try{await voice.play();hear.setAttribute('aria-pressed','true');hear.textContent='停止试听'}
+ catch(e){resetAudio();message('浏览器无法播放单句。可打开制作资料中的 50.wav。')}
+}
+voice.onpause=resetAudio;voice.onended=resetAudio
+document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();voice.pause()}})
+if(data.length===480){controls();setFrame(7)}else message('造型数据不完整，请使用完整的查看页。')
+</script>
+</body></html>

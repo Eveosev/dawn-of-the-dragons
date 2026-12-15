@@ -1,0 +1,21 @@
+ if(u.opt.y>1.5){
+  float2 sp=ray.xz/(.37+abs(ray.y))+.22;
+  float seed=fb(sp*4.+t*.009);
+  float star=h2(floor(sp*1050.));
+  float3 bg=mix(float3(.0011,.003,.009),float3(.011,.142,.213),pow(seed,3.2f)*.64);
+  bg+=float3(.26,.32,.59)*step(.9985,star)*sq(saturate(.7+sin(star*364.+t*2.)*.3));
+  if(u.opt.y>2.5&&u.opt.y<3.5){
+   float2 v=ray.xz/max(.004f,abs(ray.y));
+   float a=atan2(v.y,v.x),r=length(v);
+   float den=1./(.151+r);
+   float intensity=fb(float2(a*3.1+den*.45,den*.52+t*.463));
+   float inter=pow(fb(float2(a*8.1-den*.46,den*2.91+t*6.77)),2.2f);
+   bg+=mix(float3(.039,.133,.417),float3(.454,.043,.277),smoothstep(154.,163.,t))*(.19+intensity*1.41+inter);
+   bg+=float3(.939,.617,.371)*.078*pow(den,1.44f)*(.8+inter)*smoothstep(.0,.51,ray.y);
+   bg+=float3(.961,.654,.322)*exp(-r*8.84)*(1.+3.4*smoothstep(159.,163.5,t));
+  }else if(u.opt.y>3.5){
+   bg+=float3(.115,.038,.241)*sq(seed)*1.86;
+   bg+=float3(.31,.098,.351)*exp(-length(sp-.23)*4.);
+  }
+  return float4(bg,952.);
+ }

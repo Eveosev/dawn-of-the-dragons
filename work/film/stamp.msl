@@ -1,0 +1,11 @@
+struct PanelParams { uint x,y,width,height; float opacity; };
+kernel void printPanel(constant PanelParams& pp [[buffer(0)]], texture2d<float,access::sample> card [[texture(0)]], texture2d<float,access::read_write> dst [[texture(1)]], uint2 xy [[thread_position_in_grid]]) {
+ uint2 idx=xy+uint2(pp.x,pp.y);
+ if(idx.x>=dst.get_width()||idx.y>=dst.get_height())return;
+ float2 uv=(float2(xy)+.5f)/float2(pp.width,pp.height);
+ constexpr sampler LINEAR(coord::normalized, address::clamp_to_edge, filter::linear);
+ float4 ink=card.sample(LINEAR,uv);float opacity=pp.opacity*ink.w;
+ if(opacity<.000001)return;
+ float4 orig=dst.read(idx);
+ dst.write(float4(mix(orig.xyz,ink.xyz,opacity),1.),idx);
+}

@@ -1,0 +1,29 @@
+ if(a.n.w==44.){
+   float2 j=float2(a.c.w,a.a.w);float zd=1.-abs(j.x)-abs(j.y);
+   if(zd<0.)j=(1.-abs(j.yx))*sign(j.xy);
+   float3 T=normalize((m*float4(j,zd,0)).xyz);
+   float3 S=normalize(cross(T,o.n));
+   float t=a.a.x;float k=a.a.z;
+   float seed=k+float(idx)*113.7;float3 rnd=r3(seed),h=r3(seed+17.4);
+   float theta=6.28318*rnd.x+(t-.5)*(.83*h.y+.79)+.136*sin(t*14.+seed);
+   float rad=abs(a.a.y)*sqrt(h.x)*.958;
+   float loose=pow(rnd.z,8.f);
+   float weight=smoothstep(.0,.12,t)*(1.-smoothstep(.8,1.1,t));
+   float wave=sin(seed*.531+t*(8.4+8.*rnd.y));
+   float d=sin(theta)*rad+(.00031+.0037*loose)*wave;
+   float dz=cos(theta)*rad+.00048*wave+loose*(.0027+.0091*weight+.0021*wave);
+   float3 pp=o.p+o.n*dz+S*d;
+   float3 ray=normalize(pp-u.cam.xyz);
+   float3 side=normalize(cross(ray,T));
+   float th=(.000034+.000061*rnd.y)*(1.-.91*smoothstep(.76,1.01,t));
+   float px=2.*length(pp-u.cam.xyz)*u.cam.w/u.dims.y;
+   float scale=max(1.f,px*.34/th);
+   o.p=pp+side*th*min(scale,1.32f)*sign(a.a.y);
+   o.pos=project(o.p,u);
+   o.n=normalize(o.n*(1.+.21*cos(theta))+S*.318*sin(theta));
+   o.a=T;
+   o.c=a.c.xyz*(.861+.571*h.z);
+   o.b=float3(.46+.63*rnd.z,rnd.y,rnd.x);
+   o.kind=44.;
+   return o;
+ }

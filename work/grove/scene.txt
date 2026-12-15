@@ -1,0 +1,12 @@
+file 'rush33/take006.mp4'
+duration 14.958333
+file 'rush33/take007.mp4'
+duration 21.708333
+file 'rush33/take008.mp4'
+duration 22.833333
+file 'rush33/take009.mp4'
+duration 28.083333
+file 'rush33/take010.mp4'
+duration 26.166667
+file 'end90.mp4'
+duration 2.500000

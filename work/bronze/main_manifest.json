@@ -1,0 +1,334 @@
+{
+  "01 独归者.blend": {
+    "bytes": 404649167,
+    "sha256": "1dea1ac668f73ce0e8228cc220a10b92c878705ace58549c73e9216ce48562a7"
+  },
+  "01 独归者.mp4": {
+    "bytes": 2267444800,
+    "sha256": "1e2bd13761d580bf0090dffef32c01ba4dc5d86959909aeb3903bbff0cac422c"
+  },
+  "制作资料/01 独归者 · 剧本与分镜.md": {
+    "bytes": 12896,
+    "sha256": "de07465cce3d04920fdb3bafcdb1e3bb9ab16647eee5839beda66472ac37aced"
+  },
+  "制作资料/01 独归者.srt": {
+    "bytes": 2765,
+    "sha256": "11f390df8272a7a4821dc62ad46ed862b0f163f62db73493758dda11e0c51c89"
+  },
+  "制作资料/两版造型 · 动态对照.mp4": {
+    "bytes": 111256449,
+    "sha256": "37ae93b901be2241280f267518586c9b18edaed9ce866df9040200dc27bebab8"
+  },
+  "制作资料/分集计划.md": {
+    "bytes": 4095,
+    "sha256": "2389ecd16b926ee4309a323efc1c524a85dc1d2ed089cd9e542cea3d9facea1e"
+  },
+  "制作资料/单句对白/01.wav": {
+    "bytes": 371528,
+    "sha256": "36616f5d3a2fc2188853641b1d548898cafcd26dab18ef875028dd11da157af7"
+  },
+  "制作资料/单句对白/02.wav": {
+    "bytes": 452284,
+    "sha256": "c8886e35cfdf3a2948d82d2497398238e97dcb59d0a2fb98fe643090207473b0"
+  },
+  "制作资料/单句对白/03.wav": {
+    "bytes": 483680,
+    "sha256": "e70841256e7a48f1af882708faf1225b60b0ebbbaeeb44108e289f8eaeceb9e2"
+  },
+  "制作资料/单句对白/04.wav": {
+    "bytes": 258468,
+    "sha256": "643cf8fa3f8e6a3ceecc20495e2fe6358193f029327342897958ef5aac6a9d48"
+  },
+  "制作资料/单句对白/05.wav": {
+    "bytes": 541118,
+    "sha256": "383fdae13df650becd6949d94b292fed57cd2a0df9e3f927cc4624bff22c3b15"
+  },
+  "制作资料/单句对白/06.wav": {
+    "bytes": 266824,
+    "sha256": "4e848a886d9741a8fc26eaf7f8f98b705a0d349e1793b99c9b89d63bcad6b8a9"
+  },
+  "制作资料/单句对白/07.wav": {
+    "bytes": 160396,
+    "sha256": "8e6007324839bed9897793b7d9452386cfb695fe0347a50215eca7201bfe7686"
+  },
+  "制作资料/单句对白/08.wav": {
+    "bytes": 215916,
+    "sha256": "05c836fb44751f8cb94f66940d7a1a86badc0cc4cb924f83e59b5284fdd04ae8"
+  },
+  "制作资料/单句对白/09.wav": {
+    "bytes": 359240,
+    "sha256": "f90da2062a90ab3dca72e065ea5f4bdf4391ff724239db50cf1357049f4a512d"
+  },
+  "制作资料/单句对白/10.wav": {
+    "bytes": 290640,
+    "sha256": "299547f696976e4f6185a8ff4e5b02bf26086aeb3bf1a75ac426d653a3b60c96"
+  },
+  "制作资料/单句对白/11.wav": {
+    "bytes": 157796,
+    "sha256": "a10f04f6ceb862c5c77c4ce052a8bc5c30c9c13d89e6e3a7f60da2122521d743"
+  },
+  "制作资料/单句对白/12.wav": {
+    "bytes": 532056,
+    "sha256": "a41031055290e598c3a2ff99638fc939e29472d0990d137a8b4b53506f7b9779"
+  },
+  "制作资料/单句对白/13.wav": {
+    "bytes": 290770,
+    "sha256": "434c0e2a5b9a11d85a2369a155c4958d1660db6f0bff0956be6d43ae2e02fa98"
+  },
+  "制作资料/单句对白/14.wav": {
+    "bytes": 440088,
+    "sha256": "779a5533a23c92c9be5c653fb4caf8ba0fab6fb678852b64a3a90f5466401a86"
+  },
+  "制作资料/单句对白/15.wav": {
+    "bytes": 210234,
+    "sha256": "07895879dcca6819a7a94c9699741e9bcf4f0629ab12a852e499788b19c7fb9a"
+  },
+  "制作资料/单句对白/16.wav": {
+    "bytes": 289914,
+    "sha256": "a3c8f5195a38cd6ea8e89f0579350d3edf52da9f677e654cb77c35c1edf6cb02"
+  },
+  "制作资料/单句对白/17.wav": {
+    "bytes": 484278,
+    "sha256": "9a6410b21ef477a3846d3d34180c5cf6575c6cefe51f196cc8588f5451d07011"
+  },
+  "制作资料/单句对白/18.wav": {
+    "bytes": 435714,
+    "sha256": "c0184d0ffd20b950ca860bc8661a3fe64f1cbfac7c8ac18ff82dd3ace0894605"
+  },
+  "制作资料/单句对白/19.wav": {
+    "bytes": 83072,
+    "sha256": "185473c0a71f88e196070fc4dd84fd9c1aa49ec71b15f741bd77b1787c7f847b"
+  },
+  "制作资料/单句对白/20.wav": {
+    "bytes": 99678,
+    "sha256": "b2ab803d7cfe9a77d46d7ceeb6e732e72ac94c720eab8293659ae3e5e3075141"
+  },
+  "制作资料/单句对白/21.wav": {
+    "bytes": 503638,
+    "sha256": "cb4eb2efdd69d71291baf77218d9049c166a1489396df3af372558614b39f97b"
+  },
+  "制作资料/单句对白/22.wav": {
+    "bytes": 404256,
+    "sha256": "8c5e126520ff656a8b358bcf611e485cb0aac47f2aade3a967ca777888cf18d9"
+  },
+  "制作资料/单句对白/23.wav": {
+    "bytes": 407758,
+    "sha256": "cc9c04b15f0cfa75af335f7ff53e0af8a70d5d0044cf2b72dbd71808df2e8b90"
+  },
+  "制作资料/单句对白/24.wav": {
+    "bytes": 355750,
+    "sha256": "b14289841af40cbe6f69c248a52f6db02dd69107e2dfb0f2771d302fe9b5b3fa"
+  },
+  "制作资料/单句对白/25.wav": {
+    "bytes": 141190,
+    "sha256": "5d98f0a3cc44e17c3426600b83c663d825dab37f917f51df9328e2d51295eae4"
+  },
+  "制作资料/单句对白/26.wav": {
+    "bytes": 118198,
+    "sha256": "5693f54dc82d81d9468817d1f942fd1d44bf85ac67dc178f0b09b6cf361a8115"
+  },
+  "制作资料/单句对白/27.wav": {
+    "bytes": 493112,
+    "sha256": "9679787e791156ac0cdcc7a0b0ad1b42434647b0b79a0f8a44189ca36d521141"
+  },
+  "制作资料/单句对白/28.wav": {
+    "bytes": 516890,
+    "sha256": "212d7c9bcaf2cef3828cb1316ac8629ea34cd4f202a6511d5dfb968724559a9e"
+  },
+  "制作资料/单句对白/29.wav": {
+    "bytes": 232520,
+    "sha256": "9621a4ec6e3bfa2dd6ea7a9c63737715078eb6b627243ecb55d0ecfb685f994a"
+  },
+  "制作资料/单句对白/30.wav": {
+    "bytes": 185716,
+    "sha256": "b30a656c4fbe8e563ac125890bc20d510a5f796f9ebee05e68ead4945c39c519"
+  },
+  "制作资料/单句对白/31.wav": {
+    "bytes": 282992,
+    "sha256": "ed210e8d86533eeff9735e180c774e07dce4910962371aae95add0c2bc7118d0"
+  },
+  "制作资料/单句对白/32.wav": {
+    "bytes": 230444,
+    "sha256": "b42c94816ccc7e7bf3f04b1efaa088a867917b9035b3f4d66968e11b7b4d2840"
+  },
+  "制作资料/单句对白/33.wav": {
+    "bytes": 332154,
+    "sha256": "50e865bbc870f45af0a4150cdbd9738f0a7fbe63d1009daf8ff3736a6e836025"
+  },
+  "制作资料/单句对白/34.wav": {
+    "bytes": 396172,
+    "sha256": "198f7eeaa00e2c4f9c85758540d4a38bc99657faa15765cb061172d63582d310"
+  },
+  "制作资料/单句对白/35.wav": {
+    "bytes": 474332,
+    "sha256": "d7ba76b06b570eaf0e01e366bf0d6a2aa04983b147a26411ab580d2373780b65"
+  },
+  "制作资料/单句对白/36.wav": {
+    "bytes": 265188,
+    "sha256": "926009dc97a20ee98c48db9e3334c8e431047adf58714f7f383dce85f31be7b9"
+  },
+  "制作资料/单句对白/37.wav": {
+    "bytes": 482036,
+    "sha256": "22e6ce5cfbc1fed4640c5385a71798ab7b61139a681d774e4cb85c78c290a167"
+  },
+  "制作资料/单句对白/38.wav": {
+    "bytes": 250656,
+    "sha256": "8fb245b4ac26a60168314ff3de36e70e44bed392789759c9932e337ed942f612"
+  },
+  "制作资料/单句对白/39.wav": {
+    "bytes": 215916,
+    "sha256": "fba495f6033e7c6e07ca2fa6c90bdb755a00667a879429553c74a0b7c07278bc"
+  },
+  "制作资料/单句对白/40.wav": {
+    "bytes": 105010,
+    "sha256": "525f5997fe2d7cb351cc292f8f58a9a4bf4fc2543e3bf8ec9c426ed0abbe4446"
+  },
+  "制作资料/单句对白/41.wav": {
+    "bytes": 444210,
+    "sha256": "02fbe2b6f5eb4e22903eea05412ef901b6a68634f072987b02cfe1ef286eab16"
+  },
+  "制作资料/单句对白/42.wav": {
+    "bytes": 289156,
+    "sha256": "e21198cffd74e7f4b9630237462ac3d50f902438b9bec4b50a8f7fef29c59148"
+  },
+  "制作资料/提克 · 对白试演.blend": {
+    "bytes": 19086660,
+    "sha256": "ab19692a6341525cd466eb9c37f4b82be620c7339eaf701e5128fd2b4fa108e2"
+  },
+  "制作资料/第12镜 · 造型前后.jpg": {
+    "bytes": 303725,
+    "sha256": "9d31b7c5e14f5999f4ff22eb0f5a59441925cb044309e1772e9bb3af2a501149"
+  },
+  "制作资料/重渲染/cards.bin.gz": {
+    "bytes": 440223,
+    "sha256": "ea6313569833ea12496d0dc09bdad250107a94b3c0762812f16b9a203a704f54"
+  },
+  "制作资料/重渲染/chapters.ffmeta": {
+    "bytes": 986,
+    "sha256": "be8f63db8bc26db90431062a38732731e57b33035fdd7681c2185ea7ae26e4ce"
+  },
+  "制作资料/重渲染/cine.metal": {
+    "bytes": 25201,
+    "sha256": "1ecab86d84bb339b805a65882417e637f9db0dfe0e9f08ccb35e9f2b9001c2b0"
+  },
+  "制作资料/重渲染/cues.json": {
+    "bytes": 3547,
+    "sha256": "ad061f7734f42a13746f7eb566bb200ae1526a32d8c88ecd2c9ec41abafc5761"
+  },
+  "制作资料/重渲染/episode.cuts": {
+    "bytes": 296,
+    "sha256": "776447dd46c40c9de7c8575124eeb77928204647fea5530d51e5a1ba24184c2d"
+  },
+  "制作资料/重渲染/export.py": {
+    "bytes": 5046,
+    "sha256": "6ed2dc9374f2944fdf636f33fa5147b192cd3e92cf7ca0f7a21c05dfb91c4c2f"
+  },
+  "制作资料/重渲染/film_render.py": {
+    "bytes": 2613,
+    "sha256": "88df25d40df05e223d7041d4171fad419213c6a28b075d3e35ba8524fc47eb71"
+  },
+  "制作资料/重渲染/rebuild.py": {
+    "bytes": 6973,
+    "sha256": "b82498d3f2000a9d5ad31586c8047635242e3fbabd4b8b634ab0e959302ebe57"
+  },
+  "制作资料/重渲染/renderer.mm": {
+    "bytes": 10779,
+    "sha256": "46f9715626c00ad1690055b04436206a304a57bf35884a851b2284d601c526f2"
+  },
+  "制作资料/重渲染/titles.bin.gz": {
+    "bytes": 5270814,
+    "sha256": "4fc71d3fbfb18b7835947e8223c43f7c12c1134a88450af2f4a48eaa8afe8c28"
+  },
+  "制作资料/重渲染/titles.py": {
+    "bytes": 6255,
+    "sha256": "2b3b9c9bf87ded2e325b663c6ac1717823d773d842dff85183c7cc8820f7d303"
+  },
+  "制作资料/重渲染/turn.cuts": {
+    "bytes": 18,
+    "sha256": "f5c3333c5b4bb46ad8bf3df39530cb6bce7f91c6bbdd56f019ce243fb58331df"
+  },
+  "制作资料/重渲染/用法.md": {
+    "bytes": 4373,
+    "sha256": "1a899747f2baf45e5a192f362f6be1795180f56ef911335b10c83673ea6dab43"
+  },
+  "制作资料/重渲染/转台音乐.flac": {
+    "bytes": 5228472,
+    "sha256": "58113ee20d3950feefa4e74e621bd6f5458d4ced72fbdc5dd3d241eb9fbafbd7"
+  },
+  "制作资料/音轨/01 对白.flac": {
+    "bytes": 35880384,
+    "sha256": "57f88f445ba9ac3decc8682703b9b478cc06ddfb1d334f856a6f0e2cc4c21780"
+  },
+  "制作资料/音轨/02 配乐.flac": {
+    "bytes": 32126576,
+    "sha256": "f548584d0a5c53512e4706a2cd2d06d0359a832b0cc7e192ecef71756f9e6348"
+  },
+  "制作资料/音轨/03 音效.flac": {
+    "bytes": 39567823,
+    "sha256": "0a4897fa1abcd985b81621e1af2b61378e15bc6fe2b6048f36f52781b5546a4b"
+  },
+  "打开说明.md": {
+    "bytes": 3908,
+    "sha256": "edf35a8f670a9f562a8e38516b45e4e9fe4e4fe1631e71ed8ae7bb4c510d9d96"
+  },
+  "角色资产库/blender_assets.cats.txt": {
+    "bytes": 552,
+    "sha256": "a81a0a79afc4f3f0874e0f0bcd8cc2d40914ee863ad4a1a6ecf1e01ac3669e08"
+  },
+  "角色资产库/sync_cast.py": {
+    "bytes": 4868,
+    "sha256": "9bdbf15a33e64f6bf114bb722932ca0e495d328d1a255c0a5eb79e2ed77df90a"
+  },
+  "角色资产库/对白试演.py": {
+    "bytes": 8085,
+    "sha256": "9a7c5f249bc59a08771ea74e63b3a5199189c26bd0ce2d6b042f9313f4ef2218"
+  },
+  "角色资产库/生成对白.py": {
+    "bytes": 4128,
+    "sha256": "e79f8a0b4ad0207e56066880b5c991108e149afcac142513b0353ce141fae301"
+  },
+  "角色资产库/角色复用指南.md": {
+    "bytes": 7418,
+    "sha256": "6a06897400668e366708aa0e020dd2a44477e44d533b1436c4753f37f0dda088"
+  },
+  "角色资产库/角色设定/D 永恒之影.jpg": {
+    "bytes": 2514202,
+    "sha256": "181974cd5d01316366bcf6ba1147fc476c1bd4fd2b596fa2b34fb199e1fe3c0c"
+  },
+  "角色资产库/角色设定/N 诺兹多姆.jpg": {
+    "bytes": 2682870,
+    "sha256": "d05275193abc1620f3221040af490d53712e2217c44bfac6ea09c38f8b9096ab"
+  },
+  "角色资产库/角色设定/R 焰帆.jpg": {
+    "bytes": 2617407,
+    "sha256": "55e942e604f6dcabb75fa802afbceace48e99e406a437614358aee4b3dbddd8e"
+  },
+  "角色资产库/角色设定/T 提克.jpg": {
+    "bytes": 2614300,
+    "sha256": "c090a6cdfbf8a0cadad09cffdfca0dde52d27d3ef5129360040b88ac0f643f8c"
+  },
+  "角色资产库/角色设定/Z 兹里昂.jpg": {
+    "bytes": 2586983,
+    "sha256": "dc490ce7221f7df3becbc5b76af58f76622c0abb76397c0c1fecc06c3ddc704f"
+  },
+  "角色资产库/造型室 · 四龙.mp4": {
+    "bytes": 215781623,
+    "sha256": "ff9a3db8237a76523f0145579bf50429c67443cfe3f819fad0cc7182e864e13c"
+  },
+  "角色资产库/配音环境.txt": {
+    "bytes": 146,
+    "sha256": "be3c4bab2fae0f8d5cace3e3d69cbb554c9ca9e6d34b2909aac9794f7126505c"
+  },
+  "角色资产库/配音设置.json": {
+    "bytes": 22187,
+    "sha256": "447398dcbb203f66dad5a8c6f214b83ccc83725c2e23a860307ed92506c3a8a7"
+  },
+  "角色资产库/龙族角色.blend": {
+    "bytes": 110534489,
+    "sha256": "856d52f0cb5230dd64173e47f488f169644ac56a83424b0de19a0dc34972ddc0"
+  },
+  "龙族造型对照.jpg": {
+    "bytes": 2892841,
+    "sha256": "2d5202eef62a24a10b2a44acf55285b349e218ec34ec66a496d0b262fb6f2668"
+  }
+}

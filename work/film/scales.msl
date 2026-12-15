@@ -1,0 +1,12 @@
+float3 cells(float3 q){
+ float3 id=floor(q),s=fract(q);
+ float d0=8.,d1=8.,v=0.;
+ for(int i=-1;i<2;i++)for(int j=-1;j<2;j++)for(int k=-1;k<2;k++){
+  float3 f=float3(i,j,k),b=fract((id+f)*float3(.1031,.103,.0973));
+  b+=dot(b,b.zyx+31.42);float3 h=fract((b.xxy+b.yzz)*b.zyx);
+  float3 d=f+.224+h*.552-s;
+  float r=dot(d,d);
+  if(r<d0){d1=d0;d0=r;v=h.y;}else d1=min(r,d1);
+ }
+ return float3(sqrt(d0),sqrt(d1)-sqrt(d0),v);
+}

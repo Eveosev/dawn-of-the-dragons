@@ -1,0 +1,762 @@
+[
+ {
+  "first": 0,
+  "last": 48,
+  "name": "濒死",
+  "desc": "兹里昂的眼睑颤动，瞳孔里映出光。",
+  "scene": "memory",
+  "local": 0
+ },
+ {
+  "first": 49,
+  "last": 109,
+  "name": "伸手",
+  "desc": "青铜龙王将右前爪伸向部下。",
+  "scene": "memory",
+  "local": 1
+ },
+ {
+  "first": 110,
+  "last": 158,
+  "name": "一线之隔",
+  "desc": "从日晷边仰望，两张脸之间只剩一线天空。",
+  "scene": "memory",
+  "local": 2
+ },
+ {
+  "first": 159,
+  "last": 212,
+  "name": "退缩",
+  "desc": "兹里昂用尽最后的力气，竭力往后缩。",
+  "scene": "memory",
+  "local": 3
+ },
+ {
+  "first": 213,
+  "last": 269,
+  "name": "来迟了",
+  "desc": "两条龙再次分开。风把时光之沙吹散。",
+  "scene": "memory",
+  "local": 4
+ },
+ {
+  "first": 270,
+  "last": 494,
+  "name": "世界之树下",
+  "desc": "风越过海加尔山。诺达希尔在群峰之间张开树冠。",
+  "scene": "fest",
+  "local": 0
+ },
+ {
+  "first": 495,
+  "last": 578,
+  "name": "避难所",
+  "desc": "顺着枝叶俯冲，月形飞檐与营火渐渐清晰。",
+  "scene": "fest",
+  "local": 1
+ },
+ {
+  "first": 579,
+  "last": 661,
+  "name": "庆典",
+  "desc": "旗帜随风摇晃，山下的人围在一起欢唱。",
+  "scene": "fest",
+  "local": 2
+ },
+ {
+  "first": 662,
+  "last": 748,
+  "name": "余烬",
+  "desc": "低低掠过湖面，树根笼罩溪谷。",
+  "scene": "fest",
+  "local": 3
+ },
+ {
+  "first": 749,
+  "last": 899,
+  "name": "新叶",
+  "desc": "烧焦的根上，一束嫩叶缓缓展开。",
+  "scene": "fest",
+  "local": 4
+ },
+ {
+  "first": 900,
+  "last": 977,
+  "name": "沙落下",
+  "desc": "细小的金砂穿过石英瓶颈，远处欢声被隔绝。",
+  "scene": "council",
+  "local": 0
+ },
+ {
+  "first": 978,
+  "last": 1036,
+  "name": "空位",
+  "desc": "从沙漏退到圆桌边。桌边只有四人。",
+  "scene": "council",
+  "local": 1
+ },
+ {
+  "first": 1037,
+  "last": 1130,
+  "name": "兹里昂",
+  "desc": "诺兹多姆抬眼，念出最后一位归来者的名字。",
+  "scene": "council",
+  "local": 2
+ },
+ {
+  "first": 1131,
+  "last": 1184,
+  "name": "手",
+  "desc": "他松开交叠的手，盯着自己的掌心。",
+  "scene": "council",
+  "local": 3
+ },
+ {
+  "first": 1185,
+  "last": 1253,
+  "name": "我的魔法",
+  "desc": "他垂下眼睛，手指慢慢弯曲。",
+  "scene": "council",
+  "local": 4
+ },
+ {
+  "first": 1254,
+  "last": 1360,
+  "name": "山顶",
+  "desc": "卡雷苟斯犹豫着摊手，向他求证。",
+  "scene": "council",
+  "local": 5
+ },
+ {
+  "first": 1361,
+  "last": 1444,
+  "name": "此时此地",
+  "desc": "越过卡雷的肩膀，能看见诺兹多姆微微点头。",
+  "scene": "council",
+  "local": 6
+ },
+ {
+  "first": 1445,
+  "last": 1502,
+  "name": "现在",
+  "desc": "他把手按回身前，视线偏向桌边。",
+  "scene": "council",
+  "local": 7
+ },
+ {
+  "first": 1503,
+  "last": 1603,
+  "name": "失踪者",
+  "desc": "他想起还有十一位未归。",
+  "scene": "council",
+  "local": 8
+ },
+ {
+  "first": 1604,
+  "last": 1673,
+  "name": "红龙的手",
+  "desc": "阿莱克丝塔萨伸手，唤他的名字。",
+  "scene": "council",
+  "local": 9
+ },
+ {
+  "first": 1674,
+  "last": 1776,
+  "name": "迟到",
+  "desc": "他努力朝她笑了一下。",
+  "scene": "council",
+  "local": 10
+ },
+ {
+  "first": 1777,
+  "last": 1846,
+  "name": "回身",
+  "desc": "他转过身，走向敞开的门。",
+  "scene": "council",
+  "local": 11
+ },
+ {
+  "first": 1847,
+  "last": 1923,
+  "name": "等候",
+  "desc": "他踏上木桥，背影慢慢远去。",
+  "scene": "council",
+  "local": 12
+ },
+ {
+  "first": 1924,
+  "last": 2005,
+  "name": "半句",
+  "desc": "伊瑟拉伸手，才说出半句。",
+  "scene": "council",
+  "local": 13
+ },
+ {
+  "first": 2006,
+  "last": 2056,
+  "name": "桥上",
+  "desc": "从她的肩上望去，桥上只剩一个遥远的背影。",
+  "scene": "council",
+  "local": 14
+ },
+ {
+  "first": 2057,
+  "last": 2157,
+  "name": "散页",
+  "desc": "在她的想象中，散落的纸页围绕她旋转。",
+  "scene": "council",
+  "local": 15
+ },
+ {
+  "first": 2158,
+  "last": 2239,
+  "name": "破碎的词句",
+  "desc": "她试图抓住不断散开的念头。",
+  "scene": "council",
+  "local": 16
+ },
+ {
+  "first": 2240,
+  "last": 2321,
+  "name": "低头",
+  "desc": "最后的书页消失。她垂下头。",
+  "scene": "council",
+  "local": 17
+ },
+ {
+  "first": 2322,
+  "last": 2393,
+  "name": "卡雷",
+  "desc": "阿莱克丝塔萨从木桥收回目光。",
+  "scene": "council",
+  "local": 18
+ },
+ {
+  "first": 2394,
+  "last": 2477,
+  "name": "深岩之洲",
+  "desc": "她看着卡雷，问起远征的结果。",
+  "scene": "council",
+  "local": 19
+ },
+ {
+  "first": 2478,
+  "last": 2582,
+  "name": "报告",
+  "desc": "卡雷缓缓摊开双手。",
+  "scene": "council",
+  "local": 20
+ },
+ {
+  "first": 2583,
+  "last": 2660,
+  "name": "两滴血",
+  "desc": "红色的液滴一前一后浮起。",
+  "scene": "council",
+  "local": 21
+ },
+ {
+  "first": 2661,
+  "last": 2716,
+  "name": "投影",
+  "desc": "他抬起双手，两只手掌之间迸出蓝光。",
+  "scene": "council",
+  "local": 22
+ },
+ {
+  "first": 2717,
+  "last": 2794,
+  "name": "奥术",
+  "desc": "层层法阵相继升起，围住血滴。",
+  "scene": "council",
+  "local": 23
+ },
+ {
+  "first": 2795,
+  "last": 2877,
+  "name": "岩石",
+  "desc": "他转向阿莱克丝塔萨，继续解释。",
+  "scene": "council",
+  "local": 24
+ },
+ {
+  "first": 2878,
+  "last": 2951,
+  "name": "抵抗",
+  "desc": "血滴开始剧烈颤动，从内部崩出细屑。",
+  "scene": "council",
+  "local": 25
+ },
+ {
+  "first": 2952,
+  "last": 3020,
+  "name": "挣扎",
+  "desc": "阿莱克丝塔萨靠近光源。",
+  "scene": "council",
+  "local": 26
+ },
+ {
+  "first": 3021,
+  "last": 3064,
+  "name": "蓄势",
+  "desc": "电弧撕裂正在旋转的血滴。",
+  "scene": "council",
+  "local": 27
+ },
+ {
+  "first": 3065,
+  "last": 3118,
+  "name": "再等一等",
+  "desc": "卡雷竖掌示意稍候。",
+  "scene": "council",
+  "local": 28
+ },
+ {
+  "first": 3119,
+  "last": 3152,
+  "name": "碎裂",
+  "desc": "白光一闪，碎片向外散开，法阵熄灭。",
+  "scene": "council",
+  "local": 29
+ },
+ {
+  "first": 3153,
+  "last": 3204,
+  "name": "复原",
+  "desc": "散开的碎屑重新汇集成两滴。",
+  "scene": "council",
+  "local": 30
+ },
+ {
+  "first": 3205,
+  "last": 3253,
+  "name": "没有用",
+  "desc": "阿莱克丝塔萨说完，垂下手。",
+  "scene": "council",
+  "local": 31
+ },
+ {
+  "first": 3254,
+  "last": 3351,
+  "name": "熄灯",
+  "desc": "卡雷双手落下，术式和血滴消失。",
+  "scene": "council",
+  "local": 32
+ },
+ {
+  "first": 3352,
+  "last": 3454,
+  "name": "办法",
+  "desc": "他握起右手，试着说出自己的判断。",
+  "scene": "council",
+  "local": 33
+ },
+ {
+  "first": 3455,
+  "last": 3542,
+  "name": "前所未有",
+  "desc": "他坚定地迎向同伴的目光。",
+  "scene": "council",
+  "local": 34
+ },
+ {
+  "first": 3543,
+  "last": 3589,
+  "name": "姐妹",
+  "desc": "沉默之后，阿莱克丝塔萨转向妹妹。",
+  "scene": "council",
+  "local": 35
+ },
+ {
+  "first": 3590,
+  "last": 3670,
+  "name": "看见",
+  "desc": "她缓缓伸手。",
+  "scene": "council",
+  "local": 36
+ },
+ {
+  "first": 3671,
+  "last": 3752,
+  "name": "没有梦",
+  "desc": "伊瑟拉短暂闭眼，避开姐姐的目光。",
+  "scene": "council",
+  "local": 37
+ },
+ {
+  "first": 3753,
+  "last": 3819,
+  "name": "坦白",
+  "desc": "她低下头，手从胸前落回腰间。",
+  "scene": "council",
+  "local": 38
+ },
+ {
+  "first": 3820,
+  "last": 3874,
+  "name": "休息",
+  "desc": "姐姐神情缓和了一点。",
+  "scene": "council",
+  "local": 39
+ },
+ {
+  "first": 3875,
+  "last": 3935,
+  "name": "散会",
+  "desc": "三人仍然留在灯光里。视点缓缓升高。",
+  "scene": "council",
+  "local": 40
+ },
+ {
+  "first": 3936,
+  "last": 4031,
+  "name": "次日",
+  "desc": "白日照亮营帐，冥想者坐在树下。伊瑟拉穿过营地。",
+  "scene": "dawn",
+  "local": 0
+ },
+ {
+  "first": 4032,
+  "last": 4098,
+  "name": "停步",
+  "desc": "她抬头看见一团微光，放慢脚步。",
+  "scene": "dawn",
+  "local": 1
+ },
+ {
+  "first": 4099,
+  "last": 4294,
+  "name": "萤火",
+  "desc": "晨雾中，一点光缓缓落在指尖。伊瑟拉追着它抬眼。",
+  "scene": "forests",
+  "local": 0
+ },
+ {
+  "first": 4295,
+  "last": 4362,
+  "name": "空地",
+  "desc": "她走进阳光照亮的林间。萨尔背对晨光，仍在冥想。",
+  "scene": "forests",
+  "local": 1
+ },
+ {
+  "first": 4363,
+  "last": 4417,
+  "name": "轻唤",
+  "desc": "她放轻脚步，等他醒来。",
+  "scene": "forests",
+  "local": 2
+ },
+ {
+  "first": 4418,
+  "last": 4478,
+  "name": "无声",
+  "desc": "他的双眼紧闭。衣料随着呼吸起伏。",
+  "scene": "forests",
+  "local": 3
+ },
+ {
+  "first": 4479,
+  "last": 4501,
+  "name": "俯身",
+  "desc": "她俯下身，右手停在他肩边。",
+  "scene": "forests",
+  "local": 4
+ },
+ {
+  "first": 4502,
+  "last": 4531,
+  "name": "触碰",
+  "desc": "掌心搭上萨尔的手臂。她再次唤他。",
+  "scene": "forests",
+  "local": 5
+ },
+ {
+  "first": 4532,
+  "last": 4564,
+  "name": "醒来",
+  "desc": "先是眉弓松开，继而眼睛追上她的视线。",
+  "scene": "forests",
+  "local": 6
+ },
+ {
+  "first": 4565,
+  "last": 4618,
+  "name": "起身",
+  "desc": "萨尔站起来，两人之间留出半步距离。",
+  "scene": "forests",
+  "local": 7
+ },
+ {
+  "first": 4619,
+  "last": 4720,
+  "name": "致歉",
+  "desc": "他伸出手，稍稍低头。",
+  "scene": "forests",
+  "local": 8
+ },
+ {
+  "first": 4721,
+  "last": 4815,
+  "name": "询问",
+  "desc": "她轻轻摆手，跟他一起坐下。",
+  "scene": "forests",
+  "local": 9
+ },
+ {
+  "first": 4816,
+  "last": 4892,
+  "name": "山声",
+  "desc": "他试着描述能听清的范围。",
+  "scene": "forests",
+  "local": 10
+ },
+ {
+  "first": 4893,
+  "last": 4970,
+  "name": "远望",
+  "desc": "到了山的边缘，声音像是来自水下。",
+  "scene": "forests",
+  "local": 11
+ },
+ {
+  "first": 4971,
+  "last": 5074,
+  "name": "沉入",
+  "desc": "日光变成水面。视点越沉越深。",
+  "scene": "forests",
+  "local": 12
+ },
+ {
+  "first": 5075,
+  "last": 5161,
+  "name": "水流",
+  "desc": "气泡上浮，从指缝间溜走。",
+  "scene": "forests",
+  "local": 13
+ },
+ {
+  "first": 5162,
+  "last": 5237,
+  "name": "回神",
+  "desc": "他转回视线，寻找对方的回答。",
+  "scene": "forests",
+  "local": 14
+ },
+ {
+  "first": 5238,
+  "last": 5297,
+  "name": "问起会议",
+  "desc": "萨尔的询问让伊瑟拉停了片刻。",
+  "scene": "forests",
+  "local": 15
+ },
+ {
+  "first": 5298,
+  "last": 5363,
+  "name": "迟疑",
+  "desc": "她勉强点头，不愿久谈。",
+  "scene": "forests",
+  "local": 16
+ },
+ {
+  "first": 5364,
+  "last": 5400,
+  "name": "取土",
+  "desc": "她侧过身，从苔藓边抓起一撮土。",
+  "scene": "forests",
+  "local": 17
+ },
+ {
+  "first": 5401,
+  "last": 5458,
+  "name": "伸手",
+  "desc": "她转开话题，示意萨尔伸出左手。",
+  "scene": "forests",
+  "local": 18
+ },
+ {
+  "first": 5459,
+  "last": 5492,
+  "name": "相对",
+  "desc": "他摊开左掌。她抬手靠近。",
+  "scene": "forests",
+  "local": 19
+ },
+ {
+  "first": 5493,
+  "last": 5555,
+  "name": "传土",
+  "desc": "她翻转手腕。泥土落在萨尔左掌，细屑从指缝滑过。",
+  "scene": "forests",
+  "local": 20
+ },
+ {
+  "first": 5556,
+  "last": 5623,
+  "name": "看清",
+  "desc": "她观察他的神情，耐心地等。",
+  "scene": "forests",
+  "local": 21
+ },
+ {
+  "first": 5624,
+  "last": 5707,
+  "name": "端详",
+  "desc": "他把手托高，看清那是什么。",
+  "scene": "forests",
+  "local": 22
+ },
+ {
+  "first": 5708,
+  "last": 5745,
+  "name": "掌心",
+  "desc": "泥土的颜色比周围的石头更深。",
+  "scene": "forests",
+  "local": 23
+ },
+ {
+  "first": 5746,
+  "last": 5850,
+  "name": "艾泽拉斯",
+  "desc": "她说出眼前这片土地的名字。",
+  "scene": "forests",
+  "local": 24
+ },
+ {
+  "first": 5851,
+  "last": 5958,
+  "name": "一片土地",
+  "desc": "她指向脚下，又朝远方展开手。",
+  "scene": "forests",
+  "local": 25
+ },
+ {
+  "first": 5959,
+  "last": 6037,
+  "name": "界线",
+  "desc": "她含笑反问。",
+  "scene": "forests",
+  "local": 26
+ },
+ {
+  "first": 6038,
+  "last": 6157,
+  "name": "顿悟",
+  "desc": "他先看着泥土，随后露出笑意。",
+  "scene": "forests",
+  "local": 27
+ },
+ {
+  "first": 6158,
+  "last": 6252,
+  "name": "老师",
+  "desc": "他抬起眼，想起年迈的老师。",
+  "scene": "forests",
+  "local": 28
+ },
+ {
+  "first": 6253,
+  "last": 6321,
+  "name": "刺痛",
+  "desc": "笑意从伊瑟拉的眼中褪去。",
+  "scene": "forests",
+  "local": 29
+ },
+ {
+  "first": 6322,
+  "last": 6364,
+  "name": "就在眼前",
+  "desc": "萨尔仍在微笑。",
+  "scene": "forests",
+  "local": 30
+ },
+ {
+  "first": 6365,
+  "last": 6404,
+  "name": "握紧",
+  "desc": "四指依次收拢，拇指扣上。",
+  "scene": "forests",
+  "local": 31
+ },
+ {
+  "first": 6405,
+  "last": 6484,
+  "name": "起点",
+  "desc": "他握着泥土抬头，决定再试一次。",
+  "scene": "forests",
+  "local": 32
+ },
+ {
+  "first": 6485,
+  "last": 6552,
+  "name": "呼吸",
+  "desc": "两人随树叶的沙沙声调整呼吸。",
+  "scene": "forests",
+  "local": 33
+ },
+ {
+  "first": 6553,
+  "last": 6622,
+  "name": "合眼",
+  "desc": "伊瑟拉也合上双眼，任思绪往下沉。",
+  "scene": "forests",
+  "local": 34
+ },
+ {
+  "first": 6623,
+  "last": 6665,
+  "name": "入地",
+  "desc": "余光逐渐被根须遮住。",
+  "scene": "forests",
+  "local": 35
+ },
+ {
+  "first": 6666,
+  "last": 6776,
+  "name": "同行",
+  "desc": "一线金光沿着巨根穿过黑暗，分支渐次亮起。",
+  "scene": "veil",
+  "local": 0
+ },
+ {
+  "first": 6777,
+  "last": 6838,
+  "name": "回声",
+  "desc": "卡雷的声音传来。试验中的奥术轮在虚空里转动。",
+  "scene": "veil",
+  "local": 1
+ },
+ {
+  "first": 6839,
+  "last": 6883,
+  "name": "旧日的声音",
+  "desc": "蓝色的光辉散开。五重拱门下的金色圆环悬在半空。",
+  "scene": "veil",
+  "local": 2
+ },
+ {
+  "first": 6884,
+  "last": 6925,
+  "name": "睁眼",
+  "desc": "伊瑟拉猛然睁开眼睛，试图看清眼前陌生的亮光。",
+  "scene": "veil",
+  "local": 3
+ },
+ {
+  "first": 6926,
+  "last": 7079,
+  "name": "龙王之厅",
+  "desc": "她俯视下方古老的大厅。镜头掠过她肩侧，石刻与厅堂逐渐显出全貌。",
+  "scene": "veil",
+  "local": 4
+ },
+ {
+  "first": 7080,
+  "last": 7199,
+  "name": "大地的声音",
+  "desc": "灯光照亮石台，在圆环上聚拢。下集预告。",
+  "scene": "veil",
+  "local": 5
+ }
+]

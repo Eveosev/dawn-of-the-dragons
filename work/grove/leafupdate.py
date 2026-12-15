@@ -1,0 +1,16 @@
+from pathlib import Path as P
+p=P('lichen.py');s=p.read_text().replace("if abs(base[1])<.745 and base[0]<-.81:continue", """if abs(base[1])<1.372 and base[0]<-.81:base=site(base[0]-.073,abs(base[1])+1.316)""")
+s=s.replace(" # background leaf arcs",""" # A mossy bank next to the right hand, with a bare patch of ochre soil.
+ p=V([-.86,-.421,.086]);R=rz(-.342)@ry(.021)
+ mosaic(g,p,V([.351,.227,.282]),'826249',52,8.,R,24,12)
+ mosaic(g,p+V([.014,-.021,.075]),V([.319,.23,.221]),'6a8447',51,8.,R,24,12)
+ mosaic(g,p+V([-.007,.026,.199]),V([.165,.132,.104]),'674328',52,8.,R,27,15)
+ # background leaf arcs""")
+s=s.replace("finalize(g,'grass2'","finalize(g,'grass3'").replace("collect('glade2',['wardrobe','grass2'])","collect('woods',['wardrobe','grass3','loam'])")
+p.write_text(s)
+p=P('offering.py')
+s=p.read_text().replace('1.32,.852,1.17','1.36,.857,1.207').replace('tone(col,1.163)','tone(col,1.056)').replace('for k in range(17 if r>=.007 else 9):','for k in range(26 if r>=.007 else 12):').replace('1.25,.91,1.2','1.283,.927,1.226')
+s=s.replace(" if j%12==0:"," if j%8==0:")
+p.write_text(s)
+p=P('forest_camera.py');s=p.read_text().replace("fac=1.02 if kind=='S' else .825","fac=1.02 if kind=='S' else .735")
+p.write_text(s)

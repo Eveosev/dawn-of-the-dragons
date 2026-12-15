@@ -1,0 +1,10 @@
+# Blender Asset Catalog for the Dawn project
+VERSION 1
+
+0d8044ed-8856-5814-a943-6e8fb1fef2e1:龙族角色:龙族角色
+4271a488-c637-57cf-b20a-bb07ce216be4:龙族动作:龙族动作
+93ea7515-e777-5816-bdab-38664bb4b6b3:龙族动作/N 诺兹多姆:N 诺兹多姆
+04fac59b-c589-5bda-93ef-29a386636a45:龙族动作/T 提克:T 提克
+9400db16-1fbd-559c-b0ca-5e69bf0e04f2:龙族动作/Z 兹里昂:Z 兹里昂
+c4370a78-4dad-56ab-a56d-f54bdd1859d6:龙族动作/D 永恒之影:D 永恒之影
+81239a8e-1291-5aec-86ba-6e013e0212fe:龙族动作/R 焰帆:R 焰帆

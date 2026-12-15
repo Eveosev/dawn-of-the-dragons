@@ -1,0 +1,25 @@
+{
+ "bones": [
+  "N.root",
+  "N.skull",
+  "N.jaw",
+  "N.eyeR",
+  "N.upR",
+  "N.dnR",
+  "N.browR",
+  "N.eyeL",
+  "N.upL",
+  "N.dnL",
+  "N.browL"
+ ],
+ "groups": [
+  [
+   "King",
+   1,
+   0,
+   0
+  ]
+ ],
+ "n": 59706,
+ "tri": 114474
+}

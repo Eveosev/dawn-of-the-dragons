@@ -1,0 +1,318 @@
+{
+    "streams": [
+        {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "mime_codec_string": "avc1.640033",
+            "width": 3840,
+            "height": 2160,
+            "coded_width": 3840,
+            "coded_height": 2160,
+            "has_b_frames": 2,
+            "pix_fmt": "yuv420p",
+            "level": 51,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/24000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 7200000,
+            "duration": "300.000000",
+            "bit_rate": "60151701",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "7200",
+            "extradata_size": 50,
+            "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+            },
+            "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            }
+        },
+        {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "mime_codec_string": "mp4a.40.2",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 1024,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 14400000,
+            "duration": "300.000000",
+            "bit_rate": "307989",
+            "nb_frames": "14064",
+            "extradata_size": 5,
+            "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+            },
+            "tags": {
+                "language": "zho",
+                "handler_name": "SoundHandler",
+                "name": "普通话"
+            }
+        },
+        {
+            "index": 2,
+            "codec_name": "bin_data",
+            "codec_long_name": "binary data",
+            "codec_type": "data",
+            "codec_tag_string": "text",
+            "codec_tag": "0x74786574",
+            "id": "0x3",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 14400000,
+            "duration": "300.000000",
+            "bit_rate": "8",
+            "nb_frames": "12",
+            "extradata_size": 63,
+            "disposition": {
+                "default": 0,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+            },
+            "tags": {
+                "language": "eng",
+                "handler_name": "SubtitleHandler"
+            }
+        }
+    ],
+    "chapters": [
+        {
+            "id": 0,
+            "time_base": "1/48000",
+            "start": 0,
+            "start_time": "0.000000",
+            "end": 456000,
+            "end_time": "9.500000",
+            "tags": {
+                "title": "金砂"
+            }
+        },
+        {
+            "id": 1,
+            "time_base": "1/48000",
+            "start": 456000,
+            "start_time": "9.500000",
+            "end": 984000,
+            "end_time": "20.500000",
+            "tags": {
+                "title": "独归者"
+            }
+        },
+        {
+            "id": 2,
+            "time_base": "1/48000",
+            "start": 984000,
+            "start_time": "20.500000",
+            "end": 2520000,
+            "end_time": "52.500000",
+            "tags": {
+                "title": "海加尔山"
+            }
+        },
+        {
+            "id": 3,
+            "time_base": "1/48000",
+            "start": 2520000,
+            "start_time": "52.500000",
+            "end": 3892000,
+            "end_time": "81.083333",
+            "tags": {
+                "title": "归来的只有他"
+            }
+        },
+        {
+            "id": 4,
+            "time_base": "1/48000",
+            "start": 3892000,
+            "start_time": "81.083333",
+            "end": 4530000,
+            "end_time": "94.375000",
+            "tags": {
+                "title": "出发之前"
+            }
+        },
+        {
+            "id": 5,
+            "time_base": "1/48000",
+            "start": 4530000,
+            "start_time": "94.375000",
+            "end": 6660000,
+            "end_time": "138.750000",
+            "tags": {
+                "title": "时沙逆流"
+            }
+        },
+        {
+            "id": 6,
+            "time_base": "1/48000",
+            "start": 6660000,
+            "start_time": "138.750000",
+            "end": 8240000,
+            "end_time": "171.666667",
+            "tags": {
+                "title": "同一个法术"
+            }
+        },
+        {
+            "id": 7,
+            "time_base": "1/48000",
+            "start": 8240000,
+            "start_time": "171.666667",
+            "end": 9192000,
+            "end_time": "191.500000",
+            "tags": {
+                "title": "暮光审判"
+            }
+        },
+        {
+            "id": 8,
+            "time_base": "1/48000",
+            "start": 9192000,
+            "start_time": "191.500000",
+            "end": 10920000,
+            "end_time": "227.500000",
+            "tags": {
+                "title": "谁伤了他"
+            }
+        },
+        {
+            "id": 9,
+            "time_base": "1/48000",
+            "start": 10920000,
+            "start_time": "227.500000",
+            "end": 11948000,
+            "end_time": "248.916667",
+            "tags": {
+                "title": "同一双眼"
+            }
+        },
+        {
+            "id": 10,
+            "time_base": "1/48000",
+            "start": 11948000,
+            "start_time": "248.916667",
+            "end": 13864000,
+            "end_time": "288.833333",
+            "tags": {
+                "title": "原谅我"
+            }
+        },
+        {
+            "id": 11,
+            "time_base": "1/48000",
+            "start": 13864000,
+            "start_time": "288.833333",
+            "end": 14400000,
+            "end_time": "300.000000",
+            "tags": {
+                "title": "时沙落尽"
+            }
+        }
+    ],
+    "format": {
+        "filename": "../stageB/01 独归者.mp4",
+        "nb_streams": 3,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "300.000000",
+        "size": "2267444800",
+        "bit_rate": "60465194",
+        "probe_score": 100,
+        "tags": {
+            "major_brand": "isom",
+            "minor_version": "512",
+            "compatible_brands": "isomiso2avc1mp41",
+            "title": "巨龙的黎明 第一集 独归者",
+            "album": "巨龙的黎明",
+            "encoder": "Lavf63.1.102",
+            "comment": "非官方动画 · 据《龙王的职责》改编"
+        }
+    }
+}

@@ -1,0 +1,99 @@
+struct Dust{float4 pos [[position]];float3 col;float2 uv;float kind [[flat]];};
+vertex Dust moteVert(uint j [[vertex_id]],uint id [[instance_id]],constant U&u [[buffer(0)]]){
+ float2 cr[6]={float2(-1,-1),float2(1,-1),float2(1,1),float2(1,1),float2(-1,1),float2(-1,-1)};
+ Dust o;o.pos=float4(5,5,5,1);o.col=0;o.uv=cr[j];o.kind=0.;
+ float t=u.opt.x;float3 r=r3(.7321*float(id)+42.2);float3 h=r3(.92*float(id)+85.223);float3 p,cl;float rad;
+ float3 amber=float3(1.,.39,.066),whitehot=float3(1.,.781,.32);
+ float3 gold=mix(amber,whitehot,h.z),blue=float3(.132,.543,1.);
+ float3 env=u.anchor.xyz,focus=u.axisA.xyz;
+ float bright=1.;float streak=1.;float angle=6.28*r.z+t*.45;
+ if(u.opt.y>1.5){
+  if(u.opt.y>2.5&&u.opt.y<3.5){
+   float a=r.x*tau;float y=r.y*168.-38.-fract(t*.472)*0.;
+   float radius=2.31+13.5*r.z;
+   a+=.192*t+y*.053;
+   p=float3(cos(a)*radius,y,sin(a)*radius);
+   cl=(r.y<.735?gold:blue)*(.63+4.*sq(h.z));
+   rad=.049+.069*sq(h.y);streak=1.91;angle=a;
+  }else{
+   float a=r.x*tau+t*(.089+.132*floor(3.*h.y));
+   float d=.061+pow(r.z,.777)*9.43;
+   p=float3(cos(a)*d,(r.y-.5)*8.66,sin(a)*d);
+   p.y+=sin(a*3.+r.x*11.+t*.6)*.673;
+   cl=(h.y>.33?gold:blue)*(.167+3.74*sq(h.z));
+   rad=.018+.055*sq(h.x);
+  }
+ }else if(id<2400){
+  // wind blows steadily to the east
+  p=fract(r+float3(-.073* t*(.4+h.y),.019*t,-.051*t*(.62+h.x)));
+  p=(p-.5)*float3(34.,24.,15.)+float3(.0,.0,5.3);
+  if(t>19.&&t<52.)p.x+=floor((u.cam.x+12.)/28.)*28.;
+  p+=float3(.112*sin(p.z+t),.136*cos(t+.63*p.y),.44*sin(.74*t+h.z*9.)+.161*cos(p.x*1.24+t));
+  rad=.012+.081*pow(h.z,6.f);
+  cl=mix(float3(.59,.782,1.),float3(1.,.768,.356),h.y*.69+u.su.w*.74)*(.079+.455*sq(h.x))*(.717+.25*sin(t*3.+h.z*19.));
+  if(u.opt.y>.55){p.z=6.-p.z;cl=amber*(.3+4.8*sq(h.x));streak=2.3;}
+ }else if(id<6800){
+  if(u.anchor.w<.0001)return o;
+  float f=fract(r.x+t*(.587+.201*h.x));float ray=floor(6.*h.z);float q=f*7.+ray*3.+1.228*t;
+  float3 v=float3(-.925-.8*h.z,-.7-.54*h.y,1.823+r.z*1.158);
+  float3 launch=env+float3((r.y-.5)*.829,(h.y-.5)*.28,(r.y-.5)*.365+.094*h.z);
+  p=launch+f*v+float3(0,0,-5.62*f*f);
+  p+=f*float3(sin(q)*.334,cos(q)*.177,.28*sin(ray+f*3.));
+  if(p.z<.054){
+   p.z=.036+.273*abs(sin((.654-f)*19.))*max(0.f,1.-f)*h.y;
+   p.x-=2.6*max(0.f,f-.717)*r.z;
+  }
+  float3 orb=mix(launch,focus,f);
+  orb+=float3(.35*cos(q),sin(q),cos(q))*sin(pi*f)*(.318+.633*h.y);
+  p=mix(p,orb,u.effect.x);
+  float recoil=u.effect.w;
+  if(recoil>0)p+=recoil*float3((h.y-.5)*4.,(r.x-.5)*3.,(r.z-.37)*4.);
+  rad=.017+.065*pow(h.x,4.f);
+  cl=gold*(1.54+6.*sq(h.x))*u.anchor.w*smoothstep(0.,.166,1.-f);
+  bright=.55+.45*sq(sin(7.*t+r.y*133.));
+  streak=1.23;angle=1.067+f*1.275;
+ }else if(id<10300){
+  if(u.axisA.w<=.0001)return o;
+  float a=(r.x*2.-1.)*pi+t*(1.916+.464*floor(h.z*2.));
+  float d=.211+.941*r.y;float lev=(r.z-.5)*1.621;
+  float3 sphere=float3(cos(a)*d,lev, sin(a)*d);
+  p=focus+rot(float2(1),a).x*0.+sphere*u.axisA.w;
+  float k=fract(t*.667*h.y+r.y);
+  if(h.z>.47){
+   p=mix(u.axisB.xyz,focus,k)+float3(.16*cos(a),.27*cos(a),.38*sin(a))*sin(k*3.14159);
+  }
+  rad=.017+.074*sq(h.x);
+  cl=mix(gold,blue,u.effect.y*(h.z<.67?1.:.48))*(.431+6.124*pow(h.y,3.f))*u.axisA.w;
+  bright=.48+.49*sin(4.*t+r.z*33.);
+ }else if(id<13000){
+  float g= u.drift.w;
+  if(g<.001)return o;
+  float r1=(1.+g*(2.+5.*r.x));float a=r.y*tau;
+  p=u.drift.xyz+float3(r1*cos(a),r1*sin(a),.144+sin(pi*g)*h.x*1.33);
+  rad=.16+.364*sq(r.z);
+  cl=float3(.5,.66,.766)*(.041+r.z*.036)*sin(pi*g);
+ }else{
+  return o;
+ }
+ float4 pp=project(p,u);
+ float z=pp.w;
+ if(z<.081)return o;
+ float2 offs=o.uv;
+ float bokeh=abs(u.rt.w/z-1.)*u.up.w*u.dims.y/1080.;
+ float radius=rad*u.dims.y/(2.*z*u.cam.w);
+ float size=clamp(max(radius,.85)+bokeh*1.61,.7,183.);
+ float att=saturate(1.42*radius/size);
+ if(size<1.4)att=max(.32,att);
+ if(u.opt.y<1.5&&id<2400)bright*=smoothstep(.41,2.3,z)*(1.-smoothstep(15.f,31.f,z));
+ if(id<10300&&bokeh>radius&&radius>1.)o.kind=1.;
+ o.col=cl*bright*att*att;
+ offs=rot(offs*float2(streak,1),angle);
+ pp.xy+=offs*size*2.*pp.w/u.dims.xy;
+ o.pos=pp;return o;
+}
+fragment float4 moteFrag(Dust d [[stage_in]]){
+ float r=dot(d.uv,d.uv);
+ float k=.191*exp(-5.2*r)+.998*exp(-28.*r);
+ if(d.kind>.5)k=.078*(1.-smoothstep(.712,.941,r))+.063*exp(-abs(r-.61)*8.);
+ return float4(d.col*k,0);
+}

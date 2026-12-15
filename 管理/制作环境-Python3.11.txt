@@ -1,0 +1,18 @@
+# macOS arm64 · Python 3.11 · 原机虚拟环境快照
+# 其中 bpy 4.5.3 用于早期试验。当前工程在 Blender 5.3.1 桌面版中打开。
+# 发布版的重渲染入口与查看已交付影片不需要安装整份列表。
+bpy==4.5.3
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+Cython==3.3.2
+idna==3.22
+numpy==1.26.4
+pillow==13.0.0
+pycparser==3.12
+requests==2.34.2
+scipy==1.17.1
+soundfile==0.14.0
+typing_extensions==4.16.0
+urllib3==2.8.0
+zstandard==0.26.0

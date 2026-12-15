@@ -1,0 +1,26 @@
+ if(m==44){
+  float3 T=normalize(a.a);
+  float3 H=normalize(V+L);
+  float s=dot(H,T);
+  float primary=pow(saturate(1.-sq(s+.082)),112.f);
+  float secondary=pow(saturate(1.-sq(s-.117)),26.f);
+  float diffuse=.16+.84*sqrt(saturate(1.-sq(dot(T,L))));
+  float vis=shadowing(P,N,saturate(dot(N,L)),u,sm);
+  float forward=pow(saturate(dot(L,-V)),3.);
+  float3 col=keycol(u)*u.sun.w;
+  float3 env=float3(.18,.244,.336)*(.67+.31*N.z);
+  float3 shine=(primary*float3(.076,.079,.083)+secondary*mix(float3(.027),base,.15))*(.41+.74*p.y);
+  float3 body=base*(.151+.89*diffuse);
+  out=base*env+(shine+body)*col*(.092+.908*vis)*(.45+.55*saturate(dot(N,L)));
+  out+=col*forward*vis*(.063+.473*p.x)*diffuse;
+  for(int i=0;i<2;i++){
+   float4 lit=i==0?u.light:u.light2;
+   float3 delta=lit.xyz-P;float3 D=normalize(delta);float d=saturate(dot(D,-V));
+   float3 E=normalize(D+V);
+   float spec=pow(saturate(1.-sq(dot(E,T)+.07)),88.);
+   float scatter=.77+.23*saturate(dot(D,N));
+   float3 tint=lit.w>0?float3(1.,.58,.27):float3(.348,.533,.861);
+   out+=tint*abs(lit.w)/(.373+dot(delta,delta))*(base*.42+.24*spec+.007+.286*sq(d)*sq(p.x)*(.38+.67*p.z))*scatter;
+  }
+  out*=.708+.409*p.x;
+ }else

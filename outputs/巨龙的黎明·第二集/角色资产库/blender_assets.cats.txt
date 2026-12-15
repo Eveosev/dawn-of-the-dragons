@@ -1,0 +1,10 @@
+# Blender Asset Catalog for the Dawn project
+VERSION 1
+
+fdf88e32-de8a-5e9d-b7f7-bd45c96220b4:凡人形态:凡人形态
+ae08fd9a-d7cb-5d22-a0f4-f36cc6fa312e:人物表演:人物表演
+f671a2b5-8e7e-5dbd-a210-5b37efeaddf3:人物表演/诺兹多姆:诺兹多姆
+52f47afa-624e-5187-9d1e-b91f6b06eda1:人物表演/阿莱克丝塔萨:阿莱克丝塔萨
+30ecf193-3d79-551e-8e48-b1db0f22b3c1:人物表演/伊瑟拉:伊瑟拉
+ca7c9bcf-c24c-5218-b6f1-72faa6b104a1:人物表演/卡雷苟斯:卡雷苟斯
+562f5e30-2103-5e96-bb11-e5cc3fc91ff2:人物表演/萨尔:萨尔

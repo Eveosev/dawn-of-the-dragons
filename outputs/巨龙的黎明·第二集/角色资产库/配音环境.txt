@@ -1,0 +1,6 @@
+# macOS Apple Silicon, Python 3.12. Only required by 生成对白.py
+mlx==0.32.4
+mlx-audio==0.6.5
+numpy==2.5.5
+scipy==1.18.1
+transformers==5.22.2
