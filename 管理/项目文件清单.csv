@@ -1,7 +1,7 @@
 ﻿相对路径,所属,类型,用途,管理方式,字节数,SHA256
 .gitattributes,仓库管理,其他,迁移与项目管理,Git,1778,6cda662bfc7bccc1dac46c451bfb14190fcd370e70ca46b5cd6cebba6f15c252
-.gitignore,仓库管理,其他,迁移与项目管理,Git,1060,324403894ff9b9c392f2dcf9845927c99694a069e392b67ef783457fa511952b
-README.md,仓库管理,文档,迁移与项目管理,Git,17106,56d47adf5e6ed7d7844a3cc54e3784b4d0ed1e7c59ea8485c2812596dc94b90b
+.gitignore,仓库管理,其他,迁移与项目管理,Git,1184,6f514265013d20e9f54b72f54082ae8c4da32899cf11f84824b383c80c1c9410
+README.md,仓库管理,文档,迁移与项目管理,Git,17576,1dc1fb0b23e8009b594e48afbedc80b7a85b7d5943788f23891a5bed5bbe9f94
 outputs/巨龙的黎明·第一集/01 独归者.blend,第一集,Blender,分集工程与制作资料,Git LFS,404649167,1dea1ac668f73ce0e8228cc220a10b92c878705ace58549c73e9216ce48562a7
 outputs/巨龙的黎明·第一集/分镜审片.html,第一集,网页,分集工程与制作资料,Git,899703,df641ec0bd84e0c8a363991c83aba8db20afa23b9de37190ee319dc3dfb10c3f
 outputs/巨龙的黎明·第一集/制作资料/01 独归者 · 剧本与分镜.md,第一集,文档,分集工程与制作资料,Git,12911,b145328b99753fa74b778a0c1bab5a6eef66dc382d7e710b0e2d89930fa2e09d
@@ -391,8 +391,8 @@ outputs/巨龙的黎明·第二集/角色资产库/角色设定/萨尔·发辫.j
 outputs/巨龙的黎明·第二集/角色资产库/跨游戏造型索引.md,第二集,文档,分集工程与制作资料,Git,10010,66353ed640b32d7c0de0b80c63abf1bdb57f1a5fc936fd6a832e079f3108b58b
 outputs/巨龙的黎明·第二集/角色资产库/配音环境.txt,第二集,表格与数据,分集工程与制作资料,Git,146,be3c4bab2fae0f8d5cace3e3d69cbb554c9ca9e6d34b2909aac9794f7126505c
 outputs/巨龙的黎明·第二集/角色资产库/配音设置.json,第二集,表格与数据,分集工程与制作资料,Git,29995,56bb28c5b41ae091e3ccf06e8e5a472924e0c2f8b257bf39505660b54187d308
-outputs/魔兽世界·分册 EPUB/01 巨龙的黎明.epub,底本与权重,电子书,改编底本,本地保留,533560,0a46fb799674ad52368fbecb92fe726548286421436be33f6a2a1c3ec9653c09
-outputs/魔兽世界·分册 TXT/01 巨龙的黎明.txt,底本与权重,电子书,改编底本,本地保留,615186,462562d9865dd3075ef0b26f063a4a6abd55e21242c88d5dbf2d3a53bcceabd2
+outputs/魔兽世界·分册 EPUB/01 巨龙的黎明.epub,底本与权重,电子书,改编底本,Git,533560,0a46fb799674ad52368fbecb92fe726548286421436be33f6a2a1c3ec9653c09
+outputs/魔兽世界·分册 TXT/01 巨龙的黎明.txt,底本与权重,电子书,改编底本,Git,615186,462562d9865dd3075ef0b26f063a4a6abd55e21242c88d5dbf2d3a53bcceabd2
 work/bronze/act.py,第一集制作,源码,生成源码和版型,Git,1846,fdcef73e5b6a23d9805eea7b2c5f6cda3517703f8cba32a95397e7ce8e74aae8
 work/bronze/adjust.py,第一集制作,源码,生成源码和版型,Git,1804,80a9988c5d4327dc9667841ef693568c70c50aea8feee08a48df86e2400d529d
 work/bronze/adult.py,第一集制作,源码,生成源码和版型,Git,23407,f05a87ff63532d62ca7ed99d24e10567e38354e4af9b8e2f862a7ca2ba390417

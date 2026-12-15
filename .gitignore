@@ -1,6 +1,6 @@
-# 本机输入随迁移包携带，和项目提交分开。
-/outputs/魔兽世界·分册 EPUB/
-/outputs/魔兽世界·分册 TXT/
+# 仅将本项目使用的第 01 册原文纳入版本管理。
+/outputs/魔兽世界·分册 EPUB/*
+/outputs/魔兽世界·分册 TXT/*
 /outputs/魔兽世界官方小说合集典藏版（全23册）.txt
 /原始合集/
 /work/film/Qwen3-TTS/
@@ -8,6 +8,8 @@
 *.epub
 *.mobi
 *.azw3
+!/outputs/魔兽世界·分册 EPUB/01 巨龙的黎明.epub
+!/outputs/魔兽世界·分册 TXT/01 巨龙的黎明.txt
 # 制作暂存和可选离线归档
 /work/stageB/
 /work/stage02/
