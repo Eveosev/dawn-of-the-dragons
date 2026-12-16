@@ -1,0 +1,10 @@
+#!/bin/zsh
+set -eu
+folder=${0:A:h}
+check="$folder/native_check.py"
+cmd=()
+for arg in "$@"; do
+ if [[ "$arg" = "-P" ]]; then cmd+=(-P "$check"); fi
+ cmd+=("$arg")
+done
+exec /Applications/Blender.app/Contents/MacOS/Blender "${cmd[@]}"

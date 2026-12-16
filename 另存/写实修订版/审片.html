@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>巨龙的黎明 · 本地审片</title><style>*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0c1011;--ink:#f0eee7;--muted:#a6afae;--gold:#e1bf87;--line:rgba(213,201,180,.21);--teal:#a5d0c4;--serif:"Songti SC","STSong","Noto Serif CJK SC",serif;--mono:"SF Mono",Menlo,monospace}
+body{margin:0;background:radial-gradient(ellipse at 8% -8%,#1c2928,transparent 58vw),var(--bg);color:var(--ink);font:15px/1.62 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+.wrap{width:min(1540px,94%);margin:auto}
+header,footer,.line,.toolbar{display:flex;align-items:center;gap:12px}
+header{padding:24px 0 21px;border-bottom:1px solid var(--line);margin-bottom:23px}
+footer,.line{justify-content:space-between}
+.sigil{position:relative;width:46px;height:46px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;transform:rotate(26deg);margin-right:4px}
+.sigil:before,.sigil:after,.sigil i{position:absolute;content:"";border:1px solid var(--gold);border-radius:50%;width:14px;height:49px}
+.sigil:after{transform:rotate(90deg)}.sigil i{height:9px;width:9px;background:var(--gold);box-shadow:0 0 16px #f7ae3d}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.35;letter-spacing:.06em}
+h1{font-size:26px;letter-spacing:.13em}
+h2{font-size:clamp(22px,2.5vw,33px)}
+.mast{line-height:1.1}.mast span{font:9px/1 var(--mono);letter-spacing:.212em;color:var(--gold)}
+.headnote{margin-left:auto;letter-spacing:.12em;color:var(--muted);font-size:13px}
+a{text-decoration:none;color:var(--gold)}
+button,a,select,summary{cursor:pointer;transition:color .15s,background-color .15s,border-color .15s}
+button,select{min-height:37px;background:#141b1d;border:1px solid var(--line);color:var(--ink);font:inherit;font-size:14px;padding:6px 13px;border-radius:6px}
+button:hover,select:hover,button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}a:hover,summary:hover{color:#ffe8bd}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+.kicker{font-size:12px;letter-spacing:.09em;font-variant-numeric:tabular-nums;color:var(--gold);margin-bottom:4px}
+.toolbar{gap:8px;flex-wrap:wrap}
+.footnote,footer{color:var(--muted);font-size:13px}
+footer{border-top:1px solid var(--line);padding:20px 0 36px;margin-top:24px;letter-spacing:.05em}
+@media(max-width:760px){body{font-size:14px}.wrap{width:93%}header{padding:15px 0;margin-bottom:16px;gap:8px}
+.sigil{transform:scale(.79) rotate(26deg);margin-left:-5px}h1{font-size:21px}.mast span{font-size:8px;letter-spacing:.11em}.headnote{font-size:11px;max-width:104px;text-align:right;letter-spacing:.02em}
+.line,footer{align-items:flex-start;flex-direction:column;gap:10px}footer{font-size:11px}}
+@media(max-width:760px){.headnote{word-break:keep-all;max-width:132px}}
+
+#tabs,.files,.controls,.search,#frameForm,.links{display:flex;align-items:center;gap:10px}
+#tabs{margin-bottom:15px;flex-wrap:wrap}#tabs button{padding:9px 15px;background:none;border-color:transparent;font-weight:500;font-size:15px}
+#tabs small{font:12px var(--mono);opacity:.73;letter-spacing:.02em;padding-left:5px}
+#tabs button[aria-pressed=true]{border-color:#cca56980;background:#d4aa6814;color:#efd09b}
+#tabs a{margin-left:auto;font-size:14px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,26vw,428px);gap:20px;scroll-margin-top:18px}
+.movie{min-width:0}video{width:100%;display:block;aspect-ratio:16/9;background:#000;object-fit:contain;box-shadow:0 16px 40px #0003}
+.controls{background:#141b1e;padding:11px 14px;gap:7px;flex-wrap:wrap}
+.controls button,.controls select,.controls input{padding:5px 11px;font-size:13px;min-height:33px}
+.controls output{font:15px var(--mono);letter-spacing:.015em;color:var(--gold);margin-right:9px}
+#frameForm{margin-left:auto;gap:8px;color:var(--muted);font-size:13px}
+input{border:1px solid var(--line);background:#080e10;color:var(--ink);border-radius:5px;padding:8px 11px;font:14px/1.4 inherit;min-width:0}
+#frame{width:85px;font:14px var(--mono)}.files{font-size:13px;margin:13px 0 1px;column-gap:15px;flex-wrap:wrap}
+.files span{margin-right:auto;color:var(--muted)}#error{margin:14px 0;color:var(--gold)}
+aside{display:flex;flex-direction:column;min-height:0;overflow:hidden;border:1px solid var(--line);border-radius:5px;background:#111719}
+.search{padding:13px;justify-content:space-between;border-bottom:1px solid var(--line)}.search strong{font-size:14px;font-weight:500;white-space:nowrap}
+.search input{width:min(68%,240px);font-size:13px}
+#shots{height:0;flex:1 1 auto;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#596464 transparent}
+#shots button{width:100%;display:flex;text-align:left;align-items:center;gap:13px;background:none;border:0;border-bottom:1px solid #ffffff0f;border-radius:0;padding:11px;font-size:14px}
+#shots button:hover{background:#ffffff08}#shots button[aria-current=true]{background:#deb77b16;box-shadow:inset 3px 0 var(--gold);color:var(--gold)}
+#shots img{display:block;width:min(36%,118px);height:auto;aspect-ratio:16/9;flex-shrink:0;object-fit:cover}
+#shots b,#shots small{display:block}#shots b{font-weight:500;line-height:1.34}#shots small{font:11px/1.55 var(--mono);color:var(--muted);margin-top:5px}
+#shots p{padding:30px 18px;color:var(--muted)}
+.activity{display:grid;grid-template-columns:1fr 1.12fr;align-items:center;gap:25px;margin-top:25px;border-top:1px solid var(--line);padding-top:24px}
+h2{font-size:26px}#story,#changes{font-size:14px;margin-top:6px;color:#c9cfcb}
+#changes{color:var(--teal)}#near{display:flex;flex-wrap:wrap;gap:16px;margin-top:11px;font-size:13px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.strip button{border:none;padding:0;background:none;border-radius:0;text-align:left;color:var(--muted);font-size:12px}
+.strip img,.stills img{aspect-ratio:16/9;margin-bottom:5px}
+.strip button:hover,.stills a:hover{color:var(--gold)}
+.strip button:hover img,.stills a:hover img{outline:1px solid var(--gold)}
+.marks{padding:20px 0 5px}.marks button{font-size:13px;color:#e7e1d4;background:transparent;padding:6px 11px}
+.marks button span{color:var(--gold);margin-right:8px;font:12px var(--mono)}
+.lower{margin-top:29px;padding-top:25px;border-top:1px solid var(--line)}
+.desc{margin:8px 0 20px;color:var(--muted);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.cards button{padding:18px;text-align:left;display:flex;flex-direction:column;gap:8px;background:#12191a;line-height:1.62;color:var(--ink)}
+.cards b{font:500 16px var(--serif);color:var(--gold)}
+.cards span{color:#c3cbc8;flex-grow:1}
+.cards small{color:var(--teal);font-size:12px}
+.stills{margin-top:17px;display:grid;grid-template-columns:repeat(5,1fr);gap:17px 10px}.stills a{font-size:13px;color:var(--muted)}
+.links{gap:10px 20px;margin:16px 0;flex-wrap:wrap;font-size:14px}
+@media(max-width:1060px){.cards{grid-template-columns:repeat(2,1fr)}.files span{width:100%}#tabs button{padding:6px 9px}#tabs small{display:none}.controls{gap:4px}.controls button,.controls select{padding:4px 7px}.controls output{font-size:13px;margin-right:4px}.activity{grid-template-columns:.94fr 1.06fr}}
+@media(max-width:900px){main{grid-template-columns:100%;gap:18px}aside{height:286px}.activity{grid-template-columns:1fr;gap:16px}.files span{width:auto}.search{padding:10px 13px}#shots button{padding:9px 13px}.stills{grid-template-columns:repeat(3,1fr)}#tabs{gap:6px}#tabs button{font-size:13px}#tabs a{font-size:13px}}
+@media(max-width:600px){#tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}#tabs a{margin:auto}#tabs button{padding:7px 2px}.files{gap:9px 11px}.files span{width:100%}.controls{padding:10px;gap:6px;justify-content:center}.controls output{font-size:14px}#frameForm{margin:2px 0 0;justify-content:center;width:100%}#frame{width:112px}.cards{grid-template-columns:1fr}.stills{grid-template-columns:1fr 1fr}.marks button{font-size:12px;padding:5px 8px}h2{font-size:23px}#changes,#story{font-size:13px}.lower{margin-top:21px;padding-top:17px}.desc{margin-bottom:14px}}
+.dialogues{border-top:1px solid var(--line);padding-top:18px;margin-top:15px}
+.dialogues summary{color:var(--gold);font-size:16px;letter-spacing:.05em}
+.listen{display:flex;gap:12px;align-items:center;margin:20px 0 12px;flex-wrap:wrap}
+.listen input{width:min(340px,100%);font-size:14px}
+.listen span{color:var(--teal);font-size:13px}
+.listen audio{margin-left:auto;height:37px;max-width:100%}
+#lines{max-height:465px;overflow:auto;overscroll-behavior:contain;scrollbar-color:#596464 transparent;scrollbar-width:thin}
+#lines article{display:grid;align-items:center;grid-template-columns:7em 11em 1fr 6em 6em;gap:12px;border-top:1px solid #ffffff1b;padding:11px 9px}
+#lines time{font:13px var(--mono);color:var(--gold)}
+#lines strong{font-weight:500;color:var(--muted);font-size:13px}
+#lines p{font-size:14px}
+#lines button{font-size:13px;min-height:32px;padding:3px 6px}
+#lines [aria-current=true]{background:#d8b67a12}
+@media(max-width:900px){#lines article{grid-template-columns:6em 1fr 5em 5em}#lines article p{grid-column:1/-1;grid-row:2}.listen audio{margin-left:0}}
+@media(max-width:560px){#lines article{grid-template-columns:1fr 1fr}#lines button{grid-row:3}.listen input{width:100%}}
+
+.transport{background:#101618;display:flex;align-items:center;gap:14px;padding:7px 14px 5px;border-bottom:1px solid #d5c9b415}
+.transport button{padding:3px 0;line-height:1.5;color:var(--muted);font-size:13px;background:none;border-color:transparent;min-height:30px;white-space:nowrap}
+.transport button:hover,.transport #playtoggle{color:var(--gold)}
+.transport #playtoggle{min-width:48px;text-align:left}
+#playhead{width:0;flex:1;cursor:pointer;min-height:24px;margin:0;padding:0;accent-color:var(--gold);border:0;background:none}
+video:not([controls]){cursor:pointer}
+@media(max-width:540px){.transport{padding:6px 10px;gap:9px}.transport button{font-size:12px}}
+</style></head>
+<body><div class="wrap"><header><div class="sigil" aria-hidden="true"><i></i></div><div class="mast"><h1>巨龙的黎明</h1><span>DAWN OF THE DRAGONS</span></div>
+<div class="headnote">写实修订版　/　本地审片</div></header><nav id="tabs">
+ <button data-k="1">第一集　独归者 <small>05:00</small></button>
+ <button data-k="2">第二集　世界之树下 <small>05:00</small></button>
+ <button data-k="3">试镜　萨尔的左掌 <small>00:32</small></button>
+ <a href="风格对照.html" target="_blank" rel="noopener">32 组风格对照　↗</a></nav>
+ <main id="theater">
+ <div class="movie"><video id="screen" aria-label="审片播放器" playsinline controls preload="metadata"></video>
+ <div class="transport">
+ <button id="playtoggle" aria-label="播放" title="播放或暂停">▶ 播放</button>
+ <input type="range" id="playhead" aria-label="播放进度" min="1" max="768" value="1" step="1">
+ <button id="overlay" aria-pressed="false" title="显示浏览器的音量、全屏和播放控件">显示浮层</button>
+ <button id="wide" aria-label="全屏" title="全屏">全屏</button></div>
+ <div class="controls">
+ <output id="clock" title="分、秒、帧"></output>
+ <button id="back" title="上一帧（逗号键）">−1 帧</button><button id="forth" title="下一帧（句号键）">+1 帧</button>
+ <select id="speed" aria-label="播放速度"><option value=".25">0.25 倍</option><option value=".5">0.5 倍</option><option value="1" selected>原速</option><option value="1.5">1.5 倍</option></select>
+ <form id="frameForm"><label for="frame">工程帧</label><input id="frame" autocomplete="off" inputmode="numeric" type="number" min="1" max="7200" required><button>定位</button></form>
+ </div>
+ <div class="files"><span id="which"></span><a id="hd" target="_blank" rel="noopener">1080p 审片 ↗</a><a id="uhd" target="_blank" rel="noopener">4K 原片 ↗</a><a id="source" download>Blender 工程 ↓</a></div>
+ <p id="error" hidden></p></div>
+ <aside><div class="search"><strong id="nshots"></strong><input id="filter" type="search" placeholder="搜索镜号、镜名、角色" aria-label="筛选镜头"></div><div id="shots" tabindex="0"></div></aside></main>
+ <section class="activity"><div class="note">
+ <div class="kicker" id="now"></div><h2 id="shotname"></h2>
+ <p id="story"></p><p id="changes"></p>
+ <div id="near"></div></div>
+ <div class="strip" id="stillStrip"></div></section>
+ <div class="toolbar marks" id="marks"></div>
+ <details class="dialogues"><summary id="talkLabel">对白复听</summary>
+ <div class="listen"><input type="search" id="q" aria-label="筛选台词" placeholder="搜索角色或台词"><span id="announcer" aria-live="polite"></span><audio id="voice" controls preload="none" aria-label="本句原声"></audio></div>
+ <div id="lines"></div></details>
+ <section class="lower"><div class="line"><h2>萨尔的左掌</h2><div class="toolbar"><button id="run">从触肩开始播放</button><button id="dialog">连看林间对戏</button><a href="第二集/林间对戏%20·%20连续审片%201080p.mp4" target="_blank" rel="noopener">连续选段 01:56 ↗</a></div></div>
+ <p class="desc">选中下列任意一项，可在试镜中定位对应帧。试镜由原片四段组成，整集另保留前后反应镜头。</p>
+ <div class="cards"><button class="card" data-spot="5511"><b>01　翻腕</b><span>伊瑟拉向左倾掌，转动由前臂带起。传土时腕部弯折最大约 30.5°。</span><small>第二集　第 5511 帧　↗</small></button><button class="card" data-spot="5524"><b>02　离手</b><span>泥土滑过小指侧掌缘。镜头改到掌心一侧，两手的轮廓在落土时分开。</span><small>第二集　第 5524 帧　↗</small></button><button class="card" data-spot="5481"><b>03　比例</b><span>相对而坐时拉远机位，减少近手放大。萨尔双手同步缩至原比例的 91.1%。</span><small>第二集　第 5481 帧　↗</small></button><button class="card" data-spot="5577"><b>04　承托</b><span>补回原镜头隐藏的左掌与护腕。试镜第 337 帧可以看到掌面对土堆的支撑。</span><small>第二集　第 5577 帧　↗</small></button><button class="card" data-spot="6386"><b>05　受重与握紧</b><span>135 块土分批落下，指节下沉后收拢。拇指最后从外侧扣上。</span><small>第二集　第 6386 帧　↗</small></button><button class="card" data-spot="4519"><b>06　触肩与起身</b><span>指尖分次贴肩，萨尔稍后抬头。起身时脚掌先落稳，念珠与衣物随后停住。</span><small>第二集　第 4519 帧　↗</small></button><button class="card" data-spot="6093"><b>07　口型与剪辑</b><span>按原声重调 7 句的起落、闭口和停顿。试镜三处连接用直接切换，保留正片原节奏。</span><small>第二集　第 6093 帧　↗</small></button></div></section>
+ <section class="lower"><div class="line"><h2>4K 静帧</h2><a href="风格对照.html" target="_blank" rel="noopener">原美术概念与同帧对照 ↗</a></div>
+ <div class="stills"><a href="%E5%AE%A1%E7%89%87/1-1450-4K.jpg" target="_blank" rel="noopener"><img src="审片/1-1450-修订.jpg" alt="" loading="lazy"><span>诺兹多姆　↗</span></a><a href="%E5%AE%A1%E7%89%87/1-1548-4K.jpg" target="_blank" rel="noopener"><img src="审片/1-1548-修订.jpg" alt="" loading="lazy"><span>青铜日晷　↗</span></a><a href="%E5%AE%A1%E7%89%87/1-5491-4K.jpg" target="_blank" rel="noopener"><img src="审片/1-5491-修订.jpg" alt="" loading="lazy"><span>同一双眼　↗</span></a><a href="%E5%AE%A1%E7%89%87/2-1071-4K.jpg" target="_blank" rel="noopener"><img src="审片/2-1071-修订.jpg" alt="" loading="lazy"><span>诺兹多姆　↗</span></a><a href="%E5%AE%A1%E7%89%87/2-1319-4K.jpg" target="_blank" rel="noopener"><img src="审片/2-1319-修订.jpg" alt="" loading="lazy"><span>卡雷苟斯　↗</span></a><a href="%E5%AE%A1%E7%89%87/2-2400-4K.jpg" target="_blank" rel="noopener"><img src="审片/2-2400-修订.jpg" alt="" loading="lazy"><span>阿莱克丝塔萨　↗</span></a><a href="%E5%AE%A1%E7%89%87/2-4185-4K.jpg" target="_blank" rel="noopener"><img src="审片/2-4185-修订.jpg" alt="" loading="lazy"><span>萤火　↗</span></a><a href="%E5%AE%A1%E7%89%87/2-5577-4K.jpg" target="_blank" rel="noopener"><img src="审片/2-5577-修订.jpg" alt="" loading="lazy"><span>左掌　↗</span></a><a href="%E5%AE%A1%E7%89%87/2-6152-4K.jpg" target="_blank" rel="noopener"><img src="审片/2-6152-修订.jpg" alt="" loading="lazy"><span>释然　↗</span></a><a href="%E5%AE%A1%E7%89%87/1-0169-4K.jpg" target="_blank" rel="noopener"><img src="审片/1-0169-修订.jpg" alt="" loading="lazy"><span>兹里昂　↗</span></a></div></section>
+ <section class="lower"><h2>制作记录</h2><div class="links">
+ <a href="审片/镜头复核.csv" download>155 镜复核表</a><a href="审片/对白核对.csv" download>100 句对白核对</a>
+ <a href="审片/传土逐帧.csv" download>交接动作逐帧数据</a>
+ <a href="审片/试镜帧号.csv" download>13 镜试镜帧号</a>
+ <a href="修订说明.md">修订说明与重渲染</a>
+ <a href="审片/校验记录.json">技术校验记录</a></div>
+ <p class="footnote">默认播放 1080p 审片文件。时间按照每秒 24 帧显示，工程从第 1 帧起算。浏览器浮层默认隐藏，可在画面下方开启。暂停后按英文逗号或句号可前后逐帧查看，精确构图以 Blender 工程为准。</p></section>
+<footer><span>巨龙的黎明　·　非官方三维动画</span><span>《龙王的职责》楔子改编　 /　24 FPS</span></footer></div>
+<script>const shows={"1":{"shots":[{"n":1,"name":"伤口里流出的金砂","part":"先让观众听见悔意","ep":1,"a":1,"b":108,"start":1,"mid":55,"keys":[1,55,108],"note":"金砂离开伤口时的亮度与虚实变化","who":"兹里昂","flag":"","story":"从金色裂隙向上抬镜。沙粒受风偏离伤口，消失在镜头近处。"},{"n":2,"name":"濒死的目光","part":"先让观众听见悔意","ep":1,"a":109,"b":228,"start":109,"mid":169,"keys":[109,169,228],"note":"眼表反光和迟缓的眼睑动作","who":"兹里昂","flag":"","story":"推向兹里昂的眼睛。他仍有知觉。第一句话留在画外。"},{"n":3,"name":"片名 · 独归者","part":"先让观众听见悔意","ep":1,"a":229,"b":492,"start":229,"mid":361,"keys":[229,361,492],"note":"保留片名及晶体熄灭节奏","who":"","flag":"","story":"天球仪旋转，十二枚晶体依次暗去，最后只剩一枚。"},{"n":4,"name":"海加尔山 · 迟到","part":"正午过后","ep":1,"a":493,"b":654,"start":493,"mid":574,"keys":[493,574,654],"note":"山脊尺度、雪线和飞行轮廓","who":"诺兹多姆","flag":"","story":"由右前方追拍。山尖从下方进入，给出飞行的高度和方向。"},{"n":5,"name":"越过雪线","part":"正午过后","ep":1,"a":655,"b":828,"start":655,"mid":742,"keys":[655,742,828],"note":"翼膜透光与雪壁视差","who":"诺兹多姆","flag":"","story":"镜头逐渐靠近脸侧。翼尖越过镜头，山脊向后掠去。"},{"n":6,"name":"天际的裂痕","part":"正午过后","ep":1,"a":829,"b":960,"start":829,"mid":895,"keys":[829,895,960],"note":"脊背、日轮和裂缝的层次","who":"诺兹多姆","flag":"","story":"从脊背向前望，日轮停在两翼之间。天边出现紫色裂缝。"},{"n":7,"name":"未来合拢","part":"正午过后","ep":1,"a":961,"b":1086,"start":961,"mid":1024,"keys":[961,1024,1086],"note":"目光、眼睑与鳞片受光","who":"诺兹多姆","flag":"","story":"诺兹多姆迎风抬头。他本能地去看未来，眼前却只剩阴影。"},{"n":8,"name":"高峰在望","part":"正午过后","ep":1,"a":1087,"b":1197,"start":1087,"mid":1142,"keys":[1087,1142,1197],"note":"山巅日晷、林线与俯拍空间","who":"诺兹多姆、提克、兹里昂","flag":"","story":"从尾后绕至侧上方，让山巅日晷和等候的同族进入视线。"},{"n":9,"name":"爪落石面","part":"正午过后","ep":1,"a":1198,"b":1260,"start":1198,"mid":1229,"keys":[1198,1229,1260],"note":"爪部落点及石面的接触阴影","who":"诺兹多姆","flag":"","story":"巨爪收向腹部，再伸直承重。石面震动，灰尘往四周散。"},{"n":10,"name":"提克呼喊","part":"回来几头","ep":1,"a":1261,"b":1344,"start":1261,"mid":1303,"keys":[1261,1303,1344],"note":"目光、眼睑与鳞片受光","who":"提克","flag":"","story":"提克抬头呼喊。她刚飞过很远的路，说完第二句话才换气。"},{"n":11,"name":"相隔咫尺","part":"回来几头","ep":1,"a":1345,"b":1412,"start":1345,"mid":1379,"keys":[1345,1379,1412],"note":"两头龙的视线与距离","who":"兹里昂","flag":"","story":"镜头从提克身前落到地面，停在同伴萎缩的头颅上。"},{"n":12,"name":"认出兹里昂","part":"回来几头","ep":1,"a":1413,"b":1487,"start":1413,"mid":1450,"keys":[1413,1450,1487],"note":"眼睛近景、眼睑与角质层反光","who":"诺兹多姆","flag":"","story":"他认出伤者，动作慢了半拍。下颌张开，喉头绷紧。"},{"n":13,"name":"日晷上的三头龙","part":"回来几头","ep":1,"a":1488,"b":1607,"start":1488,"mid":1548,"keys":[1488,1548,1607],"note":"日晷刻度、龙群站位与投影","who":"诺兹多姆、提克、兹里昂","flag":"","story":"左高、右中、下方最低。用三头龙的高度差交代关系。"},{"n":14,"name":"只回来一个","part":"回来几头","ep":1,"a":1608,"b":1731,"start":1608,"mid":1670,"keys":[1608,1670,1731],"note":"目光、眼睑与鳞片受光","who":"提克","flag":"","story":"提克朝龙王抬眼，随后把目光移回兹里昂。"},{"n":15,"name":"龙王压下怒火","part":"回来几头","ep":1,"a":1732,"b":1857,"start":1732,"mid":1795,"keys":[1732,1795,1857],"note":"目光、眼睑与鳞片受光","who":"诺兹多姆","flag":"","story":"龙王压住音量，报出派遣小队的人数。"},{"n":16,"name":"十二个","part":"回来几头","ep":1,"a":1858,"b":1946,"start":1858,"mid":1902,"keys":[1858,1902,1946],"note":"吼声的起落和收口","who":"诺兹多姆","flag":"","story":"同一个数字再次出口，颌须随着仰头甩开。切至当时的天空。"},{"n":17,"name":"十二道影子","part":"午饭","ep":1,"a":1947,"b":2004,"start":1947,"mid":1976,"keys":[1947,1976,2004],"note":"十二道影子与地面反差","who":"斥候队","flag":"","story":"十二名斥候迎光飞过雪山。把风和鼓声带进回忆。"},{"n":18,"name":"出发之前","part":"午饭","ep":1,"a":2005,"b":2154,"start":2005,"mid":2080,"keys":[2005,2080,2154],"note":"回忆与心声留在画外","who":"兹里昂","flag":"","story":"回忆中的兹里昂昂首站立，姿态放松，仿佛只是短途出行。"},{"n":19,"name":"午饭的约定","part":"午饭","ep":1,"a":2155,"b":2265,"start":2155,"mid":2210,"keys":[2155,2210,2265],"note":"降低背景亮度，保留午饭约定的停顿","who":"斥候队","flag":"","story":"从队伍前方往回看。龙群起伏，画外响起午饭的约定。"},{"n":20,"name":"落在爪边的沙","part":"把时间还给他","ep":1,"a":2266,"b":2328,"start":2266,"mid":2297,"keys":[2266,2297,2328],"note":"爪边沙粒的逆光和焦点","who":"兹里昂","flag":"","story":"由天光切回地面，金砂砸在爪边。午饭的时间已经过去。"},{"n":21,"name":"低头问话","part":"把时间还给他","ep":1,"a":2329,"b":2403,"start":2329,"mid":2366,"keys":[2329,2366,2403],"note":"低头时的焦点与颌部开合","who":"诺兹多姆、提克、兹里昂","flag":"","story":"龙王身体前倾，降低视线，试着让兹里昂看清自己。"},{"n":22,"name":"说不出话","part":"把时间还给他","ep":1,"a":2404,"b":2471,"start":2404,"mid":2438,"keys":[2404,2438,2471],"note":"气息衰弱时的目光","who":"兹里昂","flag":"","story":"伤者勉强抬起下颌，一个字也没说出来。"},{"n":23,"name":"提克打断","part":"把时间还给他","ep":1,"a":2472,"b":2556,"start":2472,"mid":2514,"keys":[2472,2514,2556],"note":"目光、眼睑与鳞片受光","who":"提克、诺兹多姆","flag":"","story":"借前景里的鼻角框住提克。她打断追问。"},{"n":24,"name":"让我来","part":"把时间还给他","ep":1,"a":2557,"b":2688,"start":2557,"mid":2623,"keys":[2557,2623,2688],"note":"目光、眼睑与鳞片受光","who":"诺兹多姆、提克","flag":"","story":"诺兹多姆看了一眼提克，转向伤口。"},{"n":25,"name":"沙泉","part":"把时间还给他","ep":1,"a":2689,"b":2793,"start":2689,"mid":2741,"keys":[2689,2741,2793],"note":"时沙的亮度、散射和速度感","who":"兹里昂","flag":"","story":"拉近沙流，转动镜头，让散落的颗粒短暂悬停。"},{"n":26,"name":"一粒沙的一生","part":"把时间还给他","ep":1,"a":2794,"b":2886,"start":2794,"mid":2840,"keys":[2794,2840,2886],"note":"沙粒前后的焦点层次","who":"兹里昂","flag":"","story":"沙粒开始逆行。从伤口边沿移向金色的弧线。"},{"n":27,"name":"法阵升起","part":"把时间还给他","ep":1,"a":2887,"b":3018,"start":2887,"mid":2953,"keys":[2887,2953,3018],"note":"法阵的亮部与鳞片暗面","who":"诺兹多姆、提克、兹里昂","flag":"","story":"一束光在日晷上汇合，诺兹多姆展开翼膜。"},{"n":28,"name":"第一次召回","part":"把时间还给他","ep":1,"a":3019,"b":3105,"start":3019,"mid":3062,"keys":[3019,3062,3105],"note":"召回时面部光色与视线","who":"诺兹多姆","flag":"","story":"他说出第一声命令。眼睛盯着圆环中心。"},{"n":29,"name":"逆向的圆环","part":"把时间还给他","ep":1,"a":3106,"b":3176,"start":3106,"mid":3141,"keys":[3106,3141,3176],"note":"逆行光环的焦点和高光","who":"提克、兹里昂","flag":"","story":"金环的另一侧浮起蓝光，反方向转动的第二层环逐渐占据中心。"},{"n":30,"name":"第二次召回","part":"把时间还给他","ep":1,"a":3177,"b":3243,"start":3177,"mid":3210,"keys":[3177,3210,3243],"note":"目光、眼睑与鳞片受光","who":"诺兹多姆","flag":"","story":"诺兹多姆用更大的力量再试一次。"},{"n":31,"name":"法术撞击","part":"把时间还给他","ep":1,"a":3244,"b":3330,"start":3244,"mid":3287,"keys":[3244,3287,3330],"note":"保留法术撞击时两侧轮廓","who":"诺兹多姆、提克、兹里昂","flag":"","story":"两种法术在同一点抵消。光线漫过画面，沙粒突然散落。"},{"n":32,"name":"同一个法术","part":"把时间还给他","ep":1,"a":3331,"b":3489,"start":3331,"mid":3410,"keys":[3331,3410,3489],"note":"目光、眼睑与鳞片受光","who":"诺兹多姆","flag":"","story":"他先是错愕，随后意识到对方提前知道了他的施法。"},{"n":33,"name":"提克的证词","part":"每条路都到同一天","ep":1,"a":3490,"b":3624,"start":3490,"mid":3557,"keys":[3490,3557,3624],"note":"目光、眼睑与鳞片受光","who":"提克","flag":"","story":"提克迟疑片刻，补上伤者刚回来时说过的几句话。"},{"n":34,"name":"逆时而飞","part":"每条路都到同一天","ep":1,"a":3625,"b":3726,"start":3625,"mid":3676,"keys":[3625,3676,3726],"note":"光环远近与逆向运动","who":"斥候队","flag":"","story":"与龙群一同穿过相套的圆环，时光回廊向前延伸。"},{"n":35,"name":"回到同一天","part":"每条路都到同一天","ep":1,"a":3727,"b":3834,"start":3727,"mid":3781,"keys":[3727,3781,3834],"note":"重复到达时的气氛与明暗","who":"斥候队","flag":"","story":"镜头转至队伍前方，方向反了，圆环却没有尽头。"},{"n":36,"name":"尽头","part":"每条路都到同一天","ep":1,"a":3835,"b":3924,"start":3835,"mid":3880,"keys":[3835,3880,3924],"note":"回廊终点的高光收束","who":"斥候队","flag":"","story":"拉开距离，让龙影没入唯一明亮的出口。"},{"n":37,"name":"哪一天","part":"每条路都到同一天","ep":1,"a":3925,"b":3999,"start":3925,"mid":3962,"keys":[3925,3962,3999],"note":"目光、眼睑与鳞片受光","who":"诺兹多姆","flag":"","story":"白光退去。诺兹多姆追问，随后停下来等答案。"},{"n":38,"name":"暮光审判","part":"每条路都到同一天","ep":1,"a":4000,"b":4120,"start":4000,"mid":4060,"keys":[4000,4060,4120],"note":"目光、眼睑与鳞片受光","who":"提克","flag":"","story":"提克低头，把这一天的名字说出口。"},{"n":39,"name":"灰烬之原","part":"每条路都到同一天","ep":1,"a":4121,"b":4275,"start":4121,"mid":4198,"keys":[4121,4198,4275],"note":"远处地平线与尘雾分层","who":"","flag":"","story":"进入末日。大地裂开，坍塌的石块在枯树旁漂浮。"},{"n":40,"name":"天熄","part":"每条路都到同一天","ep":1,"a":4276,"b":4414,"start":4276,"mid":4345,"keys":[4276,4345,4414],"note":"天际暗部保留层次","who":"","flag":"","story":"镜头切过残枝，把被吞没的太阳留在树冠旁。"},{"n":41,"name":"终焉的剪影","part":"每条路都到同一天","ep":1,"a":4415,"b":4596,"start":4415,"mid":4506,"keys":[4415,4506,4596],"note":"天幕与剪影之间的反差","who":"永恒之影","flag":"","story":"巨大的暗影在日蚀前张开双翼。此处是龙王对自己死期的想象。"},{"n":42,"name":"伤者与凶手","part":"他认识那双眼睛","ep":1,"a":4597,"b":4726,"start":4597,"mid":4662,"keys":[4597,4662,4726],"note":"目光、眼睑与鳞片受光","who":"诺兹多姆","flag":"","story":"回到山顶。他努力让自己的声音保持平静。"},{"n":43,"name":"永恒龙军团","part":"他认识那双眼睛","ep":1,"a":4727,"b":4848,"start":4727,"mid":4788,"keys":[4727,4788,4848],"note":"军团与前景的空气透视","who":"诺兹多姆、提克、兹里昂","flag":"","story":"提克答出永恒龙军团的名字，兹里昂躺在两者之间。"},{"n":44,"name":"还有他们的首领","part":"他认识那双眼睛","ep":1,"a":4849,"b":5010,"start":4849,"mid":4930,"keys":[4849,4930,5010],"note":"目光、眼睑与鳞片受光","who":"提克","flag":"","story":"提克垂下眼帘，几乎说不出最后一个词。"},{"n":45,"name":"看着我","part":"他认识那双眼睛","ep":1,"a":5011,"b":5124,"start":5011,"mid":5068,"keys":[5011,5068,5124],"note":"目光、眼睑与鳞片受光","who":"诺兹多姆","flag":"","story":"诺兹多姆叫她看着自己，像刚才对兹里昂那样。"},{"n":46,"name":"长什么样","part":"他认识那双眼睛","ep":1,"a":5125,"b":5262,"start":5125,"mid":5194,"keys":[5125,5194,5262],"note":"压低背景和背部亮斑","who":"诺兹多姆、提克","flag":"","story":"两头龙在同一高度对视。龙王要求她描述那头龙。"},{"n":47,"name":"欲言又止","part":"他认识那双眼睛","ep":1,"a":5263,"b":5352,"start":5263,"mid":5308,"keys":[5263,5308,5352],"note":"目光、眼睑与鳞片受光","who":"提克","flag":"","story":"留出一段停顿。提克的视线避开龙王，又回到他的眼睛。"},{"n":48,"name":"认得那双眼睛","part":"他认识那双眼睛","ep":1,"a":5353,"b":5460,"start":5353,"mid":5407,"keys":[5353,5407,5460],"note":"目光的方向与对白停顿","who":"提克","flag":"","story":"提克终于开口。让镜头在她说完前慢慢推近。"},{"n":49,"name":"同一双眼","part":"镜中之龙","ep":1,"a":5461,"b":5520,"start":5461,"mid":5491,"keys":[5461,5491,5520],"note":"虹膜细纹与下一镜同一双眼的呼应","who":"诺兹多姆","flag":"","story":"只留蓝眼、瞳孔和鳞片。风声变轻，心跳变得清楚。"},{"n":50,"name":"镜像","part":"镜中之龙","ep":1,"a":5521,"b":5647,"start":5521,"mid":5584,"keys":[5521,5584,5647],"note":"镜中目光与冷色反光","who":"永恒之影","flag":"","story":"另一只眼睛承接上个镜头的瞳孔，镜头拉开，鳞色变暗。"},{"n":51,"name":"未来的我","part":"镜中之龙","ep":1,"a":5648,"b":5784,"start":5648,"mid":5716,"keys":[5648,5716,5784],"note":"未来形象的轮廓和阴影","who":"永恒之影","flag":"","story":"未来的自己从星尘中显露。保留相同的冠角和颌须轮廓。"},{"n":52,"name":"守护者的恐惧","part":"镜中之龙","ep":1,"a":5785,"b":5974,"start":5785,"mid":5880,"keys":[5785,5880,5974],"note":"目光、眼睑与鳞片受光","who":"诺兹多姆","flag":"","story":"切回暖色龙鳞。他闭眼，终于承认所惧怕的事。"},{"n":53,"name":"俯身","part":"原谅我","ep":1,"a":5975,"b":6124,"start":5975,"mid":6050,"keys":[5975,6050,6124],"note":"俯身时的焦点与面部阴影","who":"诺兹多姆、提克、兹里昂","flag":"","story":"诺兹多姆再次俯下身。提克停在原地，没有上前。"},{"n":54,"name":"第一次道歉","part":"原谅我","ep":1,"a":6125,"b":6262,"start":6125,"mid":6194,"keys":[6125,6194,6262],"note":"垂眼与第一次道歉的停顿","who":"兹里昂","flag":"","story":"第一声道歉留在画外。兹里昂抬头，眼神仍然涣散。"},{"n":55,"name":"第二次道歉","part":"原谅我","ep":1,"a":6263,"b":6389,"start":6263,"mid":6326,"keys":[6263,6326,6389],"note":"第二次道歉时的抬眼与收口","who":"诺兹多姆","flag":"","story":"第二声道歉更轻。让音乐消失，留下呼吸。"},{"n":56,"name":"认出他","part":"原谅我","ep":1,"a":6390,"b":6470,"start":6390,"mid":6430,"keys":[6390,6430,6470],"note":"回应时的眼神和呼吸","who":"兹里昂","flag":"","story":"伤者的眼睛重新聚焦。他看清了面前的脸。"},{"n":57,"name":"后退","part":"原谅我","ep":1,"a":6471,"b":6594,"start":6471,"mid":6533,"keys":[6471,6533,6594],"note":"后退时的景深与负空间","who":"诺兹多姆、提克、兹里昂","flag":"","story":"兹里昂呜咽、抓地，身体向后挪动。龙王下意识退开。"},{"n":58,"name":"最后一点力气","part":"原谅我","ep":1,"a":6595,"b":6753,"start":6595,"mid":6674,"keys":[6595,6674,6753],"note":"最后一口气与金砂余光","who":"诺兹多姆、提克、兹里昂","flag":"","story":"升高镜头，拉开两头龙之间的空隙。金砂逐渐停住。"},{"n":59,"name":"他想躲开我","part":"原谅我","ep":1,"a":6754,"b":6932,"start":6754,"mid":6843,"keys":[6754,6843,6932],"note":"保留心声与表情的时间差","who":"诺兹多姆","flag":"","story":"诺兹多姆没有追上去。最后一句心声说完，视线仍停在原地。"},{"n":60,"name":"片尾 · 时沙落尽","part":"时沙落尽","ep":1,"a":6933,"b":7200,"start":6933,"mid":7067,"keys":[6933,7067,7200],"note":"保留片尾时长、字幕与声轨","who":"","flag":"","story":"天球仪渐远。交代改编出处，留下下一集的地点。"}],"poster":"审片/1-1450-修订.jpg","url":"%E7%AC%AC%E4%B8%80%E9%9B%86/01%20%E7%8B%AC%E5%BD%92%E8%80%85%20%C2%B7%20%E5%86%99%E5%AE%9E%E4%BF%AE%E8%AE%A2%E7%89%88%201080p.mp4","uhd":"%E7%AC%AC%E4%B8%80%E9%9B%86/01%20%E7%8B%AC%E5%BD%92%E8%80%85%20%C2%B7%20%E5%86%99%E5%AE%9E%E4%BF%AE%E8%AE%A2%E7%89%88%204K.mp4","blend":"%E7%AC%AC%E4%B8%80%E9%9B%86/01%20%E7%8B%AC%E5%BD%92%E8%80%85.blend","label":"独归者","key":[169,742,1450,3287,5491,6194]},"2":{"shots":[{"n":1,"name":"濒死","part":"风里的时沙","ep":2,"a":1,"b":49,"start":1,"mid":25,"keys":[1,25,49],"note":"与第一集眼表反光和鳞片纹理衔接","who":"兹里昂","flag":"","story":"兹里昂的眼睑颤动，瞳孔里映出光。"},{"n":2,"name":"伸手","part":"风里的时沙","ep":2,"a":50,"b":110,"start":50,"mid":80,"keys":[50,80,110],"note":"龙爪与青铜日晷的接触","who":"诺兹多姆","flag":"","story":"青铜龙王将右前爪伸向部下。"},{"n":3,"name":"一线之隔","part":"风里的时沙","ep":2,"a":111,"b":159,"start":111,"mid":135,"keys":[111,135,159],"note":"重用第一集山峰与林线","who":"诺兹多姆、兹里昂","flag":"","story":"从日晷边仰望，两张脸之间只剩一线天空。"},{"n":4,"name":"退缩","part":"风里的时沙","ep":2,"a":160,"b":213,"start":160,"mid":187,"keys":[160,187,213],"note":"龙首的焦点与角质层反光","who":"兹里昂","flag":"","story":"兹里昂用尽最后的力气，竭力往后缩。"},{"n":5,"name":"来迟了","part":"风里的时沙","ep":2,"a":214,"b":270,"start":214,"mid":242,"keys":[214,242,270],"note":"金砂消散与群龙轮廓","who":"诺兹多姆、兹里昂","flag":"","story":"两条龙再次分开。风把时光之沙吹散。"},{"n":6,"name":"世界之树下","part":"山脚的庆典","ep":2,"a":271,"b":495,"start":271,"mid":383,"keys":[271,383,495],"note":"树冠、山脊及远雾层次","who":"","flag":"","story":"风越过海加尔山。诺达希尔在群峰之间张开树冠。"},{"n":7,"name":"避难所","part":"山脚的庆典","ep":2,"a":496,"b":579,"start":496,"mid":538,"keys":[496,538,579],"note":"前景叶片与远处灯光的分离","who":"","flag":"","story":"顺着枝叶俯冲，月形飞檐与营火渐渐清晰。"},{"n":8,"name":"庆典","part":"山脚的庆典","ep":2,"a":580,"b":662,"start":580,"mid":621,"keys":[580,621,662],"note":"节庆灯光与远景空气透视","who":"","flag":"","story":"旗帜随风摇晃，山下的人围在一起欢唱。"},{"n":9,"name":"余烬","part":"山脚的庆典","ep":2,"a":663,"b":749,"start":663,"mid":706,"keys":[663,706,749],"note":"树干、根须和水面的空间层次","who":"","flag":"","story":"低低掠过湖面，树根笼罩溪谷。"},{"n":10,"name":"新叶","part":"山脚的庆典","ep":2,"a":750,"b":900,"start":750,"mid":825,"keys":[750,825,900],"note":"嫩叶的逆光与背景虚化","who":"","flag":"","story":"烧焦的根上，一束嫩叶缓缓展开。"},{"n":11,"name":"沙落下","part":"等候","ep":2,"a":901,"b":978,"start":901,"mid":940,"keys":[901,940,978],"note":"金属与晶体的亮度","who":"","flag":"","story":"细小的金砂穿过石英瓶颈，远处欢声被隔绝。"},{"n":12,"name":"空位","part":"等候","ep":2,"a":979,"b":1037,"start":979,"mid":1008,"keys":[979,1008,1037],"note":"检查人物调度、光色和相邻对话的衔接","who":"诺兹多姆、阿莱克丝塔萨、伊瑟拉、卡雷苟斯","flag":"","story":"从沙漏退到圆桌边。桌边只有四人。"},{"n":13,"name":"兹里昂","part":"等候","ep":2,"a":1038,"b":1131,"start":1038,"mid":1085,"keys":[1038,1085,1131],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"诺兹多姆","flag":"","story":"诺兹多姆抬眼，念出最后一位归来者的名字。"},{"n":14,"name":"手","part":"等候","ep":2,"a":1132,"b":1185,"start":1132,"mid":1159,"keys":[1132,1159,1185],"note":"手部、胸针与背景焦点","who":"诺兹多姆","flag":"","story":"他松开交叠的手，盯着自己的掌心。"},{"n":15,"name":"我的魔法","part":"等候","ep":2,"a":1186,"b":1254,"start":1186,"mid":1220,"keys":[1186,1220,1254],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"诺兹多姆","flag":"","story":"他垂下眼睛，手指慢慢弯曲。"},{"n":16,"name":"山顶","part":"等候","ep":2,"a":1255,"b":1361,"start":1255,"mid":1308,"keys":[1255,1308,1361],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"卡雷苟斯","flag":"","story":"卡雷苟斯犹豫着摊手，向他求证。"},{"n":17,"name":"此时此地","part":"等候","ep":2,"a":1362,"b":1445,"start":1362,"mid":1404,"keys":[1362,1404,1445],"note":"检查人物调度、光色和相邻对话的衔接","who":"诺兹多姆、卡雷苟斯","flag":"","story":"越过卡雷的肩膀，能看见诺兹多姆微微点头。"},{"n":18,"name":"现在","part":"等候","ep":2,"a":1446,"b":1503,"start":1446,"mid":1475,"keys":[1446,1475,1503],"note":"检查人物调度、光色和相邻对话的衔接","who":"诺兹多姆、伊瑟拉、卡雷苟斯","flag":"","story":"他把手按回身前，视线偏向桌边。"},{"n":19,"name":"失踪者","part":"等候","ep":2,"a":1504,"b":1604,"start":1504,"mid":1554,"keys":[1504,1554,1604],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"诺兹多姆","flag":"","story":"他想起还有十一位未归。"},{"n":20,"name":"红龙的手","part":"等候","ep":2,"a":1605,"b":1674,"start":1605,"mid":1640,"keys":[1605,1640,1674],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"阿莱克丝塔萨","flag":"","story":"阿莱克丝塔萨伸手，唤他的名字。"},{"n":21,"name":"迟到","part":"等候","ep":2,"a":1675,"b":1777,"start":1675,"mid":1726,"keys":[1675,1726,1777],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"诺兹多姆","flag":"","story":"他努力朝她笑了一下。"},{"n":22,"name":"回身","part":"等候","ep":2,"a":1778,"b":1847,"start":1778,"mid":1813,"keys":[1778,1813,1847],"note":"检查人物调度、光色和相邻对话的衔接","who":"诺兹多姆、阿莱克丝塔萨、卡雷苟斯","flag":"","story":"他转过身，走向敞开的门。"},{"n":23,"name":"等候","part":"等候","ep":2,"a":1848,"b":1924,"start":1848,"mid":1886,"keys":[1848,1886,1924],"note":"背影的发丝与布料层次","who":"诺兹多姆","flag":"","story":"他踏上木桥，背影慢慢远去。"},{"n":24,"name":"半句","part":"半句话","ep":2,"a":1925,"b":2006,"start":1925,"mid":1966,"keys":[1925,1966,2006],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"伊瑟拉","flag":"","story":"伊瑟拉伸手，才说出半句。"},{"n":25,"name":"桥上","part":"半句话","ep":2,"a":2007,"b":2057,"start":2007,"mid":2032,"keys":[2007,2032,2057],"note":"廊桥前后景分离","who":"诺兹多姆","flag":"","story":"从她的肩上望去，桥上只剩一个遥远的背影。"},{"n":26,"name":"散页","part":"半句话","ep":2,"a":2058,"b":2158,"start":2058,"mid":2108,"keys":[2058,2108,2158],"note":"散页的运动层次与人物轮廓","who":"伊瑟拉","flag":"","story":"在她的想象中，散落的纸页围绕她旋转。"},{"n":27,"name":"破碎的词句","part":"半句话","ep":2,"a":2159,"b":2240,"start":2159,"mid":2200,"keys":[2159,2200,2240],"note":"转动机位，减少纸页连续遮脸","who":"伊瑟拉","flag":"","story":"她试图抓住不断散开的念头。"},{"n":28,"name":"低头","part":"半句话","ep":2,"a":2241,"b":2322,"start":2241,"mid":2282,"keys":[2241,2282,2322],"note":"落眼时散页从面前离开","who":"伊瑟拉","flag":"","story":"最后的书页消失。她垂下头。"},{"n":29,"name":"卡雷","part":"两滴血","ep":2,"a":2323,"b":2394,"start":2323,"mid":2359,"keys":[2323,2359,2394],"note":"检查人物调度、光色和相邻对话的衔接","who":"阿莱克丝塔萨、伊瑟拉、卡雷苟斯","flag":"","story":"阿莱克丝塔萨从木桥收回目光。"},{"n":30,"name":"深岩之洲","part":"两滴血","ep":2,"a":2395,"b":2478,"start":2395,"mid":2437,"keys":[2395,2437,2478],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"阿莱克丝塔萨","flag":"","story":"她看着卡雷，问起远征的结果。"},{"n":31,"name":"报告","part":"两滴血","ep":2,"a":2479,"b":2583,"start":2479,"mid":2531,"keys":[2479,2531,2583],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"卡雷苟斯","flag":"","story":"卡雷缓缓摊开双手。"},{"n":32,"name":"两滴血","part":"两滴血","ep":2,"a":2584,"b":2661,"start":2584,"mid":2623,"keys":[2584,2623,2661],"note":"血滴与人物的远近层次","who":"卡雷苟斯","flag":"","story":"红色的液滴一前一后浮起。"},{"n":33,"name":"投影","part":"两滴血","ep":2,"a":2662,"b":2717,"start":2662,"mid":2690,"keys":[2662,2690,2717],"note":"让投影光圈避开面部和口型","who":"卡雷苟斯","flag":"","story":"他抬起双手，两只手掌之间迸出蓝光。"},{"n":34,"name":"奥术","part":"两滴血","ep":2,"a":2718,"b":2795,"start":2718,"mid":2757,"keys":[2718,2757,2795],"note":"光圈与人物的亮暗层次","who":"阿莱克丝塔萨、伊瑟拉、卡雷苟斯","flag":"","story":"层层法阵相继升起，围住血滴。"},{"n":35,"name":"岩石","part":"两滴血","ep":2,"a":2796,"b":2878,"start":2796,"mid":2837,"keys":[2796,2837,2878],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"卡雷苟斯","flag":"","story":"他转向阿莱克丝塔萨，继续解释。"},{"n":36,"name":"抵抗","part":"两滴血","ep":2,"a":2879,"b":2952,"start":2879,"mid":2916,"keys":[2879,2916,2952],"note":"投影符号与血滴的空间关系","who":"阿莱克丝塔萨、卡雷苟斯","flag":"","story":"血滴开始剧烈颤动，从内部崩出细屑。"},{"n":37,"name":"挣扎","part":"两滴血","ep":2,"a":2953,"b":3021,"start":2953,"mid":2987,"keys":[2953,2987,3021],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"阿莱克丝塔萨","flag":"","story":"阿莱克丝塔萨靠近光源。"},{"n":38,"name":"蓄势","part":"两滴血","ep":2,"a":3022,"b":3065,"start":3022,"mid":3044,"keys":[3022,3044,3065],"note":"保持符文的分层和亮度","who":"","flag":"","story":"电弧撕裂正在旋转的血滴。"},{"n":39,"name":"再等一等","part":"两滴血","ep":2,"a":3066,"b":3119,"start":3066,"mid":3093,"keys":[3066,3093,3119],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"卡雷苟斯","flag":"","story":"卡雷竖掌示意稍候。"},{"n":40,"name":"碎裂","part":"两滴血","ep":2,"a":3120,"b":3153,"start":3120,"mid":3137,"keys":[3120,3137,3153],"note":"保留剧情闪白，检查前后轮廓","who":"","flag":"","story":"白光一闪，碎片向外散开，法阵熄灭。"},{"n":41,"name":"复原","part":"两滴血","ep":2,"a":3154,"b":3205,"start":3154,"mid":3180,"keys":[3154,3180,3205],"note":"碎片离开时手与背景的层次","who":"卡雷苟斯","flag":"","story":"散开的碎屑重新汇集成两滴。"},{"n":42,"name":"没有用","part":"两滴血","ep":2,"a":3206,"b":3254,"start":3206,"mid":3230,"keys":[3206,3230,3254],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"阿莱克丝塔萨","flag":"","story":"阿莱克丝塔萨说完，垂下手。"},{"n":43,"name":"熄灯","part":"两滴血","ep":2,"a":3255,"b":3352,"start":3255,"mid":3304,"keys":[3255,3304,3352],"note":"血滴和掌心之间的虚实","who":"卡雷苟斯","flag":"","story":"卡雷双手落下，术式和血滴消失。"},{"n":44,"name":"办法","part":"觉醒者","ep":2,"a":3353,"b":3455,"start":3353,"mid":3404,"keys":[3353,3404,3455],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"卡雷苟斯","flag":"","story":"他握起右手，试着说出自己的判断。"},{"n":45,"name":"前所未有","part":"觉醒者","ep":2,"a":3456,"b":3543,"start":3456,"mid":3500,"keys":[3456,3500,3543],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"卡雷苟斯","flag":"","story":"他坚定地迎向同伴的目光。"},{"n":46,"name":"姐妹","part":"觉醒者","ep":2,"a":3544,"b":3590,"start":3544,"mid":3567,"keys":[3544,3567,3590],"note":"检查人物调度、光色和相邻对话的衔接","who":"阿莱克丝塔萨、伊瑟拉、卡雷苟斯","flag":"","story":"沉默之后，阿莱克丝塔萨转向妹妹。"},{"n":47,"name":"看见","part":"觉醒者","ep":2,"a":3591,"b":3671,"start":3591,"mid":3631,"keys":[3591,3631,3671],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"阿莱克丝塔萨","flag":"","story":"她缓缓伸手。"},{"n":48,"name":"没有梦","part":"觉醒者","ep":2,"a":3672,"b":3753,"start":3672,"mid":3713,"keys":[3672,3713,3753],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"伊瑟拉","flag":"","story":"伊瑟拉短暂闭眼，避开姐姐的目光。"},{"n":49,"name":"坦白","part":"觉醒者","ep":2,"a":3754,"b":3820,"start":3754,"mid":3787,"keys":[3754,3787,3820],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"伊瑟拉","flag":"","story":"她低下头，手从胸前落回腰间。"},{"n":50,"name":"休息","part":"觉醒者","ep":2,"a":3821,"b":3875,"start":3821,"mid":3848,"keys":[3821,3848,3875],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"阿莱克丝塔萨","flag":"","story":"姐姐神情缓和了一点。"},{"n":51,"name":"散会","part":"觉醒者","ep":2,"a":3876,"b":3936,"start":3876,"mid":3906,"keys":[3876,3906,3936],"note":"桌面光色与三人站位","who":"阿莱克丝塔萨、伊瑟拉、卡雷苟斯","flag":"","story":"三人仍然留在灯光里。视点缓缓升高。"},{"n":52,"name":"次日","part":"次日清晨","ep":2,"a":3937,"b":4032,"start":3937,"mid":3985,"keys":[3937,3985,4032],"note":"节庆光源与林地入口的色彩过渡","who":"伊瑟拉","flag":"","story":"白日照亮营帐，冥想者坐在树下。伊瑟拉穿过营地。"},{"n":53,"name":"停步","part":"次日清晨","ep":2,"a":4033,"b":4099,"start":4033,"mid":4066,"keys":[4033,4066,4099],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"伊瑟拉","flag":"","story":"她抬头看见一团微光，放慢脚步。"},{"n":54,"name":"萤火","part":"次日清晨","ep":2,"a":4100,"b":4295,"start":4100,"mid":4198,"keys":[4100,4198,4295],"note":"视线、指尖与萤火的关系","who":"伊瑟拉","flag":"","story":"晨雾中，一点光缓缓落在指尖。伊瑟拉追着它抬眼。"},{"n":55,"name":"空地","part":"两声呼唤","ep":2,"a":4296,"b":4363,"start":4296,"mid":4330,"keys":[4296,4330,4363],"note":"林地初遇时兜帽和石珠的轮廓","who":"伊瑟拉、萨尔","flag":"","story":"她走进阳光照亮的林间。萨尔背对晨光，仍在冥想。"},{"n":56,"name":"轻唤","part":"两声呼唤","ep":2,"a":4364,"b":4418,"start":4364,"mid":4391,"keys":[4364,4391,4418],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"伊瑟拉","flag":"","story":"她放轻脚步，等他醒来。"},{"n":57,"name":"无声","part":"两声呼唤","ep":2,"a":4419,"b":4479,"start":4419,"mid":4449,"keys":[4419,4449,4479],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"萨尔","flag":"","story":"他的双眼紧闭。衣料随着呼吸起伏。"},{"n":58,"name":"俯身","part":"两声呼唤","ep":2,"a":4480,"b":4502,"start":4480,"mid":4491,"keys":[4480,4491,4502],"note":"触肩前的距离与视线","who":"伊瑟拉、萨尔","flag":"⑥","story":"她俯下身，右手停在他肩边。"},{"n":59,"name":"触碰","part":"两声呼唤","ep":2,"a":4503,"b":4532,"start":4503,"mid":4518,"keys":[4503,4518,4532],"note":"五指分次贴肩，肩与颈部稍后响应","who":"伊瑟拉、萨尔","flag":"⑥⑦","story":"伊瑟拉的指尖依次贴住萨尔肩头。她再次唤他。"},{"n":60,"name":"醒来","part":"两声呼唤","ep":2,"a":4533,"b":4565,"start":4533,"mid":4549,"keys":[4533,4549,4565],"note":"指尖离肩，萨尔抬头","who":"萨尔","flag":"⑥","story":"先是眉弓松开，继而眼睛追上她的视线。"},{"n":61,"name":"起身","part":"两声呼唤","ep":2,"a":4566,"b":4619,"start":4566,"mid":4593,"keys":[4566,4593,4619],"note":"脚掌落稳前先移重心，衣装和石珠跟随","who":"伊瑟拉、萨尔","flag":"⑥⑦","story":"萨尔站起来，两人之间留出半步距离。"},{"n":62,"name":"致歉","part":"两声呼唤","ep":2,"a":4620,"b":4721,"start":4620,"mid":4671,"keys":[4620,4671,4721],"note":"停稳后余摆衰减，致歉时的停顿和收口","who":"萨尔","flag":"⑥⑦","story":"他伸出手，稍稍低头。"},{"n":63,"name":"询问","part":"两声呼唤","ep":2,"a":4722,"b":4816,"start":4722,"mid":4769,"keys":[4722,4769,4816],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"伊瑟拉","flag":"","story":"她轻轻摆手，跟他一起坐下。"},{"n":64,"name":"山声","part":"深水","ep":2,"a":4817,"b":4893,"start":4817,"mid":4855,"keys":[4817,4855,4893],"note":"检查人物调度、光色和相邻对话的衔接","who":"伊瑟拉、萨尔","flag":"","story":"他试着描述能听清的范围。"},{"n":65,"name":"远望","part":"深水","ep":2,"a":4894,"b":4971,"start":4894,"mid":4933,"keys":[4894,4933,4971],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"萨尔","flag":"","story":"到了山的边缘，声音像是来自水下。"},{"n":66,"name":"沉入","part":"深水","ep":2,"a":4972,"b":5075,"start":4972,"mid":5024,"keys":[4972,5024,5075],"note":"保留深水回忆的冷调与剪影","who":"萨尔","flag":"","story":"日光变成水面。视点越沉越深。"},{"n":67,"name":"水流","part":"深水","ep":2,"a":5076,"b":5162,"start":5076,"mid":5119,"keys":[5076,5119,5162],"note":"保持水面与手的剪影分离","who":"萨尔","flag":"","story":"气泡上浮，从指缝间溜走。"},{"n":68,"name":"回神","part":"深水","ep":2,"a":5163,"b":5238,"start":5163,"mid":5201,"keys":[5163,5201,5238],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"萨尔","flag":"","story":"他转回视线，寻找对方的回答。"},{"n":69,"name":"问起会议","part":"深水","ep":2,"a":5239,"b":5298,"start":5239,"mid":5269,"keys":[5239,5269,5298],"note":"检查人物调度、光色和相邻对话的衔接","who":"伊瑟拉、萨尔","flag":"","story":"萨尔的询问让伊瑟拉停了片刻。"},{"n":70,"name":"迟疑","part":"深水","ep":2,"a":5299,"b":5364,"start":5299,"mid":5332,"keys":[5299,5332,5364],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"伊瑟拉","flag":"","story":"她勉强点头，不愿久谈。"},{"n":71,"name":"取土","part":"左掌","ep":2,"a":5365,"b":5401,"start":5365,"mid":5383,"keys":[5365,5383,5401],"note":"取土动作与苔藓的遮挡关系","who":"伊瑟拉","flag":"","story":"她侧过身，从苔藓边抓起一撮土。"},{"n":72,"name":"伸手","part":"左掌","ep":2,"a":5402,"b":5459,"start":5402,"mid":5431,"keys":[5402,5431,5459],"note":"持土姿势和手腕转向的准备","who":"伊瑟拉","flag":"","story":"她转开话题，示意萨尔伸出左手。"},{"n":73,"name":"相对","part":"左掌","ep":2,"a":5460,"b":5493,"start":5460,"mid":5477,"keys":[5460,5477,5493],"note":"拉远机位，校正肩部和掌宽比例","who":"伊瑟拉、萨尔","flag":"①③","story":"他摊开左掌。她抬手靠近。"},{"n":74,"name":"传土","part":"左掌","ep":2,"a":5494,"b":5556,"start":5494,"mid":5525,"keys":[5494,5525,5556],"note":"右前臂向左带动翻腕，土块从掌缘离手","who":"伊瑟拉、萨尔","flag":"①②③④⑤","story":"伊瑟拉用右前臂带动手掌向左倾，泥土沿小指一侧落进萨尔左掌。"},{"n":75,"name":"看清","part":"左掌","ep":2,"a":5557,"b":5624,"start":5557,"mid":5591,"keys":[5557,5591,5624],"note":"补回萨尔左掌及护腕，移焦至伊瑟拉","who":"伊瑟拉","flag":"②③④⑤⑦","story":"萨尔的左掌托住泥土。焦点移向伊瑟拉，她耐心地等着。"},{"n":76,"name":"端详","part":"左掌","ep":2,"a":5625,"b":5708,"start":5625,"mid":5667,"keys":[5625,5667,5708],"note":"机位越过指节，从泥土移焦到眼睛","who":"萨尔","flag":"④⑤⑦","story":"他把手托高，看清那是什么。"},{"n":77,"name":"掌心","part":"左掌","ep":2,"a":5709,"b":5746,"start":5709,"mid":5728,"keys":[5709,5728,5746],"note":"泥土保持在掌心，弱化后方右手","who":"萨尔","flag":"⑤","story":"泥土的颜色比周围的石头更深。"},{"n":78,"name":"艾泽拉斯","part":"左掌","ep":2,"a":5747,"b":5851,"start":5747,"mid":5799,"keys":[5747,5799,5851],"note":"颈部肤色、发丝和羽毛的受光","who":"伊瑟拉","flag":"","story":"她说出眼前这片土地的名字。"},{"n":79,"name":"一片土地","part":"左掌","ep":2,"a":5852,"b":5959,"start":5852,"mid":5906,"keys":[5852,5906,5959],"note":"检查人物调度、光色和相邻对话的衔接","who":"伊瑟拉、萨尔","flag":"","story":"她指向脚下，又朝远方展开手。"},{"n":80,"name":"界线","part":"左掌","ep":2,"a":5960,"b":6038,"start":5960,"mid":5999,"keys":[5960,5999,6038],"note":"人物眼神、皮肤和发丝受光，检查对白停顿","who":"伊瑟拉","flag":"","story":"她含笑反问。"},{"n":81,"name":"顿悟","part":"就在眼前","ep":2,"a":6039,"b":6158,"start":6039,"mid":6099,"keys":[6039,6099,6158],"note":"先低头看土，再放松眉间和嘴角","who":"萨尔","flag":"⑦","story":"他先看着泥土，随后露出笑意。"},{"n":82,"name":"老师","part":"就在眼前","ep":2,"a":6159,"b":6253,"start":6159,"mid":6206,"keys":[6159,6206,6253],"note":"释然后的抬眼，念珠保持自然摆幅","who":"伊瑟拉、萨尔","flag":"","story":"他抬起眼，想起年迈的老师。"},{"n":83,"name":"刺痛","part":"就在眼前","ep":2,"a":6254,"b":6322,"start":6254,"mid":6288,"keys":[6254,6288,6322],"note":"笑意渐退，进入答话时的停顿","who":"伊瑟拉","flag":"⑦","story":"笑意从伊瑟拉的眼中褪去。"},{"n":84,"name":"就在眼前","part":"就在眼前","ep":2,"a":6323,"b":6365,"start":6323,"mid":6344,"keys":[6323,6344,6365],"note":"保持笑意与原声收口","who":"萨尔","flag":"⑦","story":"萨尔仍在微笑。"},{"n":85,"name":"握紧","part":"就在眼前","ep":2,"a":6366,"b":6405,"start":6366,"mid":6386,"keys":[6366,6386,6405],"note":"四指依次收拢，拇指从外侧扣住","who":"萨尔","flag":"⑤⑦","story":"四指依次收拢，拇指扣上。"},{"n":86,"name":"起点","part":"就在眼前","ep":2,"a":6406,"b":6485,"start":6406,"mid":6446,"keys":[6406,6446,6485],"note":"拳心与泥土同步，抬头答话","who":"萨尔","flag":"⑦","story":"他握着泥土抬头，决定再试一次。"},{"n":87,"name":"呼吸","part":"就在眼前","ep":2,"a":6486,"b":6553,"start":6486,"mid":6520,"keys":[6486,6520,6553],"note":"呼吸时两人和衣装的轮廓","who":"伊瑟拉、萨尔","flag":"","story":"两人随树叶的沙沙声调整呼吸。"},{"n":88,"name":"合眼","part":"就在眼前","ep":2,"a":6554,"b":6623,"start":6554,"mid":6589,"keys":[6554,6589,6623],"note":"合眼前的微表情与环境光","who":"伊瑟拉","flag":"","story":"伊瑟拉也合上双眼，任思绪往下沉。"},{"n":89,"name":"入地","part":"就在眼前","ep":2,"a":6624,"b":6666,"start":6624,"mid":6645,"keys":[6624,6645,6666],"note":"根须渐隐前的空间关系","who":"伊瑟拉、萨尔","flag":"","story":"余光逐渐被根须遮住。"},{"n":90,"name":"同行","part":"旧日回声","ep":2,"a":6667,"b":6777,"start":6667,"mid":6722,"keys":[6667,6722,6777],"note":"根须和远景光线的节奏","who":"","flag":"","story":"一线金光沿着巨根穿过黑暗，分支渐次亮起。"},{"n":91,"name":"回声","part":"旧日回声","ep":2,"a":6778,"b":6839,"start":6778,"mid":6809,"keys":[6778,6809,6839],"note":"保留回声和投影的时间点","who":"","flag":"","story":"卡雷的声音传来。试验中的奥术轮在虚空里转动。"},{"n":92,"name":"旧日的声音","part":"旧日回声","ep":2,"a":6840,"b":6884,"start":6840,"mid":6862,"keys":[6840,6862,6884],"note":"厅堂轮廓与光环层次","who":"","flag":"","story":"蓝色的光辉散开。五重拱门下的金色圆环悬在半空。"},{"n":93,"name":"睁眼","part":"旧日回声","ep":2,"a":6885,"b":6926,"start":6885,"mid":6906,"keys":[6885,6906,6926],"note":"睁眼时的虹膜反光和眼睑运动","who":"伊瑟拉","flag":"","story":"伊瑟拉猛然睁开眼睛，试图看清眼前陌生的亮光。"},{"n":94,"name":"龙王之厅","part":"旧日回声","ep":2,"a":6927,"b":7080,"start":6927,"mid":7004,"keys":[6927,7004,7080],"note":"保留肩后机位与大厅尺度","who":"伊瑟拉","flag":"","story":"她俯视下方古老的大厅。镜头掠过她肩侧，石刻与厅堂逐渐显出全貌。"},{"n":95,"name":"大地的声音","part":"旧日回声","ep":2,"a":7081,"b":7200,"start":7081,"mid":7141,"keys":[7081,7141,7200],"note":"片尾灯光、字幕与预告时长","who":"","flag":"","story":"灯光照亮石台，在圆环上聚拢。下集预告。"}],"poster":"审片/2-4185-修订.jpg","url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/02%20%E4%B8%96%E7%95%8C%E4%B9%8B%E6%A0%91%E4%B8%8B%20%C2%B7%20%E5%86%99%E5%AE%9E%E4%BF%AE%E8%AE%A2%E7%89%88%201080p.mp4","uhd":"%E7%AC%AC%E4%BA%8C%E9%9B%86/02%20%E4%B8%96%E7%95%8C%E4%B9%8B%E6%A0%91%E4%B8%8B%20%C2%B7%20%E5%86%99%E5%AE%9E%E4%BF%AE%E8%AE%A2%E7%89%88%204K.mp4","blend":"%E7%AC%AC%E4%BA%8C%E9%9B%86/02%20%E4%B8%96%E7%95%8C%E4%B9%8B%E6%A0%91%E4%B8%8B.blend","label":"世界之树下","key":[1071,2400,2708,4185,4519,5524,5577,6152,6386]},"3":{"shots":[{"n":59,"name":"触碰","part":"两声呼唤","ep":2,"a":1,"b":30,"start":4503,"mid":4518,"keys":[4503,4518,4532],"note":"五指分次贴肩，肩与颈部稍后响应","who":"伊瑟拉、萨尔","flag":"⑥⑦","story":"伊瑟拉的指尖依次贴住萨尔肩头。她再次唤他。"},{"n":60,"name":"醒来","part":"两声呼唤","ep":2,"a":31,"b":63,"start":4533,"mid":4549,"keys":[4533,4549,4565],"note":"指尖离肩，萨尔抬头","who":"萨尔","flag":"⑥","story":"先是眉弓松开，继而眼睛追上她的视线。"},{"n":61,"name":"起身","part":"两声呼唤","ep":2,"a":64,"b":117,"start":4566,"mid":4593,"keys":[4566,4593,4619],"note":"脚掌落稳前先移重心，衣装和石珠跟随","who":"伊瑟拉、萨尔","flag":"⑥⑦","story":"萨尔站起来，两人之间留出半步距离。"},{"n":62,"name":"致歉","part":"两声呼唤","ep":2,"a":118,"b":219,"start":4620,"mid":4671,"keys":[4620,4671,4721],"note":"停稳后余摆衰减，致歉时的停顿和收口","who":"萨尔","flag":"⑥⑦","story":"他伸出手，稍稍低头。"},{"n":73,"name":"相对","part":"左掌","ep":2,"a":220,"b":253,"start":5460,"mid":5477,"keys":[5460,5477,5493],"note":"拉远机位，校正肩部和掌宽比例","who":"伊瑟拉、萨尔","flag":"①③","story":"他摊开左掌。她抬手靠近。"},{"n":74,"name":"传土","part":"左掌","ep":2,"a":254,"b":316,"start":5494,"mid":5525,"keys":[5494,5525,5556],"note":"右前臂向左带动翻腕，土块从掌缘离手","who":"伊瑟拉、萨尔","flag":"①②③④⑤","story":"伊瑟拉用右前臂带动手掌向左倾，泥土沿小指一侧落进萨尔左掌。"},{"n":75,"name":"看清","part":"左掌","ep":2,"a":317,"b":384,"start":5557,"mid":5591,"keys":[5557,5591,5624],"note":"补回萨尔左掌及护腕，移焦至伊瑟拉","who":"伊瑟拉","flag":"②③④⑤⑦","story":"萨尔的左掌托住泥土。焦点移向伊瑟拉，她耐心地等着。"},{"n":76,"name":"端详","part":"左掌","ep":2,"a":385,"b":468,"start":5625,"mid":5667,"keys":[5625,5667,5708],"note":"机位越过指节，从泥土移焦到眼睛","who":"萨尔","flag":"④⑤⑦","story":"他把手托高，看清那是什么。"},{"n":81,"name":"顿悟","part":"就在眼前","ep":2,"a":469,"b":588,"start":6039,"mid":6099,"keys":[6039,6099,6158],"note":"先低头看土，再放松眉间和嘴角","who":"萨尔","flag":"⑦","story":"他先看着泥土，随后露出笑意。"},{"n":83,"name":"刺痛","part":"就在眼前","ep":2,"a":589,"b":606,"start":6305,"mid":6288,"keys":[6254,6288,6322],"note":"笑意渐退，进入答话时的停顿","who":"伊瑟拉","flag":"⑦","story":"笑意从伊瑟拉的眼中褪去。"},{"n":84,"name":"就在眼前","part":"就在眼前","ep":2,"a":607,"b":649,"start":6323,"mid":6344,"keys":[6323,6344,6365],"note":"保持笑意与原声收口","who":"萨尔","flag":"⑦","story":"萨尔仍在微笑。"},{"n":85,"name":"握紧","part":"就在眼前","ep":2,"a":650,"b":689,"start":6366,"mid":6386,"keys":[6366,6386,6405],"note":"四指依次收拢，拇指从外侧扣住","who":"萨尔","flag":"⑤⑦","story":"四指依次收拢，拇指扣上。"},{"n":86,"name":"起点","part":"就在眼前","ep":2,"a":690,"b":768,"start":6406,"mid":6446,"keys":[6406,6446,6485],"note":"拳心与泥土同步，抬头答话","who":"萨尔","flag":"⑦","story":"他握着泥土抬头，决定再试一次。"}],"poster":"审片/2-5577-修订.jpg","url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E8%90%A8%E5%B0%94%E7%9A%84%E5%B7%A6%E6%8E%8C%20%C2%B7%2032%E7%A7%92%E8%AF%95%E9%95%9C%201080p.mp4","uhd":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E8%90%A8%E5%B0%94%E7%9A%84%E5%B7%A6%E6%8E%8C%20%C2%B7%2032%E7%A7%92%E8%AF%95%E9%95%9C%204K.mp4","blend":"%E7%AC%AC%E4%BA%8C%E9%9B%86/02%20%E4%B8%96%E7%95%8C%E4%B9%8B%E6%A0%91%E4%B8%8B.blend","label":"萨尔的左掌","key":[4519,4591,4690,5511,5524,5577,5646,6093,6386]}}, paired={"1":[{"f":169,"name":"濒死的目光"},{"f":742,"name":"越过雪线"},{"f":1142,"name":"高峰在望"},{"f":1450,"name":"认出兹里昂"},{"f":1548,"name":"日晷上的三头龙"},{"f":3287,"name":"法术撞击"},{"f":5491,"name":"同一双眼"},{"f":6194,"name":"第一次道歉"},{"f":6326,"name":"第二次道歉"}],"2":[{"f":1071,"name":"诺兹多姆"},{"f":1319,"name":"卡雷苟斯"},{"f":2400,"name":"阿莱克丝塔萨"},{"f":2708,"name":"投影"},{"f":4185,"name":"萤火"},{"f":4519,"name":"触肩"},{"f":4591,"name":"起身"},{"f":4616,"name":"停稳"},{"f":4690,"name":"致歉"},{"f":5481,"name":"双手靠近"},{"f":5498,"name":"托土"},{"f":5511,"name":"翻腕"},{"f":5524,"name":"传土"},{"f":5535,"name":"接土"},{"f":5551,"name":"交接后"},{"f":5563,"name":"切到侧面"},{"f":5577,"name":"看清"},{"f":5596,"name":"追看落点"},{"f":5646,"name":"端详"},{"f":5764,"name":"伊瑟拉"},{"f":6093,"name":"顿悟"},{"f":6152,"name":"笑意"},{"f":6386,"name":"握紧"}]}, cues={"1":[{"id":1,"name":"诺兹多姆 · 心声","words":"我害死了一位同族。","f":83,"end":175,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/01.wav"},{"id":2,"name":"诺兹多姆 · 心声","words":"我曾经以为，时间没有尽头。","f":534,"end":646,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/02.wav"},{"id":3,"name":"诺兹多姆 · 心声","words":"从海加尔山顶，我能看见千百个明天。","f":697,"end":817,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/03.wav"},{"id":4,"name":"诺兹多姆 · 心声","words":"直到那天，正午。","f":853,"end":917,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/04.wav"},{"id":5,"name":"诺兹多姆 · 心声","words":"正午一过，所有的明天都消失了。","f":985,"end":1120,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/05.wav"},{"id":6,"name":"提克","words":"诺兹多姆！快来！","f":1271,"end":1337,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/06.wav"},{"id":7,"name":"诺兹多姆","words":"兹里昂？","f":1419,"end":1459,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/07.wav"},{"id":8,"name":"诺兹多姆","words":"提克，其他的龙呢？","f":1518,"end":1571,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/08.wav"},{"id":9,"name":"提克","words":"回到时光之穴的……只有他。","f":1633,"end":1722,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/09.wav"},{"id":10,"name":"诺兹多姆","words":"我派了十二个回到过去。","f":1763,"end":1835,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/10.wav"},{"id":11,"name":"诺兹多姆","words":"十二个！","f":1887,"end":1926,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/11.wav"},{"id":12,"name":"诺兹多姆 · 心声","words":"出发前，他问我，该带多少天的口粮。","f":2017,"end":2150,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/12.wav"},{"id":13,"name":"诺兹多姆 · 心声","words":"我说，赶得上回来吃午饭。","f":2173,"end":2245,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/13.wav"},{"id":14,"name":"诺兹多姆","words":"兹里昂。看着我。你看见了什么？","f":2336,"end":2446,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/14.wav"},{"id":15,"name":"提克","words":"他已经说不出话了。","f":2480,"end":2532,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/15.wav"},{"id":16,"name":"诺兹多姆","words":"别动。让我来。","f":2598,"end":2670,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/16.wav"},{"id":17,"name":"诺兹多姆 · 心声","words":"从伤口里流走的，是他的时间。","f":2754,"end":2874,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/17.wav"},{"id":18,"name":"诺兹多姆 · 心声","words":"每一粒沙，都是他还没过完的一天。","f":2900,"end":3009,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/18.wav"},{"id":19,"name":"诺兹多姆","words":"回来。","f":3078,"end":3098,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/19.wav"},{"id":20,"name":"诺兹多姆","words":"回来！","f":3215,"end":3239,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/20.wav"},{"id":21,"name":"诺兹多姆 · 心声","words":"有人抢在我之前，施了同一个法术。","f":3349,"end":3474,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/21.wav"},{"id":22,"name":"提克","words":"刚回来的时候，他还说了几句话。","f":3500,"end":3601,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/22.wav"},{"id":23,"name":"提克","words":"他们穿过时间，往前，往后……","f":3637,"end":3738,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/23.wav"},{"id":24,"name":"提克","words":"每一次，都落在同一天。","f":3769,"end":3857,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/24.wav"},{"id":25,"name":"诺兹多姆","words":"哪一天？","f":3949,"end":3984,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/25.wav"},{"id":26,"name":"提克","words":"暮光审判。","f":4064,"end":4093,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/26.wav"},{"id":27,"name":"诺兹多姆 · 心声","words":"天空熄灭。大地上，再没有活物。","f":4292,"end":4415,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/27.wav"},{"id":28,"name":"诺兹多姆 · 心声","words":"那是我见过无数次的……我自己的死期。","f":4453,"end":4582,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/28.wav"},{"id":29,"name":"诺兹多姆","words":"是谁把他伤成这样的？","f":4645,"end":4703,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/29.wav"},{"id":30,"name":"提克","words":"是永恒龙军团。","f":4782,"end":4828,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/30.wav"},{"id":31,"name":"提克","words":"还有他们的……首领。","f":4909,"end":4979,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/31.wav"},{"id":32,"name":"诺兹多姆","words":"提克，看着我。","f":5046,"end":5103,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/32.wav"},{"id":33,"name":"诺兹多姆","words":"他说，那头龙长什么样？","f":5163,"end":5246,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/33.wav"},{"id":34,"name":"提克","words":"他说，他认得那双眼睛。","f":5355,"end":5454,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/34.wav"},{"id":35,"name":"诺兹多姆 · 心声","words":"世上只有一个人，能预见我每一步。","f":5521,"end":5639,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/35.wav"},{"id":36,"name":"诺兹多姆 · 心声","words":"未来的我。","f":5691,"end":5757,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/36.wav"},{"id":37,"name":"诺兹多姆 · 心声","words":"我守了这么久的时间，竟会毁在我手里。","f":5845,"end":5965,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/37.wav"},{"id":38,"name":"诺兹多姆","words":"兹里昂。","f":6044,"end":6106,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/38.wav"},{"id":39,"name":"诺兹多姆","words":"原谅我。","f":6171,"end":6225,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/39.wav"},{"id":40,"name":"诺兹多姆","words":"原谅我……","f":6342,"end":6368,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/40.wav"},{"id":41,"name":"诺兹多姆 · 心声","words":"他用最后一点力气，往后挪了挪。","f":6611,"end":6721,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/41.wav"},{"id":42,"name":"诺兹多姆 · 心声","words":"他想躲开我。","f":6774,"end":6846,"url":"%E7%AC%AC%E4%B8%80%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/42.wav"}],"2":[{"id":1,"name":"诺兹多姆","words":"我把手伸过去。","f":57,"end":103,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/01.wav"},{"id":2,"name":"诺兹多姆","words":"他却在躲我。","f":169,"end":242,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/02.wav"},{"id":3,"name":"伊瑟拉 · 心声","words":"那天，整座海加尔山都在唱歌。","f":518,"end":635,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/03.wav"},{"id":4,"name":"伊瑟拉 · 心声","words":"炎魔之王败了。","f":668,"end":730,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/04.wav"},{"id":5,"name":"伊瑟拉 · 心声","words":"诺达希尔又长出了新叶。","f":788,"end":852,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/05.wav"},{"id":6,"name":"伊瑟拉 · 心声","words":"可我只听得见沙子落下的声音。","f":921,"end":1022,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/06.wav"},{"id":7,"name":"诺兹多姆","words":"兹里昂死了。","f":1058,"end":1104,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/07.wav"},{"id":8,"name":"诺兹多姆","words":"杀死他的，是我的魔法。","f":1147,"end":1247,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/08.wav"},{"id":9,"name":"卡雷苟斯","words":"可那时，您还在山顶。","f":1261,"end":1343,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/09.wav"},{"id":10,"name":"诺兹多姆","words":"对。现在的我，在山顶。","f":1374,"end":1477,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/10.wav"},{"id":11,"name":"诺兹多姆","words":"还有十一个没回来。","f":1523,"end":1586,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/11.wav"},{"id":12,"name":"阿莱克丝塔萨","words":"诺兹多姆。","f":1622,"end":1664,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/12.wav"},{"id":13,"name":"诺兹多姆","words":"也许他们只是迟到了。","f":1690,"end":1762,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/13.wav"},{"id":14,"name":"诺兹多姆","words":"他们到了，得有人在那儿等。","f":1797,"end":1908,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/14.wav"},{"id":15,"name":"伊瑟拉","words":"我陪你……","f":1958,"end":1978,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/15.wav"},{"id":16,"name":"伊瑟拉 · 心声","words":"那几个字，明明就在嘴边。","f":2073,"end":2155,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/16.wav"},{"id":17,"name":"伊瑟拉 · 心声","words":"等我把它们拼在一起，他已经走了。","f":2186,"end":2301,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/17.wav"},{"id":18,"name":"阿莱克丝塔萨","words":"卡雷。","f":2341,"end":2368,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/18.wav"},{"id":19,"name":"阿莱克丝塔萨","words":"死亡之翼不会等。你们在深岩之洲，找到了什么？","f":2414,"end":2549,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/19.wav"},{"id":20,"name":"卡雷苟斯","words":"他的血。两滴。","f":2574,"end":2646,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/20.wav"},{"id":21,"name":"卡雷苟斯","words":"请看。我们把奥术的力量注入其中。","f":2671,"end":2784,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/21.wav"},{"id":22,"name":"卡雷苟斯","words":"这么强的力量，连岩石都能化成灰。","f":2803,"end":2895,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/22.wav"},{"id":23,"name":"阿莱克丝塔萨","words":"它在挣扎。","f":2964,"end":2988,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/23.wav"},{"id":24,"name":"卡雷苟斯","words":"再等一等。","f":3073,"end":3108,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/24.wav"},{"id":25,"name":"阿莱克丝塔萨","words":"它又复原了。","f":3184,"end":3246,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/25.wav"},{"id":26,"name":"卡雷苟斯","words":"每一次，都是这样。","f":3263,"end":3340,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/26.wav"},{"id":27,"name":"卡雷苟斯","words":"我们得找到一件武器。","f":3364,"end":3442,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/27.wav"},{"id":28,"name":"卡雷苟斯","words":"一件前所未有的武器。","f":3468,"end":3519,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/28.wav"},{"id":29,"name":"阿莱克丝塔萨","words":"伊瑟拉，你看见什么了吗？","f":3578,"end":3649,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/29.wav"},{"id":30,"name":"伊瑟拉","words":"姐姐……我什么也没看见。","f":3701,"end":3805,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/30.wav"},{"id":31,"name":"阿莱克丝塔萨","words":"先歇一歇。明天再谈吧。","f":3831,"end":3928,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/31.wav"},{"id":32,"name":"伊瑟拉 · 心声","words":"从前，我闭着眼睛，就能看见整个梦境。","f":3990,"end":4098,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/32.wav"},{"id":33,"name":"伊瑟拉 · 心声","words":"如今，他们叫我觉醒者。","f":4119,"end":4204,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/33.wav"},{"id":34,"name":"伊瑟拉 · 心声","words":"我却不知道，该往哪儿看。","f":4252,"end":4328,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/34.wav"},{"id":35,"name":"伊瑟拉","words":"萨尔。","f":4376,"end":4403,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/35.wav"},{"id":36,"name":"伊瑟拉","words":"萨尔。","f":4511,"end":4538,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/36.wav"},{"id":37,"name":"萨尔","words":"伊瑟拉女士。抱歉，我没等您就开始了。","f":4591,"end":4709,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/37.wav"},{"id":38,"name":"伊瑟拉","words":"这次，你走了多远？","f":4736,"end":4807,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/38.wav"},{"id":39,"name":"萨尔","words":"我能听到整座海加尔山。","f":4825,"end":4902,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/39.wav"},{"id":40,"name":"萨尔","words":"再往外，就像沉进了海里。","f":4951,"end":5023,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/40.wav"},{"id":41,"name":"萨尔","words":"沉得越深，越感觉不到水在流。","f":5073,"end":5164,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/41.wav"},{"id":42,"name":"萨尔","words":"您那边呢？会议还顺利吗？","f":5199,"end":5281,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/42.wav"},{"id":43,"name":"伊瑟拉","words":"有些进展。","f":5309,"end":5351,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/43.wav"},{"id":44,"name":"伊瑟拉","words":"把左手给我。","f":5404,"end":5437,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/44.wav"},{"id":45,"name":"伊瑟拉","words":"这是什么？","f":5563,"end":5587,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/45.wav"},{"id":46,"name":"萨尔","words":"一把泥土。","f":5651,"end":5691,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/46.wav"},{"id":47,"name":"伊瑟拉","words":"这就是艾泽拉斯。","f":5751,"end":5832,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/47.wav"},{"id":48,"name":"伊瑟拉","words":"你脚下的土，和奥格瑞玛街上的土，","f":5858,"end":5959,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/48.wav"},{"id":49,"name":"伊瑟拉","words":"哪儿分得出界线呢？","f":5973,"end":6029,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/49.wav"},{"id":50,"name":"萨尔","words":"原来，是一体的。","f":6088,"end":6145,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/50.wav"},{"id":51,"name":"萨尔","words":"我老师也总说，难题的答案，","f":6194,"end":6290,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/51.wav"},{"id":52,"name":"萨尔","words":"往往就在眼前。","f":6310,"end":6353,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/52.wav"},{"id":53,"name":"萨尔","words":"我就从这儿开始。","f":6405,"end":6446,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/53.wav"},{"id":54,"name":"伊瑟拉","words":"闭上眼。慢慢呼吸。","f":6506,"end":6585,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/54.wav"},{"id":55,"name":"伊瑟拉","words":"让脚下的根，带你再走一步。","f":6601,"end":6698,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/55.wav"},{"id":56,"name":"伊瑟拉 · 心声","words":"就在眼前……","f":6730,"end":6777,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/56.wav"},{"id":57,"name":"卡雷苟斯 · 回声","words":"一件前所未有的武器。","f":6778,"end":6828,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/57.wav"},{"id":58,"name":"旧日回声","words":"必须是……独一无二的。","f":6843,"end":6930,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/58.wav"}],"3":[{"id":36,"name":"伊瑟拉","words":"萨尔。","f":4511,"end":4538,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/36.wav"},{"id":37,"name":"萨尔","words":"伊瑟拉女士。抱歉，我没等您就开始了。","f":4591,"end":4709,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/37.wav"},{"id":45,"name":"伊瑟拉","words":"这是什么？","f":5563,"end":5587,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/45.wav"},{"id":46,"name":"萨尔","words":"一把泥土。","f":5651,"end":5691,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/46.wav"},{"id":50,"name":"萨尔","words":"原来，是一体的。","f":6088,"end":6145,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/50.wav"},{"id":52,"name":"萨尔","words":"往往就在眼前。","f":6310,"end":6353,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/52.wav"},{"id":53,"name":"萨尔","words":"我就从这儿开始。","f":6405,"end":6446,"url":"%E7%AC%AC%E4%BA%8C%E9%9B%86/%E5%88%B6%E4%BD%9C%E8%B5%84%E6%96%99/%E5%8D%95%E5%8F%A5%E5%AF%B9%E7%99%BD/53.wav"}]};
+const get=id=>document.getElementById(id),v=get('screen'),pad=(n,k=2)=>String(n).padStart(k,'0');
+let ep=3, film, active=-1, selected=1, pending=null, stop=0, details='', lastClock='';
+const display=f=>[Math.floor((f-1)/1440),Math.floor((f-1)/24)%60,(f-1)%24].map(n=>pad(n)).join(':');
+const frame=f=>Math.max(1,Math.min(film.shots.at(-1).b,Math.round(f)));
+const find=(f,sh=film)=>sh.shots.find(x=>x.a<=f&&x.b>=f);
+const sourceFrame=(f,s=find(f))=>s.start+(f-s.a);
+const picture=(s,f)=>'审片/镜头/'+s.ep+'-'+pad(f,4)+'.jpg';
+const sourceCut=(f,k)=>shows[k].shots.find(s=>s.start<=f&&s.start+s.b-s.a>=f);
+function setTitle(){
+ document.title='巨龙的黎明 · '+film.label+' · 审片';
+ get('hd').href=film.url;get('uhd').href=film.uhd;get('source').href=film.blend;
+ document.querySelectorAll('#tabs button').forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.k==ep));
+}
+function jumpToSource(n,k=ep,auto=false,scroll=false){
+ let s=sourceCut(n,k);
+ if(!s&&k==3){k=2;s=sourceCut(n,k);}
+ if(!s)return;
+ openFilm(k,s.a+n-s.start,auto);
+ if(scroll)get('theater').scrollIntoView({block:'start'});
+}
+function anchorLink(name,action){
+ const a=document.createElement('a');a.textContent=name;a.href='#';
+ a.addEventListener('click',e=>{e.preventDefault();action();});
+ return a;
+}
+function listActive(){
+ const box=get('shots');
+ for(const btn of box.querySelectorAll('button')){
+  const on=Number(btn.dataset.shot)===active;
+  btn.setAttribute('aria-current',on);
+  if(on){
+    const r=btn.getBoundingClientRect(),b=box.getBoundingClientRect();
+    if(r.top<b.top||r.bottom>b.bottom)box.scrollTop+=r.top-b.top-(b.height-r.height)/2;
+  }
+ }
+}
+function renderList(){
+ const box=get('shots');box.replaceChildren();
+ const q=get('filter').value.trim().toLowerCase();
+ let count=0;
+ for(const s of film.shots){
+  const str=[s.name,s.who,s.part,s.story,s.flag].join(' ').toLowerCase();
+  if(q&&!(/^\d+$/.test(q)?s.n===Number(q):str.includes(q)))continue;
+  count++;
+  const b=document.createElement('button');b.dataset.shot=s.n;
+  const im=new Image();im.loading='lazy';im.alt='';im.src=picture(s,s.mid);
+  const desc=document.createElement('span'),head=document.createElement('b'),stamp=document.createElement('small');
+  head.textContent=pad(s.n)+'　'+s.name;
+  stamp.textContent=display(s.a)+'　'+(s.b-s.a+1)+' 帧';
+  desc.append(head,stamp);b.append(im,desc);
+  b.onclick=()=>seek(s.a,!v.paused);box.append(b);
+ }
+ if(!count){
+   const p=document.createElement('p');p.textContent='未找到镜头，请试试人物名或镜号。';box.append(p);
+ }
+ get('nshots').textContent=count+' 镜'+(q?' / '+film.shots.length:'');
+ listActive();
+}
+function nearestStill(s,n){
+ return paired[s.ep].filter(x=>s.keys[0]<=x.f&&x.f<=s.keys[2])
+ .reduce((hit,x)=>!hit||Math.abs(n-x.f)<Math.abs(n-hit.f)?x:hit,null);
+}
+function renderShot(s){
+ get('now').textContent=s.part+'　 /　第 '+s.n+' 镜　 /　工程 '+s.start+'–'+(s.start+s.b-s.a)+' 帧';
+ get('shotname').textContent=s.name;get('story').textContent=s.story;
+ get('changes').textContent=s.note;
+ const near=get('near');near.replaceChildren();
+ const ref=nearestStill(s,sourceFrame(selected,s));
+ if(ref){
+  const link=document.createElement('a');link.id='pairedShot';link.target='_blank';link.rel='noopener';
+  near.append(link);
+ }
+ if(ep===3)near.append(anchorLink('在第二集定位此帧 ↗',()=>jumpToSource(sourceFrame(selected),2)));
+ else if(ep===2){
+  const excerpt=shows[3].shots.find(x=>x.n===s.n);
+  if(excerpt)near.append(anchorLink('在试镜中定位 ↗',()=>{
+   const start=excerpt.start,end=start+excerpt.b-excerpt.a;
+   jumpToSource(Math.max(start,Math.min(end,sourceFrame(selected))),3);
+  }));
+ }
+ const strip=get('stillStrip');strip.replaceChildren();
+ s.keys.forEach((n,i)=>{
+  const b=document.createElement('button'),img=new Image();
+  img.src=picture(s,n);img.alt=s.name;
+  const lab=['首帧','中帧','末帧'][i];
+  b.append(img,document.createTextNode(lab+'　'+n));b.title='在正片中查看第 '+n+' 帧';
+  b.onclick=()=>jumpToSource(n,s.ep,false,true);strip.append(b);
+ });
+ listActive();
+}
+function sync(f){
+ selected=frame(f);
+ const s=find(selected);if(!s)return;
+ const origin=sourceFrame(selected,s),txt=display(selected);
+ const scrub=get('playhead');
+ if(!dragging){
+   scrub.value=selected;
+   scrub.setAttribute('aria-valuetext',txt+' 工程第 '+origin+' 帧');
+ }
+ if(txt!==lastClock){get('clock').textContent=txt;lastClock=txt;}
+ if(document.activeElement!==get('frame'))get('frame').value=origin;
+ const label=(ep===3?'试镜 '+selected+'　/　':'')+'工程第 '+origin+' 帧　·　24 fps';
+ if(details!==label){get('which').textContent=label;details=label;}
+ if(active!==s.n){active=s.n;renderShot(s);}
+ const pairLink=get('pairedShot');
+ if(pairLink){
+  const ref=nearestStill(s,origin);
+  if(Number(pairLink.dataset.frame)!==ref.f){
+   pairLink.dataset.frame=ref.f;
+   pairLink.href='风格对照.html#'+s.ep+'-'+ref.f;
+   pairLink.textContent='对照第 '+ref.f+' 帧 ↗';
+  }
+ }
+}
+function update(){
+ if(pending!==null)return;
+ if(stop>0&&v.currentTime>=stop/24){const last=stop;stop=0;seek(last,false);return;}
+ sync(Math.floor(24*v.currentTime+.0001)+1);
+}
+function play(){
+ const p=v.play();if(p)p.catch(()=>{});
+}
+function seek(f,auto=false){
+ stop=0;const n=frame(f);sync(n);
+ if(v.readyState===0){
+   pending={f:n,auto};return;
+ }
+ pending=null;
+ if(!auto)v.pause();
+ v.currentTime=(n-1+(auto ? .012 : .40))/24;
+ if(auto)play();
+}
+function openFilm(k,f=1,auto=false){
+ if(film&&k===ep){seek(f,auto);return;}
+ ep=k;film=shows[ep];active=-1;stop=0;dragging=false;get('playhead').max=film.shots.at(-1).b;
+ v.pause();pending={f,auto};
+ get('filter').value='';get('error').hidden=true;
+ v.poster=film.poster;v.src=film.url;v.load();
+ voice.pause();voice.removeAttribute('src');voice.load();
+ get('q').value='';get('announcer').textContent='';
+ setTitle();renderList();dialogueList();
+ const marks=get('marks');marks.replaceChildren();
+ for(const n of film.key){
+  const s=sourceCut(n,ep),btn=document.createElement('button'),number=document.createElement('span');
+  number.textContent=n;
+  const label=paired[s.ep].find(x=>x.f===n)?.name||s.name;
+  btn.append(number,document.createTextNode(label));
+  btn.onclick=()=>jumpToSource(n,ep,false,true);marks.append(btn);
+ }
+ sync(f);
+}
+v.onloadedmetadata=()=>{
+ const t=pending;pending=null;v.playbackRate=Number(get('speed').value);
+ if(t){const end=stop;seek(t.f,t.auto);stop=end;}
+};
+v.onerror=()=>{
+ const a=get('error');a.textContent='浏览器未能载入本地视频。请用下方视频链接在本机播放器打开，并确认两集文件夹和本页放在一起。';a.hidden=false;
+};
+v.addEventListener('timeupdate',update);v.addEventListener('seeked',update);
+if(v.requestVideoFrameCallback){
+ const cb=(now,m)=>{
+  if(!v.paused&&pending===null&&!v.seeking){
+   const n=Math.round(m.mediaTime*24)+1;
+   if(stop>0&&n>=stop)seek(stop,false);
+   else sync(n);
+  }
+  v.requestVideoFrameCallback(cb);
+ };
+ v.requestVideoFrameCallback(cb);
+}
+get('back').onclick=()=>seek(selected-1);get('forth').onclick=()=>seek(selected+1);
+get('speed').onchange=e=>v.playbackRate=Number(e.target.value);
+get('frameForm').onsubmit=e=>{e.preventDefault();const n=Number(get('frame').value);get('frame').blur();jumpToSource(n);};
+get('filter').oninput=renderList;
+get('run').onclick=()=>jumpToSource(4503,3,true,true);
+get('dialog').onclick=()=>{jumpToSource(3937,2,true,true);stop=6720;};
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>openFilm(Number(b.dataset.k)));
+document.querySelectorAll('[data-spot]').forEach(b=>b.onclick=()=>jumpToSource(Number(b.dataset.spot),3,false,true));
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))return;
+ if(e.key===','||e.key==='.'){e.preventDefault();seek(selected+(e.key===','?-1:1));}
+});
+const voice=get('voice');
+voice.onplay=()=>v.pause();
+v.onplay=()=>voice.pause();
+function dialogueList(){
+ const block=get('lines'),q=get('q').value.trim();
+ block.replaceChildren();
+ get('talkLabel').textContent=ep===3?'对白复听　/　7 句重点对白':'对白复听　/　'+cues[ep].length+' 条录音';
+ for(const row of cues[ep]){
+  if(q&&!([row.name,row.words,pad(row.id)].some(text=>text.includes(q))))continue;
+  const item=document.createElement('article'),time=document.createElement('time'),speaker=document.createElement('strong'),words=document.createElement('p');
+  const listen=document.createElement('button'),clip=document.createElement('button');
+  const s=sourceCut(row.f,ep);if(!s)continue;
+  const first=s.a+row.f-s.start;
+  time.textContent=display(first);speaker.textContent=pad(row.id)+'　'+row.name;words.textContent=row.words;
+  listen.textContent='听原声';clip.textContent='看片段';
+  listen.onclick=()=>{
+    v.pause();voice.pause();voice.src=row.url;voice.load();
+    get('announcer').textContent=pad(row.id)+'　'+row.name;
+    block.querySelectorAll('article').forEach(x=>x.setAttribute('aria-current',x===item));
+    voice.play().catch(()=>{});
+  };
+  clip.onclick=()=>{
+    voice.pause();seek(first-6,true);stop=Math.min(film.shots.at(-1).b,first+row.end-row.f+5);
+    get('theater').scrollIntoView({block:'start'});
+  };
+  item.append(time,speaker,words,listen,clip);block.append(item);
+ }
+ if(!block.children.length)block.textContent='没有匹配的台词。';
+}
+get('q').oninput=dialogueList;
+
+// Keep the subtitle area unobstructed while comparing individual frames.
+let dragging=false, floating=false;
+const scrub=get('playhead');
+function transport(){
+ const word=v.paused?'播放':'暂停';
+ get('playtoggle').textContent=(v.paused?'▶ ':'Ⅱ ')+word;
+ get('playtoggle').setAttribute('aria-label',word);
+}
+function setOverlay(){
+ v.controls=floating||document.fullscreenElement===v||!!v.webkitDisplayingFullscreen;
+ get('overlay').setAttribute('aria-pressed',String(floating));
+ get('overlay').textContent=floating?'隐藏浮层':'显示浮层';
+}
+function togglePlayback(){
+ if(v.paused)play();else v.pause();
+}
+setOverlay();
+get('overlay').onclick=()=>{floating=!floating;setOverlay();};
+get('playtoggle').onclick=togglePlayback;
+v.addEventListener('click',()=>{if(!v.controls)togglePlayback();});
+v.addEventListener('play',transport);v.addEventListener('pause',transport);
+scrub.onpointerdown=()=>{dragging=true;v.pause();};
+scrub.oninput=()=>{seek(Number(scrub.value));};
+function releaseDrag(){
+ if(!dragging)return;
+ dragging=false;seek(Number(scrub.value));
+}
+scrub.addEventListener('change',releaseDrag);
+scrub.addEventListener('lostpointercapture',releaseDrag);
+scrub.addEventListener('pointercancel',releaseDrag);
+get('wide').onclick=()=>{
+ if(v.requestFullscreen&&document.fullscreenEnabled){
+  v.controls=true;v.requestFullscreen().catch(()=>setOverlay());
+ }else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();
+ else {floating=true;setOverlay();}
+};
+document.addEventListener('fullscreenchange',setOverlay);
+v.addEventListener('webkitendfullscreen',setOverlay);
+document.addEventListener('keydown',e=>{
+ if(e.code!=='Space'||e.repeat||e.metaKey||e.ctrlKey||e.altKey||e.target!==document.body)return;
+ if(get('theater').getBoundingClientRect().bottom>0){e.preventDefault();togglePlayback();}
+});
+function initial(){
+ const [k,n]=location.hash.slice(1).split('/').map(Number);
+ if([1,2,3].includes(k))openFilm(k,Number.isInteger(n)?Math.min(Math.max(1,n),shows[k].shots.at(-1).b):1);
+ else openFilm(3);
+}
+window.onhashchange=initial;
+initial();
+</script></body></html>

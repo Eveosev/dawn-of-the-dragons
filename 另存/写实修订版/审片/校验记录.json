@@ -1,0 +1,515 @@
+{
+  "01 独归者": {
+    "frames": 7200,
+    "black": [
+      [
+        1,
+        7
+      ],
+      [
+        224,
+        234
+      ],
+      [
+        485,
+        496
+      ],
+      [
+        4593,
+        4600
+      ],
+      [
+        6922,
+        6945
+      ],
+      [
+        7186,
+        7200
+      ]
+    ],
+    "still": [],
+    "meanLuma": [
+      0.0,
+      81.99,
+      241.35
+    ],
+    "minMaxHDMeanSquare": [
+      0.0,
+      0.5834780335426331
+    ],
+    "audioSamples": 14400000,
+    "audioChannels": 2,
+    "source": "ee8c1989365d147aa225e0988ac82818e27dc2daaa4fa014b692d75a315d3c7e",
+    "review": "d341bfe7a5968f13b4366873356dcefcd229cadb5d97387392c415b35414705d",
+    "4K": {
+      "file": "第一集/01 独归者 · 写实修订版 4K.mp4",
+      "bytes": 1554030446,
+      "width": 3840,
+      "height": 2160,
+      "rate": 24,
+      "format": "H.264, 4:2:0, BT.709",
+      "duration": 300.0,
+      "chapters": 12,
+      "signal": "AAC 48 kHz"
+    },
+    "1080p": {
+      "file": "第一集/01 独归者 · 写实修订版 1080p.mp4",
+      "bytes": 431796516,
+      "width": 1920,
+      "height": 1080,
+      "rate": 24,
+      "format": "H.264, 4:2:0, BT.709",
+      "duration": 300.0,
+      "chapters": 12,
+      "signal": "AAC 48 kHz"
+    },
+    "identicalAacInBothEncodes": true,
+    "audioVsOriginal": {
+      "sameTimeCorrelation": 0.9987959,
+      "minActive2s": 0.996092,
+      "decodedPeak": 0.81585693359375
+    },
+    "captions": {
+      "cues": 42,
+      "srtMatches": true,
+      "packedTimesMatch": true,
+      "opaqueFrames": 3415,
+      "sample": "1920x1080, mean luma difference between solid ink and dark outline, full range 0-255",
+      "minGap": 230.25,
+      "atFrame": 3850,
+      "atCue": 24,
+      "medianGap": 234.98
+    },
+    "verification": {
+      "frames": 7200,
+      "shots": 60,
+      "maxUniformDelta": 5.066394805908203e-07,
+      "visibilityEqual": true,
+      "maxJointDelta": 3.0517578125e-05,
+      "avgJointDelta": 1.4973816353514025e-09
+    },
+    "mesh-verification": {
+      "vertices": 2078563,
+      "triangles": 3553125,
+      "joints": 1111,
+      "meshes": 11,
+      "identicalTopology": true,
+      "maxDelta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.9802322387695312e-08,
+        2.9802322387695312e-08,
+        5.960464477539063e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "native": {
+      "file": "01 独归者.blend",
+      "blender": "5.3.1",
+      "scene": "01  独归者",
+      "scenes": 2,
+      "armatures": 13,
+      "start": 1,
+      "end": 7200,
+      "fps": 24.0,
+      "marks": 60,
+      "tracks": 3,
+      "sound": 3,
+      "images": 0,
+      "frame": 1450,
+      "referenceCount": 0,
+      "joints": 1111,
+      "camera": "摄影机  /  01  独归者",
+      "embeddedAudio": {
+        "01 对白.flac": "57f88f445ba9ac3decc8682703b9b478cc06ddfb1d334f856a6f0e2cc4c21780",
+        "02 配乐.flac": "f548584d0a5c53512e4706a2cd2d06d0359a832b0cc7e192ecef71756f9e6348",
+        "03 音效.flac": "0a4897fa1abcd985b81621e1af2b61378e15bc6fe2b6048f36f52781b5546a4b"
+      }
+    }
+  },
+  "02 世界之树下": {
+    "frames": 7200,
+    "black": [
+      [
+        1,
+        4
+      ],
+      [
+        7192,
+        7200
+      ]
+    ],
+    "still": [],
+    "meanLuma": [
+      0.0,
+      67.25,
+      184.71
+    ],
+    "minMaxHDMeanSquare": [
+      0.0,
+      0.676842212677002
+    ],
+    "audioSamples": 14400000,
+    "audioChannels": 2,
+    "source": "c0a979ee995068ba5ea7514cfca59a65ef7c4ed4582a340f9426ef17734e58f2",
+    "review": "3713638fa3bc8248a273767c7ca431ed33720b56b6d1dffd5f7f3b977653a266",
+    "4K": {
+      "file": "第二集/02 世界之树下 · 写实修订版 4K.mp4",
+      "bytes": 1391884434,
+      "width": 3840,
+      "height": 2160,
+      "rate": 24,
+      "format": "H.264, 4:2:0, BT.709",
+      "duration": 300.0,
+      "chapters": 12,
+      "signal": "AAC 48 kHz"
+    },
+    "1080p": {
+      "file": "第二集/02 世界之树下 · 写实修订版 1080p.mp4",
+      "bytes": 357061112,
+      "width": 1920,
+      "height": 1080,
+      "rate": 24,
+      "format": "H.264, 4:2:0, BT.709",
+      "duration": 300.0,
+      "chapters": 12,
+      "signal": "AAC 48 kHz"
+    },
+    "identicalAacInBothEncodes": true,
+    "audioVsOriginal": {
+      "sameTimeCorrelation": 0.9989135,
+      "minActive2s": 0.995687,
+      "decodedPeak": 0.76080322265625
+    },
+    "captions": {
+      "cues": 58,
+      "srtMatches": true,
+      "packedTimesMatch": true,
+      "opaqueFrames": 4225,
+      "sample": "1920x1080, mean luma difference between solid ink and dark outline, full range 0-255",
+      "minGap": 230.56,
+      "atFrame": 6844,
+      "atCue": 58,
+      "medianGap": 235.25
+    },
+    "verification": {
+      "frames": 7200,
+      "shots": 95,
+      "maxUniformDelta": 5.960464477539062e-07,
+      "visibilityEqual": true,
+      "maxJointDelta": 0.0002722740173339844,
+      "avgJointDelta": 3.1028610614214355e-08
+    },
+    "mesh-verification": {
+      "vertices": 9414449,
+      "triangles": 14453356,
+      "joints": 1294,
+      "meshes": 86,
+      "identicalTopology": true,
+      "maxDelta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.1920928955078125e-07,
+        1.7881393432617188e-07,
+        1.1920928955078125e-07,
+        0.0,
+        5.960464477539063e-08,
+        5.960464477539063e-08,
+        5.960464477539063e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "native": {
+      "file": "02 世界之树下.blend",
+      "blender": "5.3.1",
+      "scene": "02  世界之树下",
+      "scenes": 1,
+      "armatures": 16,
+      "start": 1,
+      "end": 7200,
+      "fps": 24.0,
+      "marks": 95,
+      "tracks": 3,
+      "sound": 3,
+      "images": 6,
+      "frame": 5577,
+      "referenceCount": 0,
+      "joints": 1294,
+      "camera": "摄影机  /  02  世界之树下",
+      "embeddedAudio": {
+        "01 对白.flac": "d096185401789517b6cea92571de7cf2ec18cace5f4855fb5fb35c0abb589771",
+        "02 配乐.flac": "275b36231a10881045523288df4182aee33cec921218fc16d505eaaac7da9972",
+        "03 音效.flac": "d6a23b6784f8a329eda5c87a02db9393e129c4604f6a2ecefd5d5f55c35234d0"
+      },
+      "cords": [
+        "S.cord.R",
+        "S.cord.L",
+        "S.cord.drop"
+      ],
+      "keyframeVisibility": {
+        "Y · 伊瑟拉 / 右臂及手": true,
+        "S · 萨尔 / 衣冠": true,
+        "S · 萨尔 / 左臂及手": true,
+        "S · 萨尔 / 右臂及手": true,
+        "林地 / 一捧泥土": true
+      }
+    },
+    "contact": {
+      "wristAngle74": 30.5003,
+      "wristStep74": 3.7306,
+      "forearmStep74": 5.348,
+      "handGapMM": 29.78,
+      "armErrorMM": 0.0004,
+      "shoulderMM": {
+        "4503": [
+          54.43,
+          28.81,
+          26.13,
+          37.96,
+          69.06
+        ],
+        "4508": [
+          2.0,
+          0.47,
+          0.62,
+          5.61,
+          10.48
+        ],
+        "4514": [
+          1.7,
+          0.99,
+          0.65,
+          0.7,
+          2.24
+        ],
+        "4519": [
+          1.68,
+          1.03,
+          0.75,
+          0.92,
+          2.7
+        ],
+        "4527": [
+          1.45,
+          0.77,
+          0.55,
+          0.77,
+          2.69
+        ],
+        "4536": [
+          1.92,
+          0.88,
+          0.56,
+          0.98,
+          5.87
+        ],
+        "4544": [
+          26.77,
+          12.15,
+          10.58,
+          14.51,
+          31.93
+        ],
+        "4550": [
+          58.54,
+          29.63,
+          25.13,
+          35.36,
+          61.4
+        ],
+        "4555": [
+          66.0,
+          27.9,
+          23.28,
+          35.95,
+          68.46
+        ]
+      },
+      "landed": {
+        "5511": 0,
+        "5516": 2,
+        "5520": 31,
+        "5524": 71,
+        "5529": 121,
+        "5535": 135,
+        "5551": 135,
+        "5577": 135,
+        "5646": 135,
+        "6386": 135
+      },
+      "releaseRange": [
+        5510.52,
+        5529.44
+      ],
+      "arrivalRange": [
+        5514.594116824273,
+        5533.254263329622
+      ],
+      "mask5577": 8392785,
+      "maxDriftMM": 0.0016010460876231176
+    }
+  },
+  "萨尔的左掌": {
+    "frames": 768,
+    "black": [],
+    "still": [],
+    "meanLuma": [
+      54.02,
+      61.44,
+      68.83
+    ],
+    "minMaxHDMeanSquare": [
+      0.13985338807106018,
+      0.4392843246459961
+    ],
+    "audioSamples": 1536000,
+    "audioChannels": 2,
+    "source": "7b63beb8d97485627ba407bbe76bcdbc6908745f116168d1bcc7dd1c4c5b3291",
+    "review": "ac10f6f3a2dfdba00230a0a02d57f25572d40dd4a017885f2e4d6b1d6721ddf6",
+    "joins": {
+      "219": [
+        66.44,
+        66.52,
+        66.52,
+        54.02,
+        54.14,
+        54.14
+      ],
+      "468": [
+        60.39,
+        60.4,
+        60.38,
+        60.57,
+        60.67,
+        60.69
+      ],
+      "588": [
+        67.4,
+        67.49,
+        67.42,
+        57.31,
+        57.39,
+        57.38
+      ]
+    },
+    "4K": {
+      "file": "第二集/萨尔的左掌 · 32秒试镜 4K.mp4",
+      "bytes": 125638865,
+      "width": 3840,
+      "height": 2160,
+      "rate": 24,
+      "format": "H.264, 4:2:0, BT.709",
+      "duration": 32.0,
+      "chapters": 4,
+      "signal": "AAC 48 kHz"
+    },
+    "1080p": {
+      "file": "第二集/萨尔的左掌 · 32秒试镜 1080p.mp4",
+      "bytes": 33780666,
+      "width": 1920,
+      "height": 1080,
+      "rate": 24,
+      "format": "H.264, 4:2:0, BT.709",
+      "duration": 32.0,
+      "chapters": 4,
+      "signal": "AAC 48 kHz"
+    },
+    "identicalAacInBothEncodes": true,
+    "differentFramesAt192x108": 0,
+    "identical4KH264PacketsBySha256": 768,
+    "sections": [
+      {
+        "first": 4503,
+        "last": 4721,
+        "completeCues": [
+          36,
+          37
+        ]
+      },
+      {
+        "first": 5460,
+        "last": 5708,
+        "completeCues": [
+          45,
+          46
+        ]
+      },
+      {
+        "first": 6039,
+        "last": 6158,
+        "completeCues": [
+          50
+        ]
+      },
+      {
+        "first": 6305,
+        "last": 6484,
+        "completeCues": [
+          52,
+          53
+        ]
+      }
+    ]
+  },
+  "林间对戏": {
+    "file": "第二集/林间对戏 · 连续审片 1080p.mp4",
+    "frames": 2784,
+    "first": 3937,
+    "last": 6720,
+    "chapters": 7,
+    "meanLumaError": 0.25214919447898865,
+    "maxLumaError": 0.39559221267700195,
+    "completeCues": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "duration": 116.0,
+    "sha256": "37be6ebee5ded953f99484d6e4a439624876328c3145015a33c0faa011f2e8b9"
+  }
+}

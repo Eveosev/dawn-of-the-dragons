@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>巨龙的黎明 · 风格对照</title><style>*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0c1011;--ink:#f0eee7;--muted:#a6afae;--gold:#e1bf87;--line:rgba(213,201,180,.21);--teal:#a5d0c4;--serif:"Songti SC","STSong","Noto Serif CJK SC",serif;--mono:"SF Mono",Menlo,monospace}
+body{margin:0;background:radial-gradient(ellipse at 8% -8%,#1c2928,transparent 58vw),var(--bg);color:var(--ink);font:15px/1.62 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+.wrap{width:min(1540px,94%);margin:auto}
+header,footer,.line,.toolbar{display:flex;align-items:center;gap:12px}
+header{padding:24px 0 21px;border-bottom:1px solid var(--line);margin-bottom:23px}
+footer,.line{justify-content:space-between}
+.sigil{position:relative;width:46px;height:46px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;transform:rotate(26deg);margin-right:4px}
+.sigil:before,.sigil:after,.sigil i{position:absolute;content:"";border:1px solid var(--gold);border-radius:50%;width:14px;height:49px}
+.sigil:after{transform:rotate(90deg)}.sigil i{height:9px;width:9px;background:var(--gold);box-shadow:0 0 16px #f7ae3d}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.35;letter-spacing:.06em}
+h1{font-size:26px;letter-spacing:.13em}
+h2{font-size:clamp(22px,2.5vw,33px)}
+.mast{line-height:1.1}.mast span{font:9px/1 var(--mono);letter-spacing:.212em;color:var(--gold)}
+.headnote{margin-left:auto;letter-spacing:.12em;color:var(--muted);font-size:13px}
+a{text-decoration:none;color:var(--gold)}
+button,a,select,summary{cursor:pointer;transition:color .15s,background-color .15s,border-color .15s}
+button,select{min-height:37px;background:#141b1d;border:1px solid var(--line);color:var(--ink);font:inherit;font-size:14px;padding:6px 13px;border-radius:6px}
+button:hover,select:hover,button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}a:hover,summary:hover{color:#ffe8bd}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+.kicker{font-size:12px;letter-spacing:.09em;font-variant-numeric:tabular-nums;color:var(--gold);margin-bottom:4px}
+.toolbar{gap:8px;flex-wrap:wrap}
+.footnote,footer{color:var(--muted);font-size:13px}
+footer{border-top:1px solid var(--line);padding:20px 0 36px;margin-top:24px;letter-spacing:.05em}
+@media(max-width:760px){body{font-size:14px}.wrap{width:93%}header{padding:15px 0;margin-bottom:16px;gap:8px}
+.sigil{transform:scale(.79) rotate(26deg);margin-left:-5px}h1{font-size:21px}.mast span{font-size:8px;letter-spacing:.11em}.headnote{font-size:11px;max-width:104px;text-align:right;letter-spacing:.02em}
+.line,footer{align-items:flex-start;flex-direction:column;gap:10px}footer{font-size:11px}}
+@media(max-width:760px){.headnote{word-break:keep-all;max-width:132px}}
+
+.faces{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.face{position:relative;overflow:hidden;aspect-ratio:1/1.04;background:#13191b}
+.face img{height:100%;object-fit:cover;object-position:var(--face) center;transition:transform .35s;transform:scale(1.12);transform-origin:var(--face) 44%}
+.face:hover img,.face[aria-current=true] img{transform:scale(1.24)}
+.face label{cursor:pointer;position:absolute;inset:auto 0 0;padding:30px 10px 10px;text-align:center;color:#f5eedd;font:clamp(13px,1.3vw,19px) var(--serif);letter-spacing:.12em;background:linear-gradient(transparent,#080d0fda)}
+.source{font-size:13px;margin:11px 0 26px;display:flex;justify-content:space-between;gap:10px;color:var(--muted);flex-wrap:wrap}
+.source details{color:var(--gold);margin-left:auto}.source details[open]{width:100%}.source summary{text-align:right}.source img{margin-top:12px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;position:relative;margin:14px auto 12px;--pct:50%;isolation:isolate}
+.pair figure{position:relative;aspect-ratio:16/9;background:#050607;overflow:hidden}.before{order:-1}
+figcaption{position:absolute;top:12px;left:12px;color:#fff;border:1px solid #ffffff40;letter-spacing:.13em;background:#0f1111c2;font-size:12px;padding:3px 10px;border-radius:3px;backdrop-filter:blur(7px)}
+.after figcaption{left:auto;right:12px;color:var(--gold)}
+.pair .seam,#split{display:none}
+.pair.over{display:block;max-width:min(1180px,126vh);aspect-ratio:16/9;overflow:hidden}
+.over figure,.over #split{position:absolute;inset:0;width:100%;height:100%}
+.over .before{clip-path:inset(0 calc(100% - var(--pct)) 0 0)}
+.over .seam{display:block;position:absolute;inset:0 auto 0 var(--pct);width:2px;background:#fce0a8;box-shadow:0 0 9px #000}
+.over .seam:after{position:absolute;content:"‹　›";white-space:nowrap;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;padding:9px;color:#fff;border:1px solid var(--gold);background:#091011d1}
+.over #split{display:block;cursor:ew-resize;opacity:0;margin:0}
+.over:focus-within{outline:2px solid var(--gold)}
+.under{color:#e4e1dc;font-size:15px;margin-bottom:24px}.under .toolbar{font-size:13px;gap:16px}
+.picks{display:grid;gap:16px 10px;grid-template-columns:repeat(8,1fr);padding:22px 0;margin-top:20px;border-top:1px solid var(--line)}
+.picks a{color:var(--muted);font-size:12px;line-height:1.45}.picks a[aria-current=true],.picks a:hover{color:var(--gold)}.picks img{aspect-ratio:16/9;margin-bottom:6px}
+.picks a[aria-current=true] img{outline:2px solid var(--gold);outline-offset:2px}
+#compare{scroll-margin-top:20px}
+@media(max-width:1040px){.picks{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:760px){.source span{display:none}.source{margin-bottom:15px}.face{aspect-ratio:.52}.face label{font:11px/1.3 sans-serif;letter-spacing:0;padding:15px 2px 6px}
+.faces{gap:2px}.picks{grid-template-columns:repeat(3,1fr)}.pair{grid-template-columns:1fr}.toolbar button,.toolbar select{font-size:12px;padding:5px 9px}figcaption{font-size:11px;top:7px;left:7px}.after figcaption{right:7px}.under{font-size:14px}.toolbar{gap:5px}#index{max-width:48vw}}
+</style></head>
+<body><div class="wrap"><header><div class="sigil" aria-hidden="true"><i></i></div><div class="mast"><h1>巨龙的黎明</h1><span>DAWN OF THE DRAGONS</span></div>
+<div class="headnote">写实修订版　/　风格对照</div></header><section class="faces" aria-label="角色近景"><a class="face" href="#2-1071" style="--face:45%"><img alt="诺兹多姆" src="审片/2-1071-修订.jpg"><label>诺兹多姆</label></a><a class="face" href="#2-2400" style="--face:38%"><img alt="阿莱克丝塔萨" src="审片/2-2400-修订.jpg"><label>阿莱克丝塔萨</label></a><a class="face" href="#2-4185" style="--face:34%"><img alt="伊瑟拉" src="审片/2-4185-修订.jpg"><label>伊瑟拉</label></a><a class="face" href="#2-1319" style="--face:62%"><img alt="卡雷苟斯" src="审片/2-1319-修订.jpg"><label>卡雷苟斯</label></a><a class="face" href="#2-6152" style="--face:55%"><img alt="萨尔" src="审片/2-6152-修订.jpg"><label>萨尔</label></a></section>
+ <div class="source"><span>选取上方人物，查看本次修订的面部和服饰。</span><details><summary>查看第二集原美术概念</summary><a href="审片/新版美术概念.png" target="_blank" rel="noopener"><img alt="第二集原美术概念" src="审片/新版美术概念.png" loading="lazy"></a></details></div>
+ <section id="compare"><div class="line">
+ <div><div class="kicker" id="loc"></div><h2 id="head"></h2></div><div class="toolbar">
+ <button aria-label="上一组" id="prev">‹</button><select id="index" aria-label="选择对照帧"></select><button aria-label="下一组" id="next">›</button>
+ <button id="toggle" aria-pressed="false">滑动叠看</button></div></div>
+ <div class="pair" id="pair">
+ <figure class="after"><img id="after" alt="修订工程同帧画面"><figcaption>修订版</figcaption></figure>
+ <figure class="before"><img id="before" alt="原工程同帧画面"><figcaption>原版</figcaption></figure>
+ <div class="seam"></div><input aria-label="调整原版和修订版分界" id="split" type="range" min="0" max="100" value="50"></div>
+ <div class="line under"><p id="caption" aria-live="polite"></p><div class="toolbar"><a id="archive" target="_blank" rel="noopener" hidden>原反馈截图 ↗</a><a id="viewframe" target="_blank" rel="noopener">在正片查看 ↗</a><a id="base" target="_blank" rel="noopener">原版静帧 ↗</a><a id="large" target="_blank" rel="noopener">修订静帧 ↗</a></div></div>
+ </section><nav class="picks" id="picks" aria-label="全部对比镜头"></nav>
+ <p class="footnote">32 组画面均由原工程和修订工程在相同帧号分别渲染，统一为 1600 × 900，未叠加字幕和片名。部分镜头重新取景，建议并排比较。高分辨率静帧另以 3840 × 2160 渲染。带有“原反馈截图”链接的镜头可另看旧试镜撤下前的截图。</p>
+<footer><span>巨龙的黎明　·　非官方三维动画</span><span>《龙王的职责》楔子改编　 /　24 FPS</span></footer></div>
+<script>const frames=[{"ep":1,"f":169,"id":"1-169","name":"濒死的目光","text":"冷色眼底留一线天光，眼眶与鳞片分开受光。","time":"00:07:00","feedback":"","before":"审片/1-0169-原版.jpg","after":"审片/1-0169-修订.jpg","high":"%E5%AE%A1%E7%89%87/1-0169-4K.jpg"},{"ep":1,"f":742,"id":"1-742","name":"越过雪线","text":"把近处积雪、石壁和远山拉开，保留翼膜透光。","time":"00:30:21","feedback":"","before":"审片/1-0742-原版.jpg","after":"审片/1-0742-修订.jpg","high":""},{"ep":1,"f":1142,"id":"1-1142","name":"高峰在望","text":"山腰补林线，山顶日晷补刻度，作为返程的参照。","time":"00:47:13","feedback":"","before":"审片/1-1142-原版.jpg","after":"审片/1-1142-修订.jpg","high":""},{"ep":1,"f":1450,"id":"1-1450","name":"认出兹里昂","text":"焦点压在眼睛上，让头部从山脊与金属环前分离。","time":"01:00:09","feedback":"","before":"审片/1-1450-原版.jpg","after":"审片/1-1450-修订.jpg","high":"%E5%AE%A1%E7%89%87/1-1450-4K.jpg"},{"ep":1,"f":1548,"id":"1-1548","name":"日晷上的三头龙","text":"调整三头龙的明暗层次和地面反射。","time":"01:04:11","feedback":"","before":"审片/1-1548-原版.jpg","after":"审片/1-1548-修订.jpg","high":"%E5%AE%A1%E7%89%87/1-1548-4K.jpg"},{"ep":1,"f":3287,"id":"1-3287","name":"法术撞击","text":"减轻泛白，让金砂和两侧的表情仍有层次。","time":"02:16:22","feedback":"","before":"审片/1-3287-原版.jpg","after":"审片/1-3287-修订.jpg","high":""},{"ep":1,"f":5491,"id":"1-5491","name":"同一双眼","text":"把瞳孔、虹膜、眼表反射分层，衔接下一镜。","time":"03:48:18","feedback":"","before":"审片/1-5491-原版.jpg","after":"审片/1-5491-修订.jpg","high":"%E5%AE%A1%E7%89%87/1-5491-4K.jpg"},{"ep":1,"f":6194,"id":"1-6194","name":"第一次道歉","text":"压住背景亮斑，保留垂眼和颌部细节。","time":"04:18:01","feedback":"","before":"审片/1-6194-原版.jpg","after":"审片/1-6194-修订.jpg","high":""},{"ep":1,"f":6326,"id":"1-6326","name":"第二次道歉","text":"让诺兹多姆的抬眼和收口接住第二声道歉。","time":"04:23:13","feedback":"","before":"审片/1-6326-原版.jpg","after":"审片/1-6326-修订.jpg","high":""},{"ep":2,"f":1071,"id":"2-1071","name":"诺兹多姆","text":"额纹、银发和旧金属分开受光。","time":"00:44:14","feedback":"","before":"审片/2-1071-原版.jpg","after":"审片/2-1071-修订.jpg","high":"%E5%AE%A1%E7%89%87/2-1071-4K.jpg"},{"ep":2,"f":1319,"id":"2-1319","name":"卡雷苟斯","text":"保留黑发冷调和皮肤暖调，压低肩甲反光。","time":"00:54:22","feedback":"","before":"审片/2-1319-原版.jpg","after":"审片/2-1319-修订.jpg","high":"%E5%AE%A1%E7%89%87/2-1319-4K.jpg"},{"ep":2,"f":2400,"id":"2-2400","name":"阿莱克丝塔萨","text":"用暗红鳞甲衬托皮肤，给发丝留一圈暖光。","time":"01:39:23","feedback":"","before":"审片/2-2400-原版.jpg","after":"审片/2-2400-修订.jpg","high":"%E5%AE%A1%E7%89%87/2-2400-4K.jpg"},{"ep":2,"f":2708,"id":"2-2708","name":"投影","text":"让符文留在掌间，避开说话时的眼睛和嘴。","time":"01:52:19","feedback":"","before":"审片/2-2708-原版.jpg","after":"审片/2-2708-修订.jpg","high":""},{"ep":2,"f":4185,"id":"2-4185","name":"萤火","text":"让伊瑟拉的视线、指尖与萤火形成一个近景。","time":"02:54:08","feedback":"","before":"审片/2-4185-原版.jpg","after":"审片/2-4185-修订.jpg","high":"%E5%AE%A1%E7%89%87/2-4185-4K.jpg"},{"ep":2,"f":4519,"id":"2-4519","name":"触肩","text":"五指错开接触，肩部随后轻沉。","time":"03:08:06","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/4519.jpg","before":"审片/2-4519-原版.jpg","after":"审片/2-4519-修订.jpg","high":""},{"ep":2,"f":4591,"id":"2-4591","name":"起身","text":"先移重心再起身，脚落稳后让石珠继续摆动。","time":"03:11:06","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/4591.jpg","before":"审片/2-4591-原版.jpg","after":"审片/2-4591-修订.jpg","high":""},{"ep":2,"f":4616,"id":"2-4616","name":"停稳","text":"重心落回双脚，石珠和衣料的余摆逐渐减弱。","time":"03:12:07","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/4616.jpg","before":"审片/2-4616-原版.jpg","after":"审片/2-4616-修订.jpg","high":""},{"ep":2,"f":4690,"id":"2-4690","name":"致歉","text":"保留说话时的呼吸停顿，依录音调整唇形和下颌开合。","time":"03:15:09","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/4690.jpg","before":"审片/2-4690-原版.jpg","after":"审片/2-4690-修订.jpg","high":""},{"ep":2,"f":5481,"id":"2-5481","name":"双手靠近","text":"从这个中景对照下一镜。拉开摄影机与前臂的距离，减轻掌心的透视放大。","time":"03:48:08","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/5481.jpg","before":"审片/2-5481-原版.jpg","after":"审片/2-5481-修订.jpg","high":""},{"ep":2,"f":5498,"id":"2-5498","name":"托土","text":"手掌比例和前臂方向一起调整。","time":"03:49:01","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/5498.jpg","before":"审片/2-5498-原版.jpg","after":"审片/2-5498-修订.jpg","high":""},{"ep":2,"f":5511,"id":"2-5511","name":"翻腕","text":"右前臂带动手掌向左翻，拇指与食指分开。","time":"03:49:14","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/5511.jpg","before":"审片/2-5511-原版.jpg","after":"审片/2-5511-修订.jpg","high":""},{"ep":2,"f":5524,"id":"2-5524","name":"传土","text":"镜头移到掌缘一侧，交代泥土怎样离手和堆积。","time":"03:50:03","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/5524.jpg","before":"审片/2-5524-原版.jpg","after":"审片/2-5524-修订.jpg","high":""},{"ep":2,"f":5535,"id":"2-5535","name":"接土","text":"135 块土已抵达萨尔的左掌，掌面和指节随受重下沉。","time":"03:50:14","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/5535.jpg","before":"审片/2-5535-原版.jpg","after":"审片/2-5535-修订.jpg","high":""},{"ep":2,"f":5551,"id":"2-5551","name":"交接后","text":"伊瑟拉的右手抬离，土堆留在萨尔手中，核对掌中的落点。","time":"03:51:06","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/5551.jpg","before":"审片/2-5551-原版.jpg","after":"审片/2-5551-修订.jpg","high":""},{"ep":2,"f":5563,"id":"2-5563","name":"切到侧面","text":"侧面镜头恢复左掌和护腕的显示，接住前一镜的土堆。","time":"03:51:18","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/5563.jpg","before":"审片/2-5563-原版.jpg","after":"审片/2-5563-修订.jpg","high":""},{"ep":2,"f":5577,"id":"2-5577","name":"看清","text":"补回萨尔左手及臂饰，土堆跟随掌心。对应试镜第 337 帧。","time":"03:52:08","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/5577.jpg","before":"审片/2-5577-原版.jpg","after":"审片/2-5577-修订.jpg","high":"%E5%AE%A1%E7%89%87/2-5577-4K.jpg"},{"ep":2,"f":5596,"id":"2-5596","name":"追看落点","text":"焦点从左掌转回伊瑟拉的视线，土堆与持掌保持连接。","time":"03:53:03","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/5596.jpg","before":"审片/2-5596-原版.jpg","after":"审片/2-5596-修订.jpg","high":""},{"ep":2,"f":5646,"id":"2-5646","name":"端详","text":"从指节上方观察土堆，再把焦点交给萨尔的眼睛。","time":"03:55:05","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/5646.jpg","before":"审片/2-5646-原版.jpg","after":"审片/2-5646-修订.jpg","high":""},{"ep":2,"f":5764,"id":"2-5764","name":"伊瑟拉","text":"统一颈部和面部的光色，保留细发与羽毛的轮廓。","time":"04:00:03","feedback":"","before":"审片/2-5764-原版.jpg","after":"审片/2-5764-修订.jpg","high":""},{"ep":2,"f":6093,"id":"2-6093","name":"顿悟","text":"压低念珠的红色高光，让目光和口型成为重点。","time":"04:13:20","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/6093.jpg","before":"审片/2-6093-原版.jpg","after":"审片/2-6093-修订.jpg","high":""},{"ep":2,"f":6152,"id":"2-6152","name":"笑意","text":"眉间放松，嘴角和下眼睑随之变化。","time":"04:16:07","feedback":"","before":"审片/2-6152-原版.jpg","after":"审片/2-6152-修订.jpg","high":"%E5%AE%A1%E7%89%87/2-6152-4K.jpg"},{"ep":2,"f":6386,"id":"2-6386","name":"握紧","text":"四指先收，拇指从外侧合拢，掌中泥土随握力收紧。","time":"04:26:01","feedback":"%E5%AE%A1%E7%89%87/%E5%8E%9F%E8%BF%94%E4%BF%AE%E6%88%AA%E5%9B%BE/6386.jpg","before":"审片/2-6386-原版.jpg","after":"审片/2-6386-修订.jpg","high":""}];
+const el=id=>document.getElementById(id);
+let current=frames.findIndex(x=>x.id==='2-4185');
+const episodes=['','第一集','第二集'];
+for(const [i,x] of frames.entries()){
+ const o=document.createElement('option');o.value=i;o.textContent=episodes[x.ep]+' · '+x.name;
+ el('index').append(o);
+ const a=document.createElement('a');a.href='#'+x.id;
+ const img=new Image();img.alt='';img.loading='lazy';img.src=x.after;
+ a.append(img,document.createTextNode('0'+x.ep+' / '+x.name));el('picks').append(a);
+}
+function show(focus){
+ const n=frames.findIndex(x=>x.id===location.hash.slice(1));
+ if(n!==-1)current=n;
+ const f=frames[current];
+ el('loc').textContent=episodes[f.ep]+'　 /　'+f.time+'　 /　第 '+f.f+' 帧';
+ el('head').textContent=f.name;el('caption').textContent=f.text;el('index').value=current;
+ el('before').src=f.before;el('after').src=f.after;
+ el('archive').hidden=!f.feedback;
+ if(f.feedback)el('archive').href=f.feedback;else el('archive').removeAttribute('href');
+ el('viewframe').href='审片.html#'+f.ep+'/'+f.f;
+ el('base').href=f.before;el('large').href=f.high||f.after;el('large').textContent=f.high?'4K 修订静帧 ↗':'修订静帧 ↗';
+ document.querySelectorAll('.picks a,.faces a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+f.id));
+ if(focus&&n!==-1)el('compare').scrollIntoView({block:'start'});
+}
+function select(i){
+ const f=frames[(i+frames.length)%frames.length],h='#'+f.id;
+ if(location.hash===h)show(false);else location.hash=h;
+}
+el('prev').onclick=()=>select(current-1);el('next').onclick=()=>select(current+1);
+el('index').onchange=e=>select(Number(e.target.value));
+el('split').oninput=e=>el('pair').style.setProperty('--pct',e.target.value+'%');
+el('toggle').onclick=()=>{
+ const slide=el('pair').classList.toggle('over');
+ el('toggle').textContent=slide?'恢复并排':'滑动叠看';el('toggle').setAttribute('aria-pressed',slide);
+};
+window.addEventListener('hashchange',()=>show(true));
+document.addEventListener('keydown',e=>{
+ if(['INPUT','SELECT'].includes(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();select(current+(e.key==='ArrowRight'?1:-1));}
+});
+show(false);
+</script></body></html>
